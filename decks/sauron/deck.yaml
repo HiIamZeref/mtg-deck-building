@@ -1,0 +1,1690 @@
+deck: sauron
+commander: Sauron, the Dark Lord
+bracket_alvo: 3
+turno_alvo: 7
+musa: musa.md
+atualizado: '2026-08-11'
+eixos:
+- id: AMASS ENGINE
+  janela: mid
+  query: id<=ubr f:commander o:"amass" (o:"whenever" or o:"at the beginning")
+- id: ARMY BUFFER
+  janela: mid
+  query: id<=ubr f:commander (o:"Armies you control" or (o:"Orcs" and o:"Goblins" and o:"you control"))
+- id: RING ENGINE
+  janela: mid
+  query: id<=ubr f:commander o:"the Ring tempts you"
+- id: PROTECAO DO ARMY
+  janela: late
+  query: id<=ubr f:commander (o:"hexproof" or o:"indestructible") cmc<=3
+- id: FINISHER
+  janela: late
+  query: id<=ubr f:commander (o:"sacrifice a creature" o:"damage equal to") or o:"double strike"
+cards:
+- nome: An Offer You Can't Refuse
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Counter target noncreature spell. Its controller creates two Treasure tokens. (They''re artifacts
+    with "{T}, Sacrifice this token: Add one mana of any color.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/160/an-offer-you-cant-refuse?utm_source=api
+  fetched: '2026-08-11'
+- nome: Arcane Denial
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Counter target spell. Its controller may draw up to two cards at the beginning of the next
+    turn''s upkeep.
+
+    You draw a card at the beginning of the next turn''s upkeep.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/147/arcane-denial?utm_source=api
+  fetched: '2026-08-11'
+- nome: Assault on Osgiliath
+  categoria: Plan Card
+  eixo: FINISHER
+  mv: 3.0
+  custo: '{X}{R}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: Amass Orcs X, then Goblins and Orcs you control gain double strike and haste until end of turn.
+    (To amass Orcs X, put X +1/+1 counters on an Army you control. It's also an Orc. If you don't control
+    an Army, create a 0/0 black Orc Army creature token first.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/285/assault-on-osgiliath?utm_source=api
+  fetched: '2026-08-11'
+- nome: Barad-dûr
+  categoria: Land
+  eixo: AMASS ENGINE
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  tipo: Legendary Land
+  oracle: 'Barad-dûr enters tapped unless you control a legendary creature.
+
+    {T}: Add {B}.
+
+    {X}{X}{B}, {T}: Amass Orcs X. Activate only if a creature died this turn.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/253/barad-d%C3%BBr?utm_source=api
+  fetched: '2026-08-11'
+- nome: Bender's Waterskin
+  categoria: Ramp
+  eixo: null
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: 'Untap this artifact during each other player''s untap step.
+
+    {T}: Add one mana of any color.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tla/255/benders-waterskin?utm_source=api
+  fetched: '2026-08-11'
+  nota: 'desvira no untap de cada outro jogador: mana aberto para counterspells no turno dos oponentes.'
+- nome: Black Market Connections
+  categoria: Card Advantage
+  eixo: null
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: 'At the beginning of your first main phase, choose one or more —
+
+    • Sell Contraband — Create a Treasure token. You lose 1 life.
+
+    • Buy Information — Draw a card. You lose 2 life.
+
+    • Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose
+    3 life. (It is every creature type.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/155/black-market-connections?utm_source=api
+  fetched: '2026-08-11'
+- nome: Blasphemous Act
+  categoria: Mass Disruption
+  eixo: null
+  mv: 9.0
+  custo: '{8}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'This spell costs {1} less to cast for each creature on the battlefield.
+
+    Blasphemous Act deals 13 damage to each creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/163/blasphemous-act?utm_source=api
+  fetched: '2026-08-11'
+  wipe: true
+- nome: Bolg, Erebor's Reckoning
+  categoria: Plan Card
+  eixo: ARMY BUFFER
+  mv: 6.0
+  custo: '{4}{B}{R}'
+  cores:
+  - B
+  - R
+  tipo: Legendary Creature — Goblin Soldier
+  oracle: 'Trample
+
+    At the beginning of each combat, other Goblins and Orcs you control get +2/+2 until end of turn. Creatures
+    your opponents control get -1/-1 until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hoc/102/bolg-erebors-reckoning?utm_source=api
+  fetched: '2026-08-11'
+- nome: Bothersome Noisemaker
+  categoria: Plan Card
+  eixo: AMASS ENGINE
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Creature — Goblin Bard
+  oracle: Whenever you cast a noncreature spell, amass Goblins 1. (Put a +1/+1 counter on an Army you
+    control. It's also a Goblin. If you don't control an Army, create a 0/0 black Goblin Army creature
+    token first.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/89/bothersome-noisemaker?utm_source=api
+  fetched: '2026-08-11'
+- nome: Call of the Ring
+  categoria: Card Advantage
+  eixo: RING ENGINE
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: 'At the beginning of your upkeep, the Ring tempts you.
+
+    Whenever you choose a creature as your Ring-bearer, you may pay 2 life. If you do, draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/79/call-of-the-ring?utm_source=api
+  fetched: '2026-08-11'
+- nome: Chandra's Ignition
+  categoria: Mass Disruption
+  eixo: null
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: Target creature you control deals damage equal to its power to each other creature and each
+    opponent.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/lcc/220/chandras-ignition?utm_source=api
+  fetched: '2026-08-11'
+- nome: Claim the Precious
+  categoria: Targeted Disruption
+  eixo: RING ENGINE
+  mv: 3.0
+  custo: '{1}{B}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Destroy target creature. The Ring tempts you.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/81/claim-the-precious?utm_source=api
+  fetched: '2026-08-11'
+- nome: Confusticate and Bebother
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Choose one —
+
+    • Counter target spell unless its controller pays {4}.
+
+    • Draw two cards, then discard a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/35/confusticate-and-bebother?utm_source=api
+  fetched: '2026-08-11'
+- nome: Corsairs of Umbar
+  categoria: Plan Card
+  eixo: FINISHER
+  mv: 4.0
+  custo: '{3}{U}'
+  cores:
+  - U
+  tipo: Creature — Human Pirate
+  oracle: '{2}{U}: Target Goblin, Orc, or Pirate can''t be blocked this turn.
+
+    Whenever this creature deals combat damage to a player, amass Orcs 3. (Put three +1/+1 counters on
+    an Army you control. It''s also an Orc. If you don''t control an Army, create a 0/0 black Orc Army
+    creature token first.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltc/19/corsairs-of-umbar?utm_source=api
+  fetched: '2026-08-11'
+  nota: '{2}{U} deixa o Army inbloqueavel — unico habilitador repetivel de conexao, que e o gatilho do
+    Anel.'
+- nome: Dreadhorde Invasion
+  categoria: Plan Card
+  eixo: AMASS ENGINE
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: 'At the beginning of your upkeep, you lose 1 life and amass Zombies 1. (Put a +1/+1 counter
+    on an Army you control. It''s also a Zombie. If you don''t control an Army, create a 0/0 black Zombie
+    Army creature token first.)
+
+    Whenever a Zombie token you control with power 6 or greater attacks, it gains lifelink until end of
+    turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/866/dreadhorde-invasion?utm_source=api
+  fetched: '2026-08-11'
+- nome: Fall of Cair Andros
+  categoria: Plan Card
+  eixo: AMASS ENGINE
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: 'Whenever a creature an opponent controls is dealt excess noncombat damage, amass Orcs X, where
+    X is that excess damage. (Put X +1/+1 counters on an Army you control. It''s also an Orc. If you don''t
+    control an Army, create a 0/0 black Orc Army creature token first.)
+
+    {7}{R}: This enchantment deals 7 damage to target creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/124/fall-of-cair-andros?utm_source=api
+  fetched: '2026-08-11'
+  nota: 'payoff dos wipes: Blasphemous Act/Chandra''s Ignition/Widespread Brutality geram excess damage
+    em massa; o Army morre e os gatilhos recriam um maior.'
+- nome: Feed the Swarm
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Destroy target creature or enchantment an opponent controls. You lose life equal to that permanent's
+    mana value.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/257/feed-the-swarm?utm_source=api
+  fetched: '2026-08-11'
+- nome: Fling
+  categoria: Plan Card
+  eixo: FINISHER
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'As an additional cost to cast this spell, sacrifice a creature.
+
+    Fling deals damage equal to the sacrificed creature''s power to any target.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/jmp/320/fling?utm_source=api
+  fetched: '2026-08-11'
+- nome: Foray of Orcs
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: Amass Orcs 2. When you do, Foray of Orcs deals X damage to target creature an opponent controls,
+    where X is the amassed Army's power. (To amass Orcs 2, put two +1/+1 counters on an Army you control.
+    It's also an Orc. If you don't control an Army, create a 0/0 black Orc Army creature token first.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/128/foray-of-orcs?utm_source=api
+  fetched: '2026-08-11'
+- nome: Frantic Search
+  categoria: Plan Card
+  eixo: null
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Draw two cards, then discard two cards. Untap up to three lands.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/159/frantic-search?utm_source=api
+  fetched: '2026-08-11'
+- nome: Glorious Gale
+  categoria: Targeted Disruption
+  eixo: RING ENGINE
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Counter target creature spell. If it was a legendary spell, the Ring tempts you.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/51/glorious-gale?utm_source=api
+  fetched: '2026-08-11'
+- nome: Great Goblin, Foul-Hearted
+  categoria: Plan Card
+  eixo: AMASS ENGINE
+  mv: 5.0
+  custo: '{3}{B}{R}'
+  cores:
+  - B
+  - R
+  tipo: Legendary Creature — Goblin Noble
+  oracle: 'Whenever Great Goblin enters or attacks, amass Goblins 3. (Put three +1/+1 counters on an Army
+    you control. It''s also a Goblin. If you don''t control an Army, create a 0/0 black Goblin Army creature
+    token first.)
+
+    Armies you control have trample.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hoc/105/great-goblin-foul-hearted?utm_source=api
+  fetched: '2026-08-11'
+- nome: Great Ugly-Looking Goblin // Clap! Snap!
+  categoria: Plan Card
+  eixo: ARMY BUFFER
+  mv: 6.0
+  custo: '{5}{B} // {1}{B}'
+  cores:
+  - B
+  tipo: Creature — Goblin Soldier // Sorcery — Adventure
+  oracle: 'Each creature you control with a +1/+1 counter on it has menace. (It can''t be blocked except
+    by two or more creatures.)
+
+    //
+
+    Amass Goblins 2. (Then exile this card. You may cast the creature later from exile.)'
+  layout: adventure
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/74/great-ugly-looking-goblin-clap!-snap!?utm_source=api
+  fetched: '2026-08-11'
+- nome: In the Darkness Bind Them
+  categoria: Plan Card
+  eixo: RING ENGINE
+  mv: 5.0
+  custo: '{2}{U}{B}{R}'
+  cores:
+  - B
+  - R
+  - U
+  tipo: Enchantment — Saga
+  oracle: '(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
+
+    I, II, III — Create a 3/3 black Wraith creature token with menace. The Ring tempts you.
+
+    IV — For each opponent, gain control of up to one target creature that player controls until end of
+    turn. Untap those creatures. They gain haste until end of turn. The Ring tempts you.'
+  layout: saga
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltc/58/in-the-darkness-bind-them?utm_source=api
+  fetched: '2026-08-11'
+- nome: Lazotep Plating
+  categoria: Plan Card
+  eixo: PROTECAO DO ARMY
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Amass Zombies 1. (Put a +1/+1 counter on an Army you control. It''s also a Zombie. If you don''t
+    control an Army, create a 0/0 black Zombie Army creature token first.)
+
+    You and permanents you control gain hexproof until end of turn. (You and they can''t be the targets
+    of spells or abilities your opponents control.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/war/59/lazotep-plating?utm_source=api
+  fetched: '2026-08-11'
+- nome: March from the Black Gate
+  categoria: Plan Card
+  eixo: AMASS ENGINE
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: When this enchantment enters and whenever an Army you control attacks, amass Orcs 1. (Put a
+    +1/+1 counter on an Army you control. It's also an Orc. If you don't control an Army, create a 0/0
+    black Orc Army creature token first.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/94/march-from-the-black-gate?utm_source=api
+  fetched: '2026-08-11'
+- nome: Mauhúr, Uruk-hai Captain
+  categoria: Plan Card
+  eixo: ARMY BUFFER
+  mv: 2.0
+  custo: '{B}{R}'
+  cores:
+  - B
+  - R
+  tipo: Legendary Creature — Orc Soldier
+  oracle: 'Menace
+
+    If one or more +1/+1 counters would be put on an Army, Goblin, or Orc you control, that many plus
+    one +1/+1 counters are put on it instead.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/214/mauh%C3%BAr-uruk-hai-captain?utm_source=api
+  fetched: '2026-08-11'
+  nota: replacement effect, +1 counter por EVENTO de amass (amass 3 vira 4, nao 6).
+- nome: Misty Mountains Raider
+  categoria: Plan Card
+  eixo: AMASS ENGINE
+  mv: 5.0
+  custo: '{4}{R}'
+  cores:
+  - R
+  tipo: Creature — Goblin Soldier
+  oracle: Whenever you attack, amass Goblins 2. (Put two +1/+1 counters on an Army you control. It's also
+    a Goblin. If you don't control an Army, create a 0/0 black Goblin Army creature token first.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/105/misty-mountains-raider?utm_source=api
+  fetched: '2026-08-11'
+- nome: Mystic Remora
+  categoria: Card Advantage
+  eixo: null
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Enchantment
+  oracle: 'Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent,
+    then sacrifice it unless you pay its upkeep cost for each age counter on it.)
+
+    Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api
+  fetched: '2026-08-11'
+- nome: Night's Whisper
+  categoria: Card Advantage
+  eixo: null
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: You draw two cards and lose 2 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hoc/189/nights-whisper?utm_source=api
+  fetched: '2026-08-11'
+- nome: Notion Thief
+  categoria: Card Advantage
+  eixo: null
+  mv: 4.0
+  custo: '{2}{U}{B}'
+  cores:
+  - B
+  - U
+  tipo: Creature — Human Rogue
+  oracle: 'Flash
+
+    If an opponent would draw a card except the first one they draw in each of their draw steps, instead
+    that player skips that draw and you draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/znc/96/notion-thief?utm_source=api
+  fetched: '2026-08-11'
+- nome: Orcish Medicine
+  categoria: Plan Card
+  eixo: PROTECAO DO ARMY
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: 'Target creature gains your choice of lifelink or indestructible until end of turn.
+
+    Amass Orcs 1. (Put a +1/+1 counter on an Army you control. It''s also an Orc. If you don''t control
+    an Army, create a 0/0 black Orc Army creature token first.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/104/orcish-medicine?utm_source=api
+  fetched: '2026-08-11'
+- nome: Orcish Siegemaster
+  categoria: Plan Card
+  eixo: ARMY BUFFER
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Creature — Orc Soldier
+  oracle: 'Trample
+
+    Other Orcs and Goblins you control have trample.
+
+    Whenever this creature attacks, it gets +X/+0 until end of turn, where X is the greatest power among
+    creatures you control.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hoc/201/orcish-siegemaster?utm_source=api
+  fetched: '2026-08-11'
+- nome: Phyrexian Arena
+  categoria: Card Advantage
+  eixo: null
+  mv: 3.0
+  custo: '{1}{B}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: At the beginning of your upkeep, you draw a card and you lose 1 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/180/phyrexian-arena?utm_source=api
+  fetched: '2026-08-11'
+- nome: Relic of Sauron
+  categoria: Ramp
+  eixo: null
+  mv: 4.0
+  custo: '{4}'
+  cores:
+  - B
+  - R
+  - U
+  tipo: Artifact
+  oracle: '{T}: Add two mana in any combination of {U}, {B}, and/or {R}.
+
+    {3}, {T}: Draw two cards, then discard a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltc/79/relic-of-sauron?utm_source=api
+  fetched: '2026-08-11'
+- nome: Ringsight
+  categoria: Plan Card
+  eixo: RING ENGINE
+  mv: 3.0
+  custo: '{1}{U}{B}'
+  cores:
+  - B
+  - U
+  tipo: Sorcery
+  oracle: The Ring tempts you. Search your library for a card that shares a color with a legendary creature
+    you control, reveal it, put it into your hand, then shuffle.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/220/ringsight?utm_source=api
+  fetched: '2026-08-11'
+- nome: Saruman, the White Hand
+  categoria: Plan Card
+  eixo: AMASS ENGINE
+  mv: 4.0
+  custo: '{1}{U}{B}{R}'
+  cores:
+  - B
+  - R
+  - U
+  tipo: Legendary Creature — Avatar Wizard
+  oracle: 'Whenever you cast a noncreature spell, amass Orcs X, where X is that spell''s mana value. (Put
+    X +1/+1 counters on an Army you control. It''s also an Orc. If you don''t control an Army, create
+    a 0/0 black Orc Army creature token first.)
+
+    Goblins and Orcs you control have ward {2}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltc/8/saruman-the-white-hand?utm_source=api
+  fetched: '2026-08-11'
+- nome: Saruman's Trickery
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 3.0
+  custo: '{1}{U}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Counter target spell.
+
+    Amass Orcs 1. (Put a +1/+1 counter on an Army you control. It''s also an Orc. If you don''t control
+    an Army, create a 0/0 black Orc Army creature token first.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/68/sarumans-trickery?utm_source=api
+  fetched: '2026-08-11'
+- nome: Sauron, the Lidless Eye
+  categoria: Plan Card
+  eixo: ARMY BUFFER
+  mv: 5.0
+  custo: '{3}{B}{R}'
+  cores:
+  - B
+  - R
+  tipo: Legendary Creature — Avatar Horror
+  oracle: 'When Sauron enters, gain control of target creature an opponent controls until end of turn.
+    Untap it. It gains haste until end of turn.
+
+    {1}{B}{R}: Creatures you control get +2/+0 until end of turn. Each opponent loses 2 life.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/288/sauron-the-lidless-eye?utm_source=api
+  fetched: '2026-08-11'
+- nome: Sol Ring
+  categoria: Ramp
+  eixo: null
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add {C}{C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/211/sol-ring?utm_source=api
+  fetched: '2026-08-11'
+- nome: Swan Song
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird
+    creature token with flying.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/eoc/46/swan-song?utm_source=api
+  fetched: '2026-08-11'
+- nome: Talisman of Creativity
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores:
+  - R
+  - U
+  tipo: Artifact
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {U} or {R}. This artifact deals 1 damage to you.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/218/talisman-of-creativity?utm_source=api
+  fetched: '2026-08-11'
+- nome: Talisman of Dominance
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores:
+  - B
+  - U
+  tipo: Artifact
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {U} or {B}. This artifact deals 1 damage to you.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/219/talisman-of-dominance?utm_source=api
+  fetched: '2026-08-11'
+- nome: Talisman of Indulgence
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores:
+  - B
+  - R
+  tipo: Artifact
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {B} or {R}. This artifact deals 1 damage to you.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/220/talisman-of-indulgence?utm_source=api
+  fetched: '2026-08-11'
+- nome: Terminate
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 2.0
+  custo: '{B}{R}'
+  cores:
+  - B
+  - R
+  tipo: Instant
+  oracle: Destroy target creature. It can't be regenerated.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/189/terminate?utm_source=api
+  fetched: '2026-08-11'
+- nome: The Great Goblin
+  categoria: Plan Card
+  eixo: FINISHER
+  mv: 3.0
+  custo: '{1}{B/R}{B/R}'
+  cores:
+  - B
+  - R
+  tipo: Legendary Creature — Goblin Noble
+  oracle: 'Whenever you put one or more counters on a Goblin, Orc, or Army you control, The Great Goblin
+    deals 2 damage to target opponent.
+
+    Whenever another Goblin, Orc, or Army you control dies, exile the top card of your library. You may
+    play it until the end of your next turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/158/the-great-goblin?utm_source=api
+  fetched: '2026-08-11'
+- nome: The Ozolith
+  categoria: Plan Card
+  eixo: PROTECAO DO ARMY
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Legendary Artifact
+  oracle: 'Whenever a creature you control leaves the battlefield, if it had counters on it, put those
+    counters on The Ozolith.
+
+    At the beginning of combat on your turn, if The Ozolith has counters on it, you may move all counters
+    from The Ozolith onto target creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/iko/237/the-ozolith?utm_source=api
+  fetched: '2026-08-11'
+  nota: seguro do ponto unico de falha — amass concentra tudo num Army so.
+- nome: Tidings of War
+  categoria: Plan Card
+  eixo: AMASS ENGINE
+  mv: 1.0
+  custo: '{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Amass Goblins 1. If this spell was cast from a graveyard, amass Goblins 3 instead. (To amass
+    Goblins X, put X +1/+1 counters on an Army you control. It''s also a Goblin. If you don''t control
+    an Army, create a 0/0 black Goblin Army creature token first.)
+
+    Flashback {3}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/115/tidings-of-war?utm_source=api
+  fetched: '2026-08-11'
+  nota: flashback do cemiterio — ganha valor com o descarte forcado do Anel.
+- nome: Toxic Deluge
+  categoria: Mass Disruption
+  eixo: null
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: 'As an additional cost to cast this spell, pay X life.
+
+    All creatures get -X/-X until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/161/toxic-deluge?utm_source=api
+  fetched: '2026-08-11'
+  wipe: true
+- nome: Uncover the Moon-Letters
+  categoria: Card Advantage
+  eixo: null
+  mv: 4.0
+  custo: '{3}{U}'
+  cores:
+  - U
+  tipo: Enchantment
+  oracle: Whenever you cast a noncreature spell, you may draw X cards, where X is the amount of mana spent
+    to cast that spell. If you do, discard two cards.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/57/uncover-the-moon-letters?utm_source=api
+  fetched: '2026-08-11'
+- nome: Vandalblast
+  categoria: Mass Disruption
+  eixo: null
+  mv: 1.0
+  custo: '{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Destroy target artifact you don''t control.
+
+    Overload {4}{R} (You may cast this spell for its overload cost. If you do, change "target" in its
+    text to "each.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/168/vandalblast?utm_source=api
+  fetched: '2026-08-11'
+- nome: Warg Rider
+  categoria: Plan Card
+  eixo: ARMY BUFFER
+  mv: 5.0
+  custo: '{4}{B}'
+  cores:
+  - B
+  tipo: Creature — Orc Warrior
+  oracle: 'Menace
+
+    Other Orcs and Goblins you control have menace.
+
+    At the beginning of combat on your turn, amass Orcs 2. (Put two +1/+1 counters on an Army you control.
+    It''s also an Orc. If you don''t control an Army, create a 0/0 black Orc Army creature token first.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/826/warg-rider?utm_source=api
+  fetched: '2026-08-11'
+  nota: menace para Orcs/Goblins e feita o Army conectar; amass tem 13 fontes, evasao tem 2 (sec.7).
+- nome: Widespread Brutality
+  categoria: Mass Disruption
+  eixo: null
+  mv: 4.0
+  custo: '{1}{B}{R}{R}'
+  cores:
+  - B
+  - R
+  tipo: Sorcery
+  oracle: Amass Zombies 2, then the Army you amassed deals damage equal to its power to each non-Army
+    creature. (To amass Zombies 2, put two +1/+1 counters on an Army you control. It's also a Zombie.
+    If you don't control an Army, create a 0/0 black Zombie Army creature token first.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/war/226/widespread-brutality?utm_source=api
+  fetched: '2026-08-11'
+  wipe: true
+  nota: 'unico wipe assimetrico: dano a cada criatura NAO-Army.'
+- nome: Sauron, the Dark Lord
+  categoria: Commander
+  eixo: RING ENGINE
+  mv: 6.0
+  custo: '{3}{U}{B}{R}'
+  cores:
+  - B
+  - R
+  - U
+  tipo: Legendary Creature — Avatar Horror
+  oracle: 'Ward—Sacrifice a legendary artifact or legendary creature.
+
+    Whenever an opponent casts a spell, amass Orcs 1.
+
+    Whenever an Army you control deals combat damage to a player, the Ring tempts you.
+
+    Whenever the Ring tempts you, you may discard your hand. If you do, draw four cards.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/224/sauron-the-dark-lord?utm_source=api
+  fetched: '2026-08-11'
+- nome: Arcane Signet
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/191/arcane-signet?utm_source=api
+  fetched: '2026-08-11'
+- nome: Dimir Signet
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores:
+  - B
+  - U
+  tipo: Artifact
+  oracle: '{1}, {T}: Add {U}{B}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/clu/221/dimir-signet?utm_source=api
+  fetched: '2026-08-11'
+- nome: Rakdos Signet
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores:
+  - B
+  - R
+  tipo: Artifact
+  oracle: '{1}, {T}: Add {B}{R}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/250/rakdos-signet?utm_source=api
+  fetched: '2026-08-11'
+- nome: Sauron's Ransom
+  categoria: Card Advantage
+  eixo: RING ENGINE
+  nota: 'Fact-or-Fiction em instant + tenta o Anel: fecha CA e leva RING ENGINE a 8 (regua mid).'
+  mv: 3.0
+  custo: '{1}{U}{B}'
+  cores:
+  - B
+  - U
+  tipo: Instant
+  oracle: Choose an opponent. They look at the top four cards of your library and separate them into a
+    face-down pile and a face-up pile. Put one pile into your hand and the other into your graveyard.
+    The Ring tempts you.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/225/saurons-ransom?utm_source=api
+  fetched: '2026-08-11'
+- nome: Arguel's Blood Fast // Temple of Aclazotz
+  categoria: Card Advantage
+  eixo: null
+  nota: draw repetivel como mana sink; vira terreno se a vida cair a 5.
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Legendary Enchantment // Legendary Land
+  oracle: '{1}{B}, Pay 2 life: Draw a card.
+
+    At the beginning of your upkeep, if you have 5 or less life, you may transform Arguel''s Blood Fast.
+
+    //
+
+    (Transforms from Arguel''s Blood Fast.)
+
+    {T}: Add {B}.
+
+    {T}, Sacrifice a creature: You gain life equal to the sacrificed creature''s toughness.'
+  layout: transform
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/xln/90/arguels-blood-fast-temple-of-aclazotz?utm_source=api
+  fetched: '2026-08-11'
+- nome: One Ring to Rule Them All
+  categoria: Mass Disruption
+  eixo: RING ENGINE
+  wipe: true
+  nota: 'cap. I tenta o Anel; cap. II destroi todas as criaturas NAO-lendarias e o emblema torna seu Ring-bearer
+    lendario, entao o Army sobrevive. Wipe telegrafado: so resolve no seu turno seguinte.'
+  mv: 4.0
+  custo: '{2}{B}{B}'
+  cores:
+  - B
+  tipo: Enchantment — Saga
+  oracle: '(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+
+    I — The Ring tempts you, then each player mills cards equal to your Ring-bearer''s power.
+
+    II — Destroy all nonlegendary creatures.
+
+    III — Each opponent loses 1 life for each creature card in that player''s graveyard.'
+  layout: saga
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/102/one-ring-to-rule-them-all?utm_source=api
+  fetched: '2026-08-11'
+- nome: Gravitic Punch
+  categoria: Plan Card
+  eixo: FINISHER
+  nota: Fling que NAO sacrifica o Army; jump-start da uma segunda copia a partir do cemiterio.
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Target creature you control deals damage equal to its power to target player.
+
+    Jump-start (You may cast this card from your graveyard by discarding a card in addition to paying
+    its other costs. Then exile this card.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/grn/105/gravitic-punch?utm_source=api
+  fetched: '2026-08-11'
+- nome: Without Weakness
+  categoria: Plan Card
+  eixo: PROTECAO DO ARMY
+  nota: indestructible cobre Blasphemous Act e Chandra's Ignition (dano); cycling {2} evita ser carta
+    morta. NAO salva de Toxic Deluge (-X/-X).
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: 'Target creature you control gains indestructible until end of turn. (Damage and effects that
+    say "destroy" don''t destroy it. If its toughness is 0 or less, it still dies.)
+
+    Cycling {2} ({2}, Discard this card: Draw a card.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hou/81/without-weakness?utm_source=api
+  fetched: '2026-08-11'
+- nome: Command Tower
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/233/command-tower?utm_source=api
+  fetched: '2026-08-11'
+- nome: Crumbling Necropolis
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {U}, {B}, or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/237/crumbling-necropolis?utm_source=api
+  fetched: '2026-08-11'
+- nome: Xander's Lounge
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  - U
+  tipo: Land — Island Swamp Mountain
+  oracle: '({T}: Add {U}, {B}, or {R}.)
+
+    This land enters tapped.
+
+    Cycling {3} ({3}, Discard this card: Draw a card.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/snc/260/xanders-lounge?utm_source=api
+  fetched: '2026-08-11'
+- nome: Path of Ancestry
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add one mana of any color in your commander''s color identity. When that mana is spent to cast
+    a creature spell that shares a creature type with your commander, scry 1. (Look at the top card of
+    your library. You may put that card on the bottom.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/80/path-of-ancestry?utm_source=api
+  fetched: '2026-08-11'
+- nome: Underground River
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - U
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {U} or {B}. This land deals 1 damage to you.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/321/underground-river?utm_source=api
+  fetched: '2026-08-11'
+- nome: Drowned Catacomb
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control an Island or a Swamp.
+
+    {T}: Add {U} or {B}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/239/drowned-catacomb?utm_source=api
+  fetched: '2026-08-11'
+- nome: Shipwreck Marsh
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control two or more other lands.
+
+    {T}: Add {U} or {B}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/inr/284/shipwreck-marsh?utm_source=api
+  fetched: '2026-08-11'
+- nome: Choked Estuary
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - U
+  tipo: Land
+  oracle: 'As this land enters, you may reveal an Island or Swamp card from your hand. If you don''t,
+    this land enters tapped.
+
+    {T}: Add {U} or {B}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/229/choked-estuary?utm_source=api
+  fetched: '2026-08-11'
+- nome: Dimir Aqueduct
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    When this land enters, return a land you control to its owner''s hand.
+
+    {T}: Add {U}{B}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/270/dimir-aqueduct?utm_source=api
+  fetched: '2026-08-11'
+- nome: Sulfurous Springs
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {B} or {R}. This land deals 1 damage to you.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/eoc/185/sulfurous-springs?utm_source=api
+  fetched: '2026-08-11'
+- nome: Dragonskull Summit
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  tipo: Land
+  oracle: 'This land enters tapped unless you control a Swamp or a Mountain.
+
+    {T}: Add {B} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/238/dragonskull-summit?utm_source=api
+  fetched: '2026-08-11'
+- nome: Haunted Ridge
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  tipo: Land
+  oracle: 'This land enters tapped unless you control two or more other lands.
+
+    {T}: Add {B} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/inr/280/haunted-ridge?utm_source=api
+  fetched: '2026-08-11'
+- nome: Foreboding Ruins
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  tipo: Land
+  oracle: 'As this land enters, you may reveal a Swamp or Mountain card from your hand. If you don''t,
+    this land enters tapped.
+
+    {T}: Add {B} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/244/foreboding-ruins?utm_source=api
+  fetched: '2026-08-11'
+- nome: Goblin-town
+  categoria: Land
+  eixo: AMASS ENGINE
+  nota: 'poe dois +1/+1 counters direto no Army (Goblin/Orc). Nao e amass: nao cria Army se voce nao tiver
+    um.'
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {B} or {R}.
+
+    {2}{B}{R}, {T}, Sacrifice this land: Put two +1/+1 counters on target Goblin or Orc you control. Activate
+    only as a sorcery.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/183/goblin-town?utm_source=api
+  fetched: '2026-08-11'
+- nome: Mount Doom
+  categoria: Land
+  eixo: null
+  nota: pain land BR que ainda drena cada oponente; flavor do comandante.
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  tipo: Legendary Land
+  oracle: '{T}, Pay 1 life: Add {B} or {R}.
+
+    {1}{B}{R}, {T}: Mount Doom deals 1 damage to each opponent.
+
+    {5}{B}{R}, {T}, Sacrifice Mount Doom and a legendary artifact: Choose up to two creatures, then destroy
+    the rest. Activate only as a sorcery.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/258/mount-doom?utm_source=api
+  fetched: '2026-08-11'
+- nome: Shivan Reef
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {U} or {R}. This land deals 1 damage to you.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/404/shivan-reef?utm_source=api
+  fetched: '2026-08-11'
+- nome: Sulfur Falls
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control an Island or a Mountain.
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/269/sulfur-falls?utm_source=api
+  fetched: '2026-08-11'
+- nome: Stormcarved Coast
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control two or more other lands.
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/sos/263/stormcarved-coast?utm_source=api
+  fetched: '2026-08-11'
+- nome: Frostboil Snarl
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'As this land enters, you may reveal an Island or Mountain card from your hand. If you don''t,
+    this land enters tapped.
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/246/frostboil-snarl?utm_source=api
+  fetched: '2026-08-11'
+- nome: Izzet Boilerworks
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    When this land enters, return a land you control to its owner''s hand.
+
+    {T}: Add {U}{R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/302/izzet-boilerworks?utm_source=api
+  fetched: '2026-08-11'
+- nome: Great Hall of the Citadel
+  categoria: Land
+  eixo: null
+  nota: '{1},{T}: dois manas de qualquer cor so para magicas LENDARIAS — fixing para o comandante {3}{U}{B}{R}
+    e as 6 lendarias do deck.'
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {1}, {T}: Add two mana in any combination of colors. Spend this mana only to cast legendary spells.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/254/great-hall-of-the-citadel?utm_source=api
+  fetched: '2026-08-11'
+- &id001
+  nome: Swamp
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/321/swamp?utm_source=api
+  fetched: '2026-08-11'
+- *id001
+- *id001
+- *id001
+- *id001
+- *id001
+- &id002
+  nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-11'
+- *id002
+- *id002
+- *id002
+- *id002
+- &id003
+  nome: Island
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - U
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-08-11'
+- *id003
+- *id003
+- *id003
+- nome: Darkslick Shores
+  categoria: Land
+  eixo: null
+  nota: fonte U/B desvirada nos 3 primeiros land drops.
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control two or fewer other lands.
+
+    {T}: Add {U} or {B}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/281/darkslick-shores?utm_source=api
+  fetched: '2026-08-11'
+- nome: Spirebluff Canal
+  categoria: Land
+  eixo: null
+  nota: fonte U/R desvirada nos 3 primeiros land drops.
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control two or fewer other lands.
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otj/270/spirebluff-canal?utm_source=api
+  fetched: '2026-08-11'
+descartadas:
+- nome: Along the Crooked Way
+  motivo: amass exige criatura SAINDO do cemiterio; o deck tem 2 efeitos assim. Menace redundante com
+    Warg Rider e Great Ugly-Looking Goblin.
+  data: '2026-08-11'
+- nome: Bilbo, Luckwearer
+  motivo: draw-then-discard e Velocity, nao Card Advantage (sec.4); precisa conectar para fazer qualquer
+    coisa.
+  data: '2026-08-11'
+- nome: Dark Ritual
+  motivo: ritual de uso unico nao conta em Ramp (proportions.md sec.3) e {B}{B}{B} nao paga custos UBR.
+  data: '2026-08-11'
+- nome: Moria Scavenger
+  motivo: loot 1-por-1 (Velocity, nao Card Advantage); o amass ainda exige que o descarte seja criatura.
+  data: '2026-08-11'
+- nome: Rhovanion Rampager
+  motivo: os +1/+1 counters vao no Lobo, nao no Army — engorda o corpo errado.
+  data: '2026-08-11'
+- nome: Gandalf, Friend of the Shire
+  motivo: 'corte de flavor — Gandalf ajudando o Sauron e dissonante (Principio 5). Custo assumido: -1
+    Card Advantage e -1 payoff do Anel.'
+  data: '2026-08-11'
+- nome: Gathering of Darkness
+  motivo: 4 manas, sorcery, amass pontual; a metade de reanimacao enfraqueceu com o corte de 3 criaturas.
+  data: '2026-08-11'
+- nome: Rage into the Valley
+  motivo: amass pontual mais fraco (3 manas por amass 2 + cantrip); slot convertido em PROTECAO DO ARMY,
+    que estava na Armadilha das 4 copias.
+  data: '2026-08-11'
+- nome: Reliquary Tower
+  motivo: redundante com Thought Vessel ('no maximum hand size') e produzia so {C} num deck apertado de
+    fontes de cor.
+  data: '2026-08-11'
+- nome: Thought Vessel
+  motivo: rock incolor num deck de 3 cores; slot convertido em fonte de azul, que estava em 47% (piso
+    do mana-base.md e 50%).
+  data: '2026-08-11'
+color_identity:
+- U
+- B
+- R

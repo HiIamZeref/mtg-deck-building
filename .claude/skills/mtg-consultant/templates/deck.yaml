@@ -1,0 +1,30 @@
+# Fonte da verdade do deck. Campos técnicos (mv/cores/tipo/oracle/terreno/
+# game_changer/fetched) são preenchidos por `card.py --fill` e NUNCA editados
+# à mão. Campos de julgamento (categoria/eixo/nota/wipe) são humanos.
+deck: <slug>
+commander: <Nome do Comandante>
+color_identity: [<R>, <G>]
+bracket_alvo: 3
+turno_alvo: 6
+musa: musa.md
+atualizado: <AAAA-MM-DD>
+
+# Espelha os eixos do musa.md. A janela alimenta a régua de cópias.
+eixos:
+  - id: <NOME DO EIXO>
+    janela: early        # early=12 | mid=8 | late=5-6
+    query: <query Scryfall>
+
+cards:
+  - nome: <Nome exato da carta>
+    categoria: <Land|Ramp|Card Advantage|Targeted Disruption|Mass Disruption|Plan Card|Commander>
+    eixo: <NOME DO EIXO ou null>
+    nota: <por que esta carta está aqui — opcional, mas é o mais valioso>
+    # wipe: true        # só em Mass Disruption que seja varredura REAL
+    # --- daqui para baixo, preenchido por card.py ---
+    # mv, custo, cores, tipo, oracle, layout, terreno, mdfc, game_changer, fetched
+
+descartadas:
+  - nome: <Carta avaliada e recusada>
+    motivo: <por que não entrou — evita que a mesma sugestão volte>
+    data: <AAAA-MM-DD>
