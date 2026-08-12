@@ -886,9 +886,27 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/2x2/237/kambal-consul-of-allocation?utm_source=api
   fetched: '2026-08-11'
-- nome: Kefka's Tower
+- nome: Bolas's Citadel
   eixo: Finisher
   categoria: Plan Card
+  nota: print alternativo 'Kefka's Tower' (Final Fantasy)
+  mv: 6.0
+  custo: '{3}{B}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Artifact
+  oracle: 'You may look at the top card of your library any time.
+
+    You may play lands and cast spells from the top of your library. If you cast a spell this way, pay
+    life equal to its mana value rather than pay its mana cost.
+
+    {T}, Sacrifice ten nonland permanents: Each opponent loses 10 life.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/war/79/bolass-citadel?utm_source=api
+  fetched: '2026-08-12'
 - nome: Krile Baldesion
   eixo: Reanimate
   categoria: Card Advantage

@@ -32,8 +32,9 @@ Y'shtola", motivado pelo set Marvel Super Heroes (MSH/MSC, 26/06/2026).
 
 5. **Mass Disruption em 3/6** e **Plan Card em 25/30** (desvio significativo).
 
-6. **0 game changers** → a lista é hoje **Bracket 2**, não 3. Há teto de poder
-   sobrando dentro do bracket-alvo declarado.
+6. **1 game changer** (Bolas's Citadel). A lista já é legalmente **Bracket 3**
+   (o teto é 3 GCs). Sobram 2 slots de GC, que o Felipe optou por **não** usar
+   com tutores/cartas "absurdas".
 
 ### Decisões tomadas
 
@@ -47,12 +48,45 @@ Y'shtola", motivado pelo set Marvel Super Heroes (MSH/MSC, 26/06/2026).
 - **Cost Reducer mantido e promovido.** Redução de custo não altera mana value,
   então reducers aumentam o número de gatilhos por turno em vez de anulá-los.
 
-### Pendências para a sessão 2
+- **"Kefka's Tower" resolvido:** é o print de Final Fantasy de **Bolas's
+  Citadel** (informado pelo Felipe). Corrigido no `deck.yaml` com `nota`.
+- **Bracket 3 confirmado pelo Felipe**, com a ressalva explícita: *sem tutores
+  rápidos nem game changers "absurdos"*. Registrado como restrição do deck.
+- **Orçamento:** sem teto rígido; recomendar o melhor e decrementar sob demanda.
 
-- **"Kefka's Tower" não existe no Scryfall.** Nome a confirmar com o Felipe —
-  única carta da lista sem oracle text.
-- **5º eixo a definir** (o slot liberado pela fusão Stax + Spell Punish).
-- Confirmar turno-alvo (assumido T8) e Bracket real pretendido.
+## 2026-08-12 — Pesquisa EDHREC (pedida pelo Felipe)
+
+Fonte: `edhrec.com/commanders/yshtola-nights-blessed`. Temas adotados pela
+comunidade: **Control (2.9K) · Spellslinger (1.8K) · Lifegain (1.1K) ·
+Burn (827)**.
+
+### Achados que mudam o plano
+
+1. **Delney, Streetwise Lookout** (+31% sinergia) — *"If a triggered ability of a
+   creature you control with power 2 or less triggers, that ability triggers an
+   additional time."* **Y'shtola é 2/4 — power 2.** Delney **dobra o pingue
+   dela**. E dobra Papalymo (1/2), Kambal (2/3), Council of Reeds (2/2) e os
+   tokens de Wizard (0/1). É "mais uma cópia de cada pinger" em uma carta de 3.
+2. **Rite of Replication** (+14%) — kicker {5} cria **cinco** cópias. Com Council
+   of Reeds ou Sakashima em campo, são cinco Y'shtolas. MV 4 (kicker não muda
+   mana value), então ela mesma liga o gatilho.
+3. **Multiversal Recruitment é a carta nova nº 1** do comandante no EDHREC — a
+   comunidade chegou ao mesmo eixo de cópia por conta própria.
+4. **O ganho de vida da Y'shtola é texto morto hoje.** O deck ganha vida e não
+   faz nada com ela. Pool de conversão vida→dreno em WUB: **12 cartas**
+   (Vito, Sanguine Bond, Exquisite Blood, Cliffhaven Vampire, Marauding
+   Blight-Priest, Vizkopa Guildmage, Starscape Cleric, Oloro, Defiant Bloodlord,
+   Epicure of Blood, + Enduring Tenacity e South Wind Avatar já na lista).
+5. **Enduring Tenacity e South Wind Avatar estavam cotadas a corte pelo Felipe** —
+   são justamente as duas peças desse motor que ele já tem.
+
+### Outras cartas de alta sinergia verificadas
+
+Emet-Selch of the Third Seat (+45%, recasta instant/sorcery do cemitério quando
+oponentes perdem vida), Lyse Hext (+44%, noncreature spells custam {1} menos),
+G'raha Tia, Scion Reborn (+30%), Hermes, Overseer of Elpis (+21%), Circle of
+Power (+33%, mais um token de Wizard pinger), Relic of Legends (+43%, já na
+lista), Aetherflux Reservoir (wincon alternativo de lifegain).
 
 ### Cartas avaliadas e ainda não decididas (pool do eixo de cópia)
 
