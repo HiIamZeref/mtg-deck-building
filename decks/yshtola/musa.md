@@ -63,11 +63,16 @@ A estratégia subverte isso em três frentes:
 
 *(estrutura-alvo — 5 eixos, dentro do máximo do Princípio 6)*
 
-- id: **MULTIPLICACAO DE PINGUE** | janela: mid | query: `id<=wub f:commander ((o:"isn't legendary" or o:"except his name is") o:copy) or (o:"you cast a noncreature spell" o:"each opponent")`
-- id: **COST REDUCER** | janela: mid | query: `id<=wub f:commander o:"spells you cast cost" o:"less to cast"`
-- id: **PRISAO E TAXA** | janela: mid | query: `id<=wub f:commander (o:"whenever an opponent casts" or o:"can't attack you" or o:"unless its controller pays")`
-- id: **PROTECAO** | janela: late | query: `id<=wub f:commander (o:"hexproof" or o:"indestructible") cmc<=3`
-- id: **5º EIXO** | janela: — | *A DEFINIR com o Felipe (ver decisions.md)*
+- id: **MULTIPLICACAO DE PINGUE** | janela: mid | query: `id<=wub f:commander ((o:"isn't legendary" or o:"except his name is") o:copy) or (o:"you cast a noncreature spell" o:"each opponent")` — **10/8 ✅**
+- id: **VIDA -> DRENO** | janela: mid | query: `id<=wub f:commander o:"whenever you gain life" o:"loses"` — **7/8**
+- id: **PRISAO E TAXA** | janela: mid | query: `id<=wub f:commander (o:"whenever an opponent casts" or o:"unless its controller pays")` — **5/8 ⚠️**
+- id: **COST REDUCER** | janela: late | query: `id<=wub f:commander o:"noncreature spells you cast cost"` — **3/6 ⚠️**
+- id: **PROTECAO** | janela: late | query: `id<=wub f:commander (o:"hexproof" or o:"indestructible") cmc<=3` — **3/6 ⚠️**
+
+**Recursão é CRITÉRIO transversal, não eixo.** Não tem orçamento de slots: em
+empate entre duas cartas para um slot de Card Advantage, Mass Disruption ou
+Targeted Disruption, ganha a que tem flashback/rebound **e MV ≥ 3** — porque
+custo alternativo não muda mana value, então ela liga a Y'shtola **duas vezes**.
 
 ## Teste das 3 Perguntas, ancorado neste deck
 
