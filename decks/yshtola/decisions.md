@@ -80,6 +80,67 @@ Burn (827)**.
 5. **Enduring Tenacity e South Wind Avatar estavam cotadas a corte pelo Felipe** —
    são justamente as duas peças desse motor que ele já tem.
 
+## 2026-08-12 — Pesquisa do eixo de recursão (pedida pelo Felipe)
+
+O Felipe tinha desistido do eixo por "não achar redundância suficiente" para o
+Emet-Selch. **O diagnóstico é de enquadramento, não de pool.** Ele procurou
+*motores* de recursão — em Esper são poucos e caros. A redundância está nos
+**feitiços que se recuperam sozinhos**.
+
+Contagem real em WUB (`f:commander`):
+- **81** cartas que permitem castar do cemitério (motores)
+- **100+** feitiços **não-criatura de MV ≥ 3** com flashback/escape/rebound/
+  jump-start/foretell/aftermath/disturb
+
+### O fato de regra que faz o eixo valer
+
+**Custo alternativo não muda mana value.** Um flashback de MV 4 castado do
+cemitério por {1}{U} **continua MV 4** e **liga a Y'shtola de novo**. Cada carta
+de flashback/rebound MV ≥ 3 é, portanto, **dois gatilhos por carta**. O eixo de
+recursão não é "valor"; é um **multiplicador de pingue disfarçado de compra**.
+
+Ressalva: **foretell não dá dois casts** (é diluição de custo entre turnos, um
+único cast). Flashback, jump-start e rebound dão dois de fato.
+
+### Motores verificados (WUB)
+
+| Carta | Custo | Leitura |
+|---|---|---|
+| Emet-Selch of the Third Seat | {2}{U}{B} | recasta instant/sorcery do GY **sempre que oponentes perdem vida** — ou seja, a cada pingue. O melhor motor para este deck. |
+| Gale, Waterdeep Prodigy | {2}{U} | ao castar instant/sorcery da mão, casta do GY o *outro* tipo. Motor repetível barato. |
+| Emet-Selch, Unsundered | {1}{U}{B} | transforma com 14 cards no GY → joga cartas do GY na sua vez. Lento, mas teto alto. |
+| Yawgmoth's Will | {2}{B} | turno único explosivo, MV 3 (liga a Y'shtola). Não é game changer. |
+| The Mirari Conjecture | {4}{U} | cap. III copia todo instant/sorcery do turno. **Atenção: cópia não é cast — não gera pingue.** |
+| Founding the Third Path | {1}{U} | MV 2, não liga o gatilho. Baixa prioridade aqui. |
+
+### Feitiços auto-recursivos com double-duty (o achado importante)
+
+Estes **não precisam de orçamento de eixo** — ocupam slots que o deck já precisa
+preencher em Card Advantage / Mass Disruption / Targeted Disruption, e entregam
+o segundo gatilho de graça:
+
+| Carta | MV | Categoria que já preenche | Casts |
+|---|---|---|---|
+| Divine Reckoning | 4 | **Mass Disruption** (buraco 3/6) | 2 (flashback) |
+| Doomskar | 5 | **Mass Disruption** (buraco 3/6) | 1 (foretell) |
+| Deep Analysis | 4 | Card Advantage | 2 (flashback) |
+| Chemister's Insight | 4 | Card Advantage | 2 (jump-start) |
+| Memory Deluge | 4 | Card Advantage | 2 (flashback) |
+| Echo of Eons | 6 | Card Advantage (wheel) | 2 (flashback) |
+| Consuming Vapors | 4 | Targeted Disruption | 2 (rebound) |
+| Mystical Teachings | 4 | Tutor / TD | 2 (flashback) |
+| **Cackling Counterpart** | 3 | **MULTIPLICAÇÃO DE PINGUE** | 2 (flashback) |
+| **Multiversal Recruitment** | 4 | **MULTIPLICAÇÃO DE PINGUE** | 2 (flashback) |
+| **Quantum Misalignment** | 5 | **MULTIPLICAÇÃO DE PINGUE** | 2 (rebound) |
+
+### Conclusão estrutural proposta
+
+Recursão **não precisa ser um eixo próprio**. É um **critério de seleção**
+aplicado às categorias que o deck já vai preencher de qualquer jeito. Isso
+libera o 5º eixo para **Vida → Dreno**, que *precisa* de slots dedicados (Vito e
+Sanguine Bond não fazem mais nada além disso). O Felipe fica com as duas coisas
+sem estourar o Princípio 6.
+
 ### Outras cartas de alta sinergia verificadas
 
 Emet-Selch of the Third Seat (+45%, recasta instant/sorcery do cemitério quando
