@@ -217,3 +217,17 @@ categorias na referência. Eixo central em 9 cópias (janela mid pede 8).
 
 Lacunas conhecidas e assumidas: Mass Disruption 3/6 · Prisão e Taxa 5/8 ·
 Proteção 3/6 · Cost Reducer 4/6.
+
+### Ajuste — Stroke of Midnight no lugar de Deadly Rollick
+
+Pedido do Felipe: ele tem a carta física (print de Final Fantasy).
+
+**Concordo, e por um motivo além da disponibilidade:** Stroke of Midnight
+{2}{W} destrói **qualquer nonland permanent**, não só criatura. Este deck vive
+de encantamentos de prisão e precisa responder a Enchantment/Artifact adversário
+— Deadly Rollick não fazia isso. MV 3 continua ligando a Y'shtola.
+
+Contrapartida registrada: Deadly Rollick sai **de graça** quando você controla o
+comandante (e ainda assim é MV 4, ligando o gatilho sem gastar mana). Stroke
+cobra 3 e dá um token 1/1 ao oponente. Troca de **eficiência de mana por
+flexibilidade de alvo** — correta para este deck.

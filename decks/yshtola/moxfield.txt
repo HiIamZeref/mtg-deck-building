@@ -21,7 +21,6 @@ Deck
 1 Cornered by Black Mages
 1 Council of Reeds
 1 Darkwater Catacombs
-1 Deadly Rollick
 1 Debt to the Deathless
 1 Decanter of Endless Water
 1 Desolate Mire
@@ -79,6 +78,7 @@ Deck
 1 South Wind Avatar
 1 Spark Double
 1 Stormscape Familiar
+1 Stroke of Midnight
 1 Sublime Epiphany
 1 Sunken Hollow
 1 Sunken Ruins

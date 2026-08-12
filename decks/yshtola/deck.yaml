@@ -1723,22 +1723,21 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/shm/166/helm-of-the-ghastlord?utm_source=api
   fetched: '2026-08-12'
-- nome: Deadly Rollick
+- nome: Stroke of Midnight
   categoria: Targeted Disruption
   eixo: null
-  mv: 4.0
-  custo: '{3}{B}'
+  nota: print de Final Fantasy; carta fisica do Felipe
+  mv: 3.0
+  custo: '{2}{W}'
   cores:
-  - B
+  - W
   tipo: Instant
-  oracle: 'If you control a commander, you may cast this spell without paying its mana cost.
-
-    Exile target creature.'
+  oracle: Destroy target nonland permanent. Its controller creates a 1/1 white Human creature token.
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/cmm/147/deadly-rollick?utm_source=api
+  scryfall_uri: https://scryfall.com/card/tdc/132/stroke-of-midnight?utm_source=api
   fetched: '2026-08-12'
 descartadas:
 - nome: Authority of the Consuls
@@ -1776,6 +1775,10 @@ descartadas:
   data: '2026-08-12'
 - nome: Sigil of Sleep
   motivo: ja usada no deck do Vivi (Principio 7); o deck tem TD suficiente sem ela
+  data: '2026-08-12'
+- nome: Deadly Rollick
+  motivo: trocada por Stroke of Midnight — o Felipe tem a carta fisica (print FF) e ela atinge qualquer
+    nonland permanent, nao so criatura
   data: '2026-08-12'
 color_identity:
 - W
