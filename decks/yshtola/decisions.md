@@ -160,3 +160,60 @@ Cópias por renome: Chameleon, Master of Disguise {3}{U} (+mayhem), Impossible
 Man {2}{U}, Taskmaster, Mercenary Mimic {2}{U}{B}. Pingers extras: The Destined
 Black Mage {2}{B}, Circle of Power {3}{B}. Cópia de habilidade: Echo, Perceptive
 Prodigy {2}{U}.
+
+## 2026-08-12 — Revisão 1 (final, após decisões do Felipe)
+
+O Felipe revisou a tabela Tirar|Colocar linha a linha. **9 cortes aceitos,
+5 recusados, 4 entradas seguradas, 2 substituições dele.**
+
+### Aceito e aplicado
+
+Cortes: Mai, Scornful Striker · Diabolic Tutor · Torment of Hailfire ·
+Hullbreaker Horror · Cut a Deal · Tataru Taru · Krile Baldesion ·
+Authority of the Consuls · Black Mage's Rod.
+
+Entradas: Council of Reeds · Sakashima of a Thousand Faces ·
+Multiversal Recruitment · Rite of Replication · Spark Double ·
+Chameleon, Master of Disguise · Vito, Thorn of the Dusk Rose · Sanguine Bond ·
+Emet-Selch of the Third Seat.
+
+### Recusado pelo Felipe (cartas mantidas) — **não repropor sem motivo novo**
+
+- **Baleful Strix, Stormscape Familiar, Fellwar Stone, Bender's Waterskin,
+  Scavenger Grounds** — mantidas por decisão dele.
+- **Delney, Streetwise Lookout** — segurada por **preço**; ele não tem a carta.
+  O efeito (dobrar gatilho de power ≤2) segue sendo o melhor upgrade isolado do
+  deck. Repropor quando/se o preço deixar de ser barreira.
+- **Toxic Deluge e Divine Reckoning** — wipes segurados. Consequência
+  registrada: **Mass Disruption fica em 3/6**, o maior desvio da lista. É
+  decisão consciente dele, não lacuna acidental.
+
+### Substituições propostas pelo Felipe (melhores que as minhas)
+
+- **Valeria Richards, Precocious** {3}{U} em vez de Lyse Hext. Melhor escolha:
+  reduz noncreature em {1} **e** compra no primeiro noncreature de cada turno —
+  tapa Cost Reducer e Card Advantage no mesmo slot.
+
+### Princípio 7 — Curiosity, Ophidian Eye e Sigil of Sleep cortadas
+
+Repetiam com o deck do Vivi. **Concordo com o corte, com uma ressalva
+registrada:** as duas primeiras eram o motor de compra mais forte do deck —
+o gatilho da Y'shtola é *"deals 2 damage to each opponent"*, então cada feitiço
+MV ≥ 3 comprava **3 cartas** (uma por oponente).
+
+O pool de "dano não-combate → compra" em WUB tem só **13 cartas**. Substituto
+funcional escolhido: **Helm of the Ghastlord** {3}{U/B}. Custo honesto da troca:
+MV 4 contra MV 1 da Curiosity — a função sobrevive, mas muito mais lenta.
+
+**Alternativa ainda não usada: Tandem Lookout** {2}{U}. Soulbond com a Y'shtola
+dá o mesmo texto de compra, é MV 3 (liga o gatilho ao ser castada) e, por ser
+criatura, não sofre o 2-por-1 das auras. Candidata forte para o próximo slot.
+
+### Estado após revisão 1
+
+Land 37 · Ramp 10 · CA 11 · TD 10 · **MD 3** · Plan 28. Cinco das seis
+categorias na referência. Eixo central em 9 cópias (janela mid pede 8).
+1 game changer (Bolas's Citadel).
+
+Lacunas conhecidas e assumidas: Mass Disruption 3/6 · Prisão e Taxa 5/8 ·
+Proteção 3/6 · Cost Reducer 4/6.

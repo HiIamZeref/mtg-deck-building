@@ -10,6 +10,8 @@ Deck
 1 Archmage Emeritus
 1 Archmage of Runes
 1 Avatar's Wrath
+1 Baleful Strix
+1 Bender's Waterskin
 1 Bolas's Citadel
 1 Chameleon, Master of Disguise
 1 Choked Estuary
@@ -18,21 +20,20 @@ Deck
 1 Contaminated Aquifer
 1 Cornered by Black Mages
 1 Council of Reeds
-1 Curiosity
 1 Darkwater Catacombs
+1 Deadly Rollick
 1 Debt to the Deathless
 1 Decanter of Endless Water
-1 Delney, Streetwise Lookout
 1 Desolate Mire
 1 Dig Through Time
 1 Disallow
-1 Divine Reckoning
 1 Drowned Catacomb
 1 Eel Umbra
 1 Emet-Selch of the Third Seat
 1 Enduring Tenacity
 1 Exotic Orchard
 1 Exsanguinate
+1 Fellwar Stone
 1 Fetid Heath
 1 Final Judgment
 1 Forbid
@@ -41,6 +42,7 @@ Deck
 1 Glacial Fortress
 1 Godless Shrine
 1 Hallowed Fountain
+1 Helm of the Ghastlord
 1 Idyllic Beachfront
 1 Imprisoned in the Moon
 1 Into the Story
@@ -49,12 +51,9 @@ Deck
 1 Island
 1 Isolated Chapel
 1 Kambal, Consul of Allocation
-1 Lyse Hext
 1 Multiversal Recruitment
 1 Mystic Remora
 1 Norn's Annex
-1 Ophidian Eye
-1 Otawara, Soaring City
 1 Painful Quandary
 1 Papalymo Totolymo
 1 Path of Ancestry
@@ -71,14 +70,15 @@ Deck
 1 Rite of Replication
 1 Sakashima of a Thousand Faces
 1 Sanguine Bond
+1 Scavenger Grounds
 1 Selfless Savior
 1 Shineshadow Snarl
-1 Sigil of Sleep
 1 Skycloud Expanse
 1 Snuff Out
 1 Sol Ring
 1 South Wind Avatar
 1 Spark Double
+1 Stormscape Familiar
 1 Sublime Epiphany
 1 Sunken Hollow
 1 Sunken Ruins
@@ -94,9 +94,9 @@ Deck
 1 Talisman of Hierarchy
 1 Talisman of Progress
 1 Thought Vessel
-1 Toxic Deluge
 1 Transpose
 1 Underground River
+1 Valeria Richards, Precocious
 1 Vindicate
 1 Vito, Thorn of the Dusk Rose
 1 Void Rend

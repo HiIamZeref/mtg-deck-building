@@ -278,23 +278,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/fin/93/cornered-by-black-mages?utm_source=api
   fetched: '2026-08-11'
-- nome: Curiosity
-  eixo: null
-  categoria: Card Advantage
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Enchantment — Aura
-  oracle: 'Enchant creature
-
-    Whenever enchanted creature deals damage to an opponent, you may draw a card.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/jmp/147/curiosity?utm_source=api
-  fetched: '2026-08-11'
 - nome: Darkwater Catacombs
   eixo: null
   categoria: Land
@@ -802,25 +785,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/cmm/829/norns-annex?utm_source=api
   fetched: '2026-08-11'
-- nome: Ophidian Eye
-  eixo: null
-  categoria: Card Advantage
-  mv: 3.0
-  custo: '{2}{U}'
-  cores:
-  - U
-  tipo: Enchantment — Aura
-  oracle: 'Flash (You may cast this spell any time you could cast an instant.)
-
-    Enchant creature
-
-    Whenever enchanted creature deals damage to an opponent, you may draw a card.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tsp/70/ophidian-eye?utm_source=api
-  fetched: '2026-08-11'
 - nome: Painful Quandary
   eixo: Prisao e Taxa
   categoria: Plan Card
@@ -1067,24 +1031,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/soc/403/shineshadow-snarl?utm_source=api
-  fetched: '2026-08-11'
-- nome: Sigil of Sleep
-  eixo: null
-  categoria: Targeted Disruption
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Enchantment — Aura
-  oracle: 'Enchant creature
-
-    Whenever enchanted creature deals damage to a player, return target creature that player controls
-    to its owner''s hand.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/ddi/25/sigil-of-sleep?utm_source=api
   fetched: '2026-08-11'
 - nome: Skycloud Expanse
   eixo: null
@@ -1496,24 +1442,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/trk/306/watery-grave?utm_source=api
   fetched: '2026-08-11'
-- nome: Otawara, Soaring City
-  categoria: Land
-  eixo: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - U
-  tipo: Legendary Land
-  oracle: '{T}: Add {U}.
-
-    Channel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker
-    to its owner''s hand. This ability costs {1} less to activate for each legendary creature you control.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/neo/271/otawara-soaring-city?utm_source=api
-  fetched: '2026-08-12'
 - nome: Emet-Selch of the Third Seat
   categoria: Card Advantage
   eixo: null
@@ -1532,43 +1460,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/fic/81/emet-selch-of-the-third-seat?utm_source=api
-  fetched: '2026-08-12'
-- nome: Toxic Deluge
-  categoria: Mass Disruption
-  eixo: null
-  wipe: true
-  mv: 3.0
-  custo: '{2}{B}'
-  cores:
-  - B
-  tipo: Sorcery
-  oracle: 'As an additional cost to cast this spell, pay X life.
-
-    All creatures get -X/-X until end of turn.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/msc/161/toxic-deluge?utm_source=api
-  fetched: '2026-08-12'
-- nome: Divine Reckoning
-  categoria: Mass Disruption
-  eixo: null
-  wipe: true
-  mv: 4.0
-  custo: '{2}{W}{W}'
-  cores:
-  - W
-  tipo: Sorcery
-  oracle: 'Each player chooses a creature they control. Destroy the rest.
-
-    Flashback {5}{W}{W} (You may cast this card from your graveyard for its flashback cost. Then exile
-    it.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/c19/62/divine-reckoning?utm_source=api
   fetched: '2026-08-12'
 - nome: Council of Reeds
   categoria: Plan Card
@@ -1607,24 +1498,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/cmr/89/sakashima-of-a-thousand-faces?utm_source=api
-  fetched: '2026-08-12'
-- nome: Delney, Streetwise Lookout
-  categoria: Plan Card
-  eixo: Multiplicacao de Pingue
-  mv: 3.0
-  custo: '{2}{W}'
-  cores:
-  - W
-  tipo: Legendary Creature — Human Scout
-  oracle: 'Creatures you control with power 2 or less can''t be blocked by creatures with power 3 or greater.
-
-    If a triggered ability of a creature you control with power 2 or less triggers, that ability triggers
-    an additional time.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mkm/12/delney-streetwise-lookout?utm_source=api
   fetched: '2026-08-12'
 - nome: Multiversal Recruitment
   categoria: Plan Card
@@ -1730,35 +1603,146 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/c21/153/sanguine-bond?utm_source=api
   fetched: '2026-08-12'
-- nome: Lyse Hext
-  categoria: Plan Card
-  eixo: Cost Reducer
-  mv: 3.0
-  custo: '{1}{W}{U}'
+- nome: Baleful Strix
+  categoria: Card Advantage
+  eixo: null
+  mv: 2.0
+  custo: '{U}{B}'
   cores:
+  - B
   - U
-  - W
-  tipo: Legendary Creature — Human Rebel Monk
-  oracle: 'Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+  tipo: Artifact Creature — Bird
+  oracle: 'Flying, deathtouch
 
-    Noncreature spells you cast cost {1} less to cast.
-
-    As long as you''ve cast two or more noncreature spells this turn, Lyse Hext has double strike.'
+    When this creature enters, draw a card.'
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/fic/88/lyse-hext?utm_source=api
+  scryfall_uri: https://scryfall.com/card/otc/215/baleful-strix?utm_source=api
+  fetched: '2026-08-12'
+- nome: Stormscape Familiar
+  categoria: Plan Card
+  eixo: Cost Reducer
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Creature — Bird
+  oracle: 'Flying
+
+    White spells and black spells you cast cost {1} less to cast.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tsb/32/stormscape-familiar?utm_source=api
+  fetched: '2026-08-12'
+- nome: Fellwar Stone
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color that a land an opponent controls could produce.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/74/fellwar-stone?utm_source=api
+  fetched: '2026-08-12'
+- nome: Bender's Waterskin
+  categoria: Ramp
+  eixo: null
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: 'Untap this artifact during each other player''s untap step.
+
+    {T}: Add one mana of any color.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tla/255/benders-waterskin?utm_source=api
+  fetched: '2026-08-12'
+- nome: Scavenger Grounds
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land — Desert
+  oracle: '{T}: Add {C}.
+
+    {2}, {T}, Sacrifice a Desert: Exile all graveyards.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/263/scavenger-grounds?utm_source=api
+  fetched: '2026-08-12'
+- nome: Valeria Richards, Precocious
+  categoria: Card Advantage
+  eixo: Cost Reducer
+  mv: 4.0
+  custo: '{3}{U}'
+  cores:
+  - U
+  tipo: Legendary Creature — Human Scientist Hero
+  oracle: 'Noncreature spells you cast cost {1} less to cast.
+
+    Whenever you cast your first noncreature spell each turn, draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/38/valeria-richards-precocious?utm_source=api
+  fetched: '2026-08-12'
+- nome: Helm of the Ghastlord
+  categoria: Card Advantage
+  eixo: null
+  mv: 4.0
+  custo: '{3}{U/B}'
+  cores:
+  - B
+  - U
+  tipo: Enchantment — Aura
+  oracle: 'Enchant creature
+
+    As long as enchanted creature is blue, it gets +1/+1 and has "Whenever this creature deals damage
+    to an opponent, draw a card."
+
+    As long as enchanted creature is black, it gets +1/+1 and has "Whenever this creature deals damage
+    to an opponent, that player discards a card."'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/shm/166/helm-of-the-ghastlord?utm_source=api
+  fetched: '2026-08-12'
+- nome: Deadly Rollick
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 4.0
+  custo: '{3}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: 'If you control a commander, you may cast this spell without paying its mana cost.
+
+    Exile target creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/147/deadly-rollick?utm_source=api
   fetched: '2026-08-12'
 descartadas:
 - nome: Authority of the Consuls
   motivo: MV 1 nao liga a comandante; o mais fraco do pacote de prisao
-  data: '2026-08-12'
-- nome: Baleful Strix
-  motivo: zero sinergia com o plano; falha nas 3 perguntas
-  data: '2026-08-12'
-- nome: Bender's Waterskin
-  motivo: rock de 3 que produz 1 mana; slot melhor aproveitado no eixo
   data: '2026-08-12'
 - nome: Black Mage's Rod
   motivo: pinger mais fraco do eixo; equip {3} e token 1/1
@@ -1769,9 +1753,6 @@ descartadas:
 - nome: Diabolic Tutor
   motivo: 4 manas sem impacto de board; Bracket 3 sem tutores absurdos
   data: '2026-08-12'
-- nome: Fellwar Stone
-  motivo: depende dos terrenos dos oponentes; instavel em deck de 3 cores
-  data: '2026-08-12'
 - nome: Hullbreaker Horror
   motivo: 7 manas; curva alta demais para o turno-alvo
   data: '2026-08-12'
@@ -1781,17 +1762,20 @@ descartadas:
 - nome: Mai, Scornful Striker
   motivo: pune VOCE mais que os oponentes — este deck casta mais noncreature que a mesa
   data: '2026-08-12'
-- nome: Scavenger Grounds
-  motivo: 'anti-sinergia: exila nosso proprio cemiterio, que agora alimenta flashback/Emet-Selch'
-  data: '2026-08-12'
-- nome: Stormscape Familiar
-  motivo: so reduz W e B; o pacote novo de copia e todo azul
-  data: '2026-08-12'
 - nome: Tataru Taru
   motivo: MV 2, compra unica, sem interacao com copias
   data: '2026-08-12'
 - nome: Torment of Hailfire
   motivo: terceiro X-finisher redundante com Debt to the Deathless e Exsanguinate
+  data: '2026-08-12'
+- nome: Curiosity
+  motivo: ja usada no deck do Vivi (Principio 7); funcao preservada por Helm of the Ghastlord
+  data: '2026-08-12'
+- nome: Ophidian Eye
+  motivo: ja usada no deck do Vivi (Principio 7); mesma funcao de Curiosity
+  data: '2026-08-12'
+- nome: Sigil of Sleep
+  motivo: ja usada no deck do Vivi (Principio 7); o deck tem TD suficiente sem ela
   data: '2026-08-12'
 color_identity:
 - W
