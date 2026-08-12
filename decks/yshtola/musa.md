@@ -4,7 +4,8 @@
 > a mudança é **registrada no histórico**, nunca sobrescrita.
 
 **Identidade de cor:** Esper — WUB
-**Bracket-alvo:** 3 (Upgraded) — *a lista atual tem 0 game changers, ou seja, hoje é Bracket 2*
+**Bracket-alvo:** 3 (Upgraded) — 1 game changer (Bolas's Citadel) de um teto de 3.
+Restrição declarada pelo Felipe: **sem tutores rápidos nem game changers "absurdos"**.
 **Turno-alvo de vitória:** T8 *(a confirmar com o Felipe)*
 **Modo usado:** Template Completo (A) — Workflow B (deck existente)
 
@@ -41,8 +42,7 @@ A estratégia subverte isso em três frentes:
    e Sakashima of a Thousand Faces desligam a legend rule inteira e liberam
    qualquer clone genérico.
 2. **Redundância pelo efeito, não pela carta.** Papalymo Totolymo e os tokens de
-   Wizard (Cornered by Black Mages, Transpose, Black Mage's Rod, Circle of
-   Power) têm a *mesma* habilidade da Y'shtola **sem a restrição de MV ≥ 3**.
+   Wizard (Cornered by Black Mages, Transpose, Circle of Power) têm a *mesma* habilidade da Y'shtola **sem a restrição de MV ≥ 3**.
    São a versão barata e cedo do mesmo eixo.
 3. **Cost Reducer é aliado do gatilho, não concorrente.** Redução de custo mexe
    no *total cost*, não no *mana cost* — logo **não muda o mana value**. Um
@@ -56,8 +56,8 @@ A estratégia subverte isso em três frentes:
   ex. Debt to the Deathless (X=4 → 8)
 - **Total: 19 manas**
 - Teto do Bracket 3: **35**
-- Cabe? **Sim, com folga.** O gargalo não é mana — é **densidade de cópias**:
-  hoje o eixo tem 0 cartas reais.
+- Cabe? **Sim, com folga.** O gargalo era **densidade de cópias** — resolvido na
+  revisão 1: o eixo saiu de 0 cartas reais para 10.
 
 ## Eixos
 
