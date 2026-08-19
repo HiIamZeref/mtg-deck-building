@@ -1,0 +1,1945 @@
+deck: tannuk
+commander: Tannuk, Steadfast Second
+color_identity:
+- R
+bracket_alvo: 3
+turno_alvo: 6
+musa: musa.md
+atualizado: &id003 2026-08-19
+eixos:
+- id: BOMBA DE ALUGUEL
+  janela: mid
+  query: (t:artifact mv>=6 -t:land) or (c:r t:creature mv>=6)
+- id: MOTOR DE COPIA
+  janela: mid
+  query: id<=r (o:"copy of that creature" or o:"copy of target artifact" or o:"copy of any artifact" or
+    o:"copy of equipped creature") -t:land
+- id: MULTIPLICADOR DE COMBATE
+  janela: mid
+  query: id<=r o:"additional combat phase" -t:land
+- id: HABILITADOR DE WARP
+  janela: early
+  query: id<=r (o:"add {C}" or o:"add {R}" or o:"Treasure token") cmc<=3 -t:land
+cards:
+- nome: Tannuk, Steadfast Second
+  categoria: Commander
+  eixo: HABILITADOR DE WARP
+  nota: converte toda a mao em feiticos de 3 manas e distribui haste. Enabler puro.
+  mv: 4.0
+  custo: '{2}{R}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Kavu Pilot
+  oracle: 'Other creatures you control have haste.
+
+    Artifact cards and red creature cards in your hand have warp {2}{R}. (You may cast a card from your
+    hand for its warp cost. Exile that permanent at the beginning of the next end step, then you may cast
+    it from exile on a later turn.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/eoe/162/tannuk-steadfast-second?utm_source=api
+  fetched: '2026-08-18'
+- nome: Sol Ring
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: repeticao aceita (decks/repeticoes-ok.md). T1 Sol Ring = Tannuk no T2-3.
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add {C}{C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/211/sol-ring?utm_source=api
+  fetched: '2026-08-18'
+- nome: Arcane Signet
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: rock de 2 espelhando o custo 4 do comandante (Tannuk no T3).
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/191/arcane-signet?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mind Stone
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: rock de 2 que vira compra no late. NAO conta em Card Advantage (secao 4).
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add {C}.
+
+    {1}, {T}, Sacrifice this artifact: Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/76/mind-stone?utm_source=api
+  fetched: '2026-08-18'
+- nome: Thought Vessel
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: rock de 2 sem limite de mao - segura as bombas gordas e o excesso do One Ring.
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: 'You have no maximum hand size.
+
+    {T}: Add {C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/78/thought-vessel?utm_source=api
+  fetched: '2026-08-18'
+- nome: Worn Powerstone
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: 3 -> 2 manas. Um Powerstone no T3 = dois warps no T5.
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: 'This artifact enters tapped.
+
+    {T}: Add {C}{C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mh3/298/worn-powerstone?utm_source=api
+  fetched: '2026-08-18'
+- nome: Everflowing Chalice
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: escalavel; flexivel entre T2 e o late (Principio 3).
+  mv: 0.0
+  custo: '{0}'
+  cores: []
+  tipo: Artifact
+  oracle: 'Multikicker {2} (You may pay an additional {2} any number of times as you cast this spell.)
+
+    This artifact enters with a charge counter on it for each time it was kicked.
+
+    {T}: Add {C} for each charge counter on this artifact.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/eoc/137/everflowing-chalice?utm_source=api
+  fetched: '2026-08-18'
+- nome: Palladium Myr
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: dork de artefato - com Tannuk ele mesmo tem warp, e o haste deixa tapar no turno.
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact Creature — Myr
+  oracle: '{T}: Add {C}{C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/967/palladium-myr?utm_source=api
+  fetched: '2026-08-18'
+- nome: Solemn Simulacrum
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: criatura-artefato warpavel; ETB busca terreno e o corpo ataca com haste.
+  mv: 4.0
+  custo: '{4}'
+  cores: []
+  tipo: Artifact Creature — Golem
+  oracle: 'When this creature enters, you may search your library for a basic land card, put that card
+    onto the battlefield tapped, then shuffle.
+
+    When this creature dies, you may draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/215/solemn-simulacrum?utm_source=api
+  fetched: '2026-08-18'
+- nome: The One Ring
+  categoria: Card Advantage
+  eixo: null
+  nota: GAME CHANGER 1/3. Protecao de tudo por um turno + compra escalavel. Artefato = warpavel por 3
+    se precisar so da protecao.
+  mv: 4.0
+  custo: '{4}'
+  cores: []
+  tipo: Legendary Artifact
+  oracle: 'Indestructible
+
+    When The One Ring enters, if you cast it, you gain protection from everything until your next turn.
+
+    At the beginning of your upkeep, you lose 1 life for each burden counter on The One Ring.
+
+    {T}: Put a burden counter on The One Ring, then draw a card for each burden counter on The One Ring.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/ltr/246/the-one-ring?utm_source=api
+  fetched: '2026-08-18'
+- nome: Sunbird's Invocation
+  categoria: Card Advantage
+  eixo: HABILITADOR DE WARP
+  nota: A CARTA DO DECK. Warp nao altera o mana value da carta - warpar Blightsteel (MV 12) por 3 revela
+    o topo 12 e conjura um feitico gratis.
+  mv: 6.0
+  custo: '{5}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: Whenever you cast a spell from your hand, reveal the top X cards of your library, where X is
+    that spell's mana value. You may cast a spell with mana value X or less from among cards revealed
+    this way without paying its mana cost. Put the rest on the bottom of your library in a random order.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/c21/180/sunbirds-invocation?utm_source=api
+  fetched: '2026-08-18'
+- nome: Court of Ire
+  categoria: Card Advantage
+  eixo: null
+  nota: monarca = compra recorrente, e o deck defende a coroa com bombas hasteadas.
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: 'When this enchantment enters, you become the monarch.
+
+    At the beginning of your upkeep, this enchantment deals 2 damage to any target. If you''re the monarch,
+    it deals 7 damage instead.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmr/170/court-of-ire?utm_source=api
+  fetched: '2026-08-18'
+- nome: Combustible Gearhulk
+  categoria: Card Advantage
+  eixo: BOMBA DE ALUGUEL
+  nota: criatura-artefato warpavel por 3 - ETB compra 3 ou queima; ambos os modos servem.
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Artifact Creature — Construct
+  oracle: 'First strike
+
+    When this creature enters, target opponent may have you draw three cards. If the player doesn''t,
+    you mill three cards, then this creature deals damage to that player equal to the total mana value
+    of those cards.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/163/combustible-gearhulk?utm_source=api
+  fetched: '2026-08-18'
+- nome: Chaos Warp
+  categoria: Targeted Disruption
+  eixo: null
+  nota: unica resposta mono-vermelha a qualquer tipo de permanente.
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: The owner of target permanent shuffles it into their library, then reveals the top card of their
+    library. If it's a permanent card, they put it onto the battlefield.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/72/chaos-warp?utm_source=api
+  fetched: '2026-08-18'
+- nome: Abrade
+  categoria: Targeted Disruption
+  eixo: null
+  nota: flexivel (criatura ou artefato) por 2 - Principio 3.
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'Choose one —
+
+    • Abrade deals 3 damage to target creature.
+
+    • Destroy target artifact.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/234/abrade?utm_source=api
+  fetched: '2026-08-18'
+- nome: Lightning Bolt
+  categoria: Targeted Disruption
+  eixo: null
+  nota: interacao de 1 mana; alcance final quando o oponente esta baixo.
+  mv: 1.0
+  custo: '{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: Lightning Bolt deals 3 damage to any target.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/806/lightning-bolt?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mizzium Mortars
+  categoria: Targeted Disruption
+  eixo: null
+  nota: 4 de dano barato cedo; overload como plano B no late (Principio 3).
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Mizzium Mortars deals 4 damage to target creature you don''t control.
+
+    Overload {3}{R}{R}{R} (You may cast this spell for its overload cost. If you do, change "target" in
+    its text to "each.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/clb/803/mizzium-mortars?utm_source=api
+  fetched: '2026-08-18'
+- nome: Pyroblast
+  categoria: Targeted Disruption
+  eixo: null
+  nota: contramagia real em mono-vermelho contra o deck azul da mesa.
+  mv: 1.0
+  custo: '{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'Choose one —
+
+    • Counter target spell if it''s blue.
+
+    • Destroy target permanent if it''s blue.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ema/142/pyroblast?utm_source=api
+  fetched: '2026-08-18'
+- nome: Fiery Confluence
+  categoria: Targeted Disruption
+  eixo: null
+  nota: tres modos - remocao pontual, varredura pequena ou 6 na cara. Principio 3.
+  mv: 4.0
+  custo: '{2}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Choose three. You may choose the same mode more than once.
+
+    • Fiery Confluence deals 1 damage to each creature.
+
+    • Fiery Confluence deals 2 damage to each opponent.
+
+    • Destroy target artifact.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/165/fiery-confluence?utm_source=api
+  fetched: '2026-08-18'
+- nome: Meteor Golem
+  categoria: Targeted Disruption
+  eixo: BOMBA DE ALUGUEL
+  nota: remocao de 3 manas que ainda ataca com haste. O double-duty que define o deck.
+  mv: 7.0
+  custo: '{7}'
+  cores: []
+  tipo: Artifact Creature — Golem
+  oracle: When this creature enters, destroy target nonland permanent an opponent controls.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/205/meteor-golem?utm_source=api
+  fetched: '2026-08-18'
+- nome: Spine of Ish Sah
+  categoria: Targeted Disruption
+  eixo: BOMBA DE ALUGUEL
+  nota: destroi QUALQUER permanente por 3 via warp; volta do exilio para reusar por 7.
+  mv: 7.0
+  custo: '{7}'
+  cores: []
+  tipo: Artifact
+  oracle: 'When this artifact enters, destroy target permanent.
+
+    When this artifact is put into a graveyard from the battlefield, return it to its owner''s hand.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/moc/383/spine-of-ish-sah?utm_source=api
+  fetched: '2026-08-18'
+- nome: Duplicant
+  categoria: Targeted Disruption
+  eixo: BOMBA DE ALUGUEL
+  nota: exilio de criatura (passa por indestrutivel/regeneracao) por 3 manas, com corpo.
+  mv: 6.0
+  custo: '{6}'
+  cores: []
+  tipo: Artifact Creature — Shapeshifter
+  oracle: 'Imprint — When this creature enters, you may exile target nontoken creature.
+
+    As long as a card exiled with this creature is a creature card, this creature has the power, toughness,
+    and creature types of the last creature card exiled with it. It''s still a Shapeshifter.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/946/duplicant?utm_source=api
+  fetched: '2026-08-18'
+- nome: Blasphemous Act
+  categoria: Mass Disruption
+  eixo: null
+  wipe: true
+  nota: botao de panico real. O board proprio e alugado, entao a simetria custa menos a este deck.
+  mv: 9.0
+  custo: '{8}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'This spell costs {1} less to cast for each creature on the battlefield.
+
+    Blasphemous Act deals 13 damage to each creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/163/blasphemous-act?utm_source=api
+  fetched: '2026-08-18'
+- nome: Chandra's Ignition
+  categoria: Mass Disruption
+  eixo: null
+  wipe: true
+  nota: wipe ASSIMETRICO + finisher - com Blightsteel ou Darksteel (11 de poder) e 11 em cada oponente.
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: Target creature you control deals damage equal to its power to each other creature and each
+    opponent.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/lcc/220/chandras-ignition?utm_source=api
+  fetched: '2026-08-18'
+- nome: Slagstorm
+  categoria: Mass Disruption
+  eixo: null
+  wipe: true
+  nota: wipe barato contra go-wide; modo alternativo de 3 em cada jogador.
+  mv: 3.0
+  custo: '{1}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Choose one —
+
+    • Slagstorm deals 3 damage to each creature.
+
+    • Slagstorm deals 3 damage to each player.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/207/slagstorm?utm_source=api
+  fetched: '2026-08-18'
+- nome: Terminal Velocity
+  categoria: Mass Disruption
+  eixo: BOMBA DE ALUGUEL
+  nota: mesmo padrao do warp sem pagar warp - poe uma bomba da mao em campo com haste e ao sacrificar
+    ela varre a mesa por MV.
+  wipe: true
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: You may put an artifact or creature card from your hand onto the battlefield. That permanent
+    gains haste, "When this permanent leaves the battlefield, it deals damage equal to its mana value
+    to each creature," and "At the beginning of your end step, sacrifice this permanent."
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/eoe/163/terminal-velocity?utm_source=api
+  fetched: '2026-08-18'
+- nome: Vandalblast
+  categoria: Mass Disruption
+  eixo: null
+  nota: varredura de artefato assimetrica (overload nao toca os seus).
+  mv: 1.0
+  custo: '{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Destroy target artifact you don''t control.
+
+    Overload {4}{R} (You may cast this spell for its overload cost. If you do, change "target" in its
+    text to "each.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/168/vandalblast?utm_source=api
+  fetched: '2026-08-18'
+- nome: Relic of Progenitus
+  categoria: Mass Disruption
+  eixo: null
+  nota: odio de cemiterio em area; artefato de 1 que ainda compra ao sair.
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Target player exiles a card from their graveyard.
+
+    {1}, Exile this artifact: Exile all graveyards. Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ema/231/relic-of-progenitus?utm_source=api
+  fetched: '2026-08-18'
+- nome: Cityscape Leveler
+  categoria: Plan Card
+  eixo: BOMBA DE ALUGUEL
+  nota: a peca que prova o conceito - por 3 manas o cast trigger destroi uma permanente, o haste ataca
+    destruindo outra, e bate 8 de trample.
+  mv: 8.0
+  custo: '{8}'
+  cores: []
+  tipo: Artifact Creature — Construct
+  oracle: 'Trample
+
+    When you cast this spell and whenever this creature attacks, destroy up to one target nonland permanent.
+    Its controller creates a tapped Powerstone token.
+
+    Unearth {8}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/bro/233/cityscape-leveler?utm_source=api
+  fetched: '2026-08-18'
+- nome: Myr Battlesphere
+  categoria: Plan Card
+  eixo: BOMBA DE ALUGUEL
+  nota: os 4 Myr FICAM depois do exilio do warp - aluguel que deixa moveis. Melhor conversao do deck.
+  mv: 7.0
+  custo: '{7}'
+  cores: []
+  tipo: Artifact Creature — Myr Construct
+  oracle: 'When this creature enters, create four 1/1 colorless Myr artifact creature tokens.
+
+    Whenever this creature attacks, you may tap X untapped Myr you control. If you do, this creature gets
+    +X/+0 until end of turn and deals X damage to the player or planeswalker it''s attacking.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/322/myr-battlesphere?utm_source=api
+  fetched: '2026-08-18'
+- nome: Etali, Primal Storm
+  categoria: Plan Card
+  eixo: BOMBA DE ALUGUEL
+  nota: 3 manas, haste, ataca e conjura de graca um feitico da biblioteca de cada oponente.
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Elder Dinosaur
+  oracle: Whenever Etali attacks, exile the top card of each player's library, then you may cast any number
+    of spells from among those cards without paying their mana costs.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/194/etali-primal-storm?utm_source=api
+  fetched: '2026-08-18'
+- nome: Drakuseth, Maw of Flames
+  categoria: Plan Card
+  eixo: BOMBA DE ALUGUEL
+  nota: 10 de dano dividido no ataque por 3 manas. Com haste do Tannuk chega no turno em que e pago.
+  mv: 7.0
+  custo: '{4}{R}{R}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Dragon
+  oracle: 'Flying
+
+    Whenever Drakuseth attacks, it deals 4 damage to any target and 3 damage to each of up to two other
+    targets.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/760/drakuseth-maw-of-flames?utm_source=api
+  fetched: '2026-08-18'
+- nome: Ilharg, the Raze-Boar
+  categoria: Plan Card
+  eixo: BOMBA DE ALUGUEL
+  nota: 'segundo motor de trapaca - poe bomba da mao em campo atacando sem gastar mana nenhum. ARMADILHA:
+    o exilio do warp dispara o proprio gatilho dele (''dies OR is put into exile'') - e OPCIONAL, recuse
+    para manter Ilharg no exilio e poder reconjura-lo.'
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Boar God
+  oracle: 'Trample
+
+    Whenever Ilharg attacks, you may put a creature card from your hand onto the battlefield tapped and
+    attacking. Return that creature to your hand at the beginning of the next end step.
+
+    When Ilharg dies or is put into exile from the battlefield, you may put it into its owner''s library
+    third from the top.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/rvr/113/ilharg-the-raze-boar?utm_source=api
+  fetched: '2026-08-18'
+- nome: Moraug, Fury of Akoum
+  categoria: Plan Card
+  eixo: MULTIPLICADOR DE COMBATE
+  nota: FINISHER F2. Combate extra por land drop e +1/+0 acumulativo - o teto do deck em uma carta.
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Minotaur Warrior
+  oracle: 'Each creature you control gets +1/+0 for each time it has attacked this turn.
+
+    Landfall — Whenever a land you control enters, if it''s your main phase, there''s an additional combat
+    phase after this phase. At the beginning of that combat, untap all creatures you control.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/eoc/89/moraug-fury-of-akoum?utm_source=api
+  fetched: '2026-08-18'
+- nome: Port Razer
+  categoria: Plan Card
+  eixo: MULTIPLICADOR DE COMBATE
+  nota: FINISHER F2. Warpavel por 3, ataca com haste, conecta e da combate extra desatapando tudo.
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Creature — Orc Pirate
+  oracle: 'Whenever this creature deals combat damage to a player, untap each creature you control. After
+    this phase, there is an additional combat phase.
+
+    This creature can''t attack a player it has already attacked this turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/lcc/230/port-razer?utm_source=api
+  fetched: '2026-08-18'
+- nome: Aggravated Assault
+  categoria: Plan Card
+  eixo: MULTIPLICADOR DE COMBATE
+  nota: FINISHER F2. Combates extras repetidos; com Neheb o mana pos-combate paga as ativacoes.
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: '{3}{R}{R}: Untap all creatures you control. After this main phase, there is an additional combat
+    phase followed by an additional main phase. Activate only as a sorcery.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ons/185/aggravated-assault?utm_source=api
+  fetched: '2026-08-18'
+- nome: Hexplate Wallbreaker
+  categoria: Plan Card
+  eixo: MULTIPLICADOR DE COMBATE
+  nota: FINISHER F2. Equipamento = artefato = warpavel por 3; o token 2/2 do For Mirrodin FICA quando
+    o equipamento exila.
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Artifact — Equipment
+  oracle: 'For Mirrodin! (When this Equipment enters, create a 2/2 red Rebel creature token, then attach
+    this to it.)
+
+    Equipped creature gets +2/+2.
+
+    Whenever equipped creature attacks, if it''s the first combat phase of the turn, untap each attacking
+    creature. After this phase, there is an additional combat phase.
+
+    Equip {3}{R}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/onc/14/hexplate-wallbreaker?utm_source=api
+  fetched: '2026-08-18'
+- nome: Blightsteel Colossus
+  categoria: Plan Card
+  eixo: BOMBA DE ALUGUEL
+  nota: FINISHER F3 / Principio 10. 11 de infect + trample + haste por 3 manas = um jogador deletado num
+    swing. Nao e game changer.
+  mv: 12.0
+  custo: '{12}'
+  cores: []
+  tipo: Artifact Creature — Phyrexian Golem
+  oracle: 'Trample, infect, indestructible
+
+    If Blightsteel Colossus would be put into a graveyard from anywhere, reveal Blightsteel Colossus and
+    shuffle it into its owner''s library instead.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/2xm/235/blightsteel-colossus?utm_source=api
+  fetched: '2026-08-18'
+- nome: Conjurer's Closet
+  categoria: Plan Card
+  eixo: BOMBA DE ALUGUEL
+  nota: os dois gatilhos sao seus no mesmo end step - voce ordena o Closet para resolver primeiro, a criatura
+    vira objeto novo e o gatilho de warp nao a acha. Ela FICA. [sub-rotulo Aluguel vira Posse - pool mono-R
+    de 7 cartas nao sustenta eixo proprio]
+  mv: 5.0
+  custo: '{5}'
+  cores: []
+  tipo: Artifact
+  oracle: At the beginning of your end step, you may exile target creature you control, then return that
+    card to the battlefield under your control.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/inr/259/conjurers-closet?utm_source=api
+  fetched: '2026-08-18'
+- nome: Semblance Anvil
+  categoria: Plan Card
+  eixo: HABILITADOR DE WARP
+  nota: imprint num artefato faz o warp de artefatos custar {R}. Reducao de custo se aplica a custo alternativo.
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: 'Imprint — When this artifact enters, you may exile a nonland card from your hand.
+
+    Spells you cast that share a card type with the exiled card cost {2} less to cast.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/som/201/semblance-anvil?utm_source=api
+  fetched: '2026-08-18'
+- nome: Foundry Inspector
+  categoria: Plan Card
+  eixo: HABILITADOR DE WARP
+  nota: warp de artefato por {1}{R}; e ele mesmo e artefato warpavel.
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact Creature — Construct
+  oracle: Artifact spells you cast cost {1} less to cast.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/385/foundry-inspector?utm_source=api
+  fetched: '2026-08-18'
+- nome: Sokenzan, Crucible of Defiance
+  categoria: Land
+  eixo: null
+  nota: terreno que vira ameaca quando o board esta vazio.
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  tipo: Legendary Land
+  oracle: '{T}: Add {R}.
+
+    Channel — {3}{R}, Discard this card: Create two 1/1 colorless Spirit creature tokens. They gain haste
+    until end of turn. This ability costs {1} less to activate for each legendary creature you control.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/neo/276/sokenzan-crucible-of-defiance?utm_source=api
+  fetched: '2026-08-18'
+- nome: Den of the Bugbear
+  categoria: Land
+  eixo: null
+  nota: creature-land resistente a wipe.
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  tipo: Land
+  oracle: 'If you control two or more other lands, this land enters tapped.
+
+    {T}: Add {R}.
+
+    {3}{R}: Until end of turn, this land becomes a 3/2 red Goblin creature with "Whenever this creature
+    attacks, create a 1/1 red Goblin creature token that''s tapped and attacking." It''s still a land.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/afr/254/den-of-the-bugbear?utm_source=api
+  fetched: '2026-08-18'
+- nome: Castle Embereth
+  categoria: Land
+  eixo: null
+  nota: anthem de terreno para fechar turnos de combate multiplo.
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  tipo: Land
+  oracle: 'This land enters tapped unless you control a Mountain.
+
+    {T}: Add {R}.
+
+    {1}{R}{R}, {T}: Creatures you control get +1/+0 until end of turn.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/347/castle-embereth?utm_source=api
+  fetched: '2026-08-18'
+- nome: Rogue's Passage
+  categoria: Land
+  eixo: null
+  nota: faz Blightsteel/Darksteel conectarem contra mesa travada.
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {4}, {T}: Target creature can''t be blocked this turn.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hoc/212/rogues-passage?utm_source=api
+  fetched: '2026-08-18'
+- nome: Nykthos, Shrine to Nyx
+  categoria: Land
+  eixo: HABILITADOR DE WARP
+  nota: devocao vermelha alta (Purphoros, dragoes) financia um turno de 3 warps.
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Legendary Land
+  oracle: '{T}: Add {C}.
+
+    {2}, {T}: Choose a color. Add an amount of mana of that color equal to your devotion to that color.
+    (Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents
+    you control.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ths/223/nykthos-shrine-to-nyx?utm_source=api
+  fetched: '2026-08-18'
+- nome: Inventors' Fair
+  categoria: Land
+  eixo: null
+  nota: com 3+ artefatos busca o artefato certo; ganho de vida colateral.
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Legendary Land
+  oracle: 'At the beginning of your upkeep, if you control three or more artifacts, you gain 1 life.
+
+    {T}: Add {C}.
+
+    {4}, {T}, Sacrifice Inventors'' Fair: Search your library for an artifact card, reveal it, put it
+    into your hand, then shuffle. Activate only if you control three or more artifacts.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/kld/247/inventors-fair?utm_source=api
+  fetched: '2026-08-18'
+- nome: Spinerock Knoll
+  categoria: Land
+  eixo: null
+  nota: o deck causa 7+ de dano num golpe rotineiramente - hideaway vira carta gratis.
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  tipo: Land
+  oracle: 'Hideaway 4 (When this land enters, look at the top four cards of your library, exile one face
+    down, then put the rest on the bottom in a random order.)
+
+    This land enters tapped.
+
+    {T}: Add {R}.
+
+    {R}, {T}: You may play the exiled card without paying its mana cost if an opponent was dealt 7 or
+    more damage this turn.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/300/spinerock-knoll?utm_source=api
+  fetched: '2026-08-18'
+- nome: Shatterskull Smashing // Shatterskull, the Hammer Pass
+  categoria: Land
+  eixo: null
+  nota: MDFC - conta 1-para-1 como terreno (secao 7); face de magica e remocao no late.
+  mv: 2.0
+  custo: '{X}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery // Land
+  oracle: 'Shatterskull Smashing deals X damage divided as you choose among up to two target creatures
+    and/or planeswalkers. If X is 6 or more, Shatterskull Smashing deals twice X damage divided as you
+    choose among them instead.
+
+    //
+
+    As this land enters, you may pay 3 life. If you don''t, it enters tapped.
+
+    {T}: Add {R}.'
+  layout: modal_dfc
+  terreno: true
+  mdfc: true
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/znr/161/shatterskull-smashing-shatterskull-the-hammer-pass?utm_source=api
+  fetched: '2026-08-18'
+- nome: Valakut Awakening // Valakut Stoneforge
+  categoria: Land
+  eixo: null
+  nota: MDFC - conta como terreno; face de magica recicla uma mao de bombas sem terreno.
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Instant // Land
+  oracle: 'Put any number of cards from your hand on the bottom of your library, then draw that many cards
+    plus one.
+
+    //
+
+    This land enters tapped.
+
+    {T}: Add {R}.'
+  layout: modal_dfc
+  terreno: true
+  mdfc: true
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/znr/174/valakut-awakening-valakut-stoneforge?utm_source=api
+  fetched: '2026-08-18'
+- nome: Buried Ruin
+  categoria: Land
+  eixo: null
+  nota: devolve artefato do cemiterio - relevante quando a bomba morre em vez de exilar.
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {2}, {T}, Sacrifice this land: Return target artifact card from your graveyard to your hand.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/eoc/150/buried-ruin?utm_source=api
+  fetched: '2026-08-18'
+- nome: Blast Zone
+  categoria: Land
+  eixo: null
+  nota: resposta de terreno a permanentes baratas que mono-vermelho nao alcanca.
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: 'This land enters with a charge counter on it.
+
+    {T}: Add {C}.
+
+    {X}{X}, {T}: Put X charge counters on this land.
+
+    {3}, {T}, Sacrifice this land: Destroy each nonland permanent with mana value equal to the number
+    of charge counters on this land.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/987/blast-zone?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: &id001
+  - R
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Bloodthirster
+  categoria: Plan Card
+  eixo: MULTIPLICADOR DE COMBATE
+  nota: FINISHER F2. Criatura vermelha mv 6 = warpavel por 3; voa, atropela e da combate extra ao conectar.
+  mv: 6.0
+  custo: '{5}{R}'
+  cores:
+  - R
+  tipo: Creature — Demon
+  oracle: 'Flying, trample
+
+    Whenever this creature deals combat damage to a player, untap it. After this phase, there is an additional
+    combat phase.
+
+    This creature can''t attack a player it has already attacked this turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/40k/73/bloodthirster?utm_source=api
+  fetched: '2026-08-18'
+- nome: Karlach, Fury of Avernus
+  categoria: Plan Card
+  eixo: MULTIPLICADOR DE COMBATE
+  nota: FINISHER F2. Combate extra incondicional todo turno - nao depende de conectar nem de land drop.
+  mv: 5.0
+  custo: '{4}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Tiefling Barbarian
+  oracle: 'Whenever you attack, if it''s the first combat phase of the turn, untap all attacking creatures.
+    They gain first strike until end of turn. After this phase, there is an additional combat phase.
+
+    Choose a Background (You can have a Background as a second commander.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/clb/186/karlach-fury-of-avernus?utm_source=api
+  fetched: '2026-08-18'
+- nome: Hellkite Charger
+  categoria: Plan Card
+  eixo: MULTIPLICADOR DE COMBATE
+  nota: FINISHER F2. 8a copia funcional; warpavel por 3, e o mana pos-combate do Neheb paga o {5}{R}{R}
+    do gatilho.
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Creature — Dragon
+  oracle: 'Flying, haste
+
+    Whenever this creature attacks, you may pay {5}{R}{R}. If you do, untap all attacking creatures and
+    after this phase, there is an additional combat phase.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/232/hellkite-charger?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-18'
+- nome: Balefire Dragon
+  categoria: Plan Card
+  eixo: BOMBA DE ALUGUEL
+  nota: pedido do usuario. Wipe assimetrico num corpo voador de 3 manas via warp - conecta e apaga o board
+    inteiro de UM oponente, sem tocar no seu.
+  mv: 7.0
+  custo: '{5}{R}{R}'
+  cores:
+  - R
+  tipo: Creature — Dragon
+  oracle: 'Flying
+
+    Whenever this creature deals combat damage to a player, it deals that much damage to each creature
+    that player controls.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/inr/479/balefire-dragon?utm_source=api
+  fetched: '2026-08-18'
+- nome: Sculpting Steel
+  categoria: Plan Card
+  eixo: MOTOR DE COPIA
+  nota: COPIA PERMANENTE. Entra como copia de QUALQUER artefato em campo e nao tem clausula de saida -
+    copia a bomba warpada e fica para sempre. Um Blightsteel Colossus seu por {3}.
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: You may have this artifact enter as a copy of any artifact on the battlefield.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/moc/374/sculpting-steel?utm_source=api
+  fetched: '2026-08-18'
+- nome: Helm of the Host
+  categoria: Plan Card
+  eixo: MOTOR DE COPIA
+  nota: COPIA PERMANENTE. O token nao e exilado nem sacrificado. Com warp precisa de um combate extra
+    no mesmo turno (o F2 tem 8 fontes) para o gatilho de inicio de combate pegar a criatura antes do end
+    step.
+  mv: 4.0
+  custo: '{4}'
+  cores: []
+  tipo: Legendary Artifact — Equipment
+  oracle: 'At the beginning of combat on your turn, create a token that''s a copy of equipped creature,
+    except the token isn''t legendary. That token gains haste.
+
+    Equip {5}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/200/helm-of-the-host?utm_source=api
+  fetched: '2026-08-18'
+- nome: Flameshadow Conjuring
+  categoria: Plan Card
+  eixo: MOTOR DE COPIA
+  nota: Dobra o aluguel por {R}, repetivel. Warp Blightsteel (3) + {R} = dois 11 de infect com haste em
+    dois jogadores diferentes = dois mortos no mesmo combate.
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: Whenever a nontoken creature you control enters, you may pay {R}. If you do, create a token
+    that's a copy of that creature. That token gains haste. Exile it at the beginning of the next end
+    step.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/moc/280/flameshadow-conjuring?utm_source=api
+  fetched: '2026-08-18'
+- nome: Minion Reflector
+  categoria: Plan Card
+  eixo: MOTOR DE COPIA
+  nota: 'PONTE COM GATILHO DE MORTE: o token e SACRIFICADO, nao exilado - entao gatilhos de morte disparam.
+    Copia de Wurmcoil-like deixa tokens permanentes.'
+  mv: 5.0
+  custo: '{5}'
+  cores: []
+  tipo: Artifact
+  oracle: Whenever a nontoken creature you control enters, you may pay {2}. If you do, create a token
+    that's a copy of that creature, except it has haste and "At the beginning of the end step, sacrifice
+    this permanent."
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ala/211/minion-reflector?utm_source=api
+  fetched: '2026-08-18'
+- nome: Molten Duplication
+  categoria: Plan Card
+  eixo: MOTOR DE COPIA
+  nota: A copia mais barata (2 manas) e a unica que copia ARTEFATO nao-criatura tambem - duplica o ETB
+    do Spine of Ish Sah. Tambem SACRIFICA em vez de exilar.
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: Create a token that's a copy of target artifact or creature you control, except it's an artifact
+    in addition to its other types. It gains haste until end of turn. Sacrifice it at the beginning of
+    the next end step.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/big/14/molten-duplication?utm_source=api
+  fetched: '2026-08-18'
+- nome: Delina, Wild Mage
+  categoria: Plan Card
+  eixo: MOTOR DE COPIA
+  nota: Copia repetivel no ataque, e as copias entram NAO-LENDARIAS - resolve Etali, Drakuseth e Ilharg,
+    as 3 bombas lendarias. d20 15+ encadeia.
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Elf Shaman
+  oracle: 'Whenever Delina attacks, choose target creature you control, then roll a d20.
+
+    1—14 | Create a tapped and attacking token that''s a copy of that creature, except it''s not legendary
+    and it has "At end of combat, exile this token."
+
+    15—20 | Create one of those tokens. You may roll again.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/afr/138/delina-wild-mage?utm_source=api
+  fetched: '2026-08-18'
+- nome: Blade of Selves
+  categoria: Plan Card
+  eixo: MOTOR DE COPIA
+  nota: 'Pedido do usuario. Myriad: a bomba atacante cria copia atacando CADA outro oponente. Com Blightsteel
+    sao 11 de infect nos tres ao mesmo tempo.'
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature has myriad. (Whenever it attacks, for each opponent other than defending
+    player, you may create a token copy that''s tapped and attacking that player or a planeswalker they
+    control. Exile the tokens at end of combat.)
+
+    Equip {4}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/313/blade-of-selves?utm_source=api
+  fetched: '2026-08-18'
+- nome: Mirror March
+  categoria: Plan Card
+  eixo: MOTOR DE COPIA
+  nota: 8a copia do eixo. Nao custa mana por copia e e repetivel - com 14 bombas entrando, cada warp joga
+    a moeda. Media de 1 copia extra, mas explode.
+  mv: 6.0
+  custo: '{5}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: Whenever a nontoken creature you control enters, flip a coin until you lose a flip. For each
+    flip you won, create a token that's a copy of that creature. Those tokens gain haste. Exile them at
+    the beginning of the next end step.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/rna/108/mirror-march?utm_source=api
+  fetched: '2026-08-18'
+- nome: Scourge of the Throne
+  categoria: Plan Card
+  eixo: MULTIPLICADOR DE COMBATE
+  nota: 'dupla funcao: criatura vermelha mv6, logo warpavel por {2}{R}, e da combate extra. "First time
+    each turn" fecha a porta do loop com Helm of the Host. Condicao: atacar quem tem mais vida.'
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Creature — Dragon
+  oracle: 'Flying
+
+    Dethrone (Whenever this creature attacks the player with the most life or tied for most life, put
+    a +1/+1 counter on it.)
+
+    Whenever this creature attacks for the first time each turn, if it''s attacking the player with the
+    most life or tied for most life, untap all attacking creatures. After this phase, there is an additional
+    combat phase.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/230/scourge-of-the-throne?utm_source=api
+  fetched: '2026-08-19'
+- nome: Endless Atlas
+  categoria: Card Advantage
+  eixo: null
+  nota: compra genuina de 2 manas; a condicao de 3 terrenos com o mesmo nome esta sempre ligada com 25
+    Montanhas.
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{2}, {T}: Draw a card. Activate only if you control three or more lands with the same name.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/947/endless-atlas?utm_source=api
+  fetched: '2026-08-19'
+- nome: Mask of Memory
+  categoria: Card Advantage
+  eixo: null
+  nota: compra 2 no dano de combate; equip {1} e barato o bastante para re-equipar na bomba warpada de
+    cada turno.
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Whenever equipped creature deals combat damage to a player, you may draw two cards. If you
+    do, discard a card.
+
+    Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmr/324/mask-of-memory?utm_source=api
+  fetched: '2026-08-19'
+- nome: Big Score
+  categoria: Card Advantage
+  eixo: HABILITADOR DE WARP
+  nota: 'substituta budget da Jeskas Will: carta + 2 Treasures, que pagam metade de um warp.'
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'As an additional cost to cast this spell, discard a card.
+
+    Draw two cards and create two Treasure tokens. (They''re artifacts with "{T}, Sacrifice this token:
+    Add one mana of any color.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/802/big-score?utm_source=api
+  fetched: '2026-08-19'
+- nome: Magus of the Wheel
+  categoria: Card Advantage
+  eixo: null
+  nota: Wheel of Fortune parcelada. O haste do Tannuk destrava o {T} no turno em que ela desce.
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Creature — Human Wizard
+  oracle: '{1}{R}, {T}, Sacrifice this creature: Each player discards their hand, then draws seven cards.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/241/magus-of-the-wheel?utm_source=api
+  fetched: '2026-08-19'
+- nome: Mind's Eye
+  categoria: Card Advantage
+  eixo: null
+  nota: compra passiva e sem downside numa mesa de 4; lenta (5 manas) mas nao pede condicao nenhuma.
+  mv: 5.0
+  custo: '{5}'
+  cores: []
+  tipo: Artifact
+  oracle: Whenever an opponent draws a card, you may pay {1}. If you do, draw a card.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/bbd/240/minds-eye?utm_source=api
+  fetched: '2026-08-19'
+- nome: Mana Geyser
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: ritual explosivo disponivel na pre-combate, ao contrario do Neheb. Numa mesa de 4 no T6 costuma
+    dar 6-10 manas.
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: Add {R} for each tapped land your opponents control.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/247/mana-geyser?utm_source=api
+  fetched: '2026-08-19'
+- nome: Ruby Medallion
+  categoria: Ramp
+  eixo: HABILITADOR DE WARP
+  nota: entra no pacote Redutor de Custo. Reduz warp de criatura vermelha para {1}{R}; nao afeta warp
+    de artefato, que e magica incolor.
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: Red spells you cast cost {1} less to cast.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mh3/295/ruby-medallion?utm_source=api
+  fetched: '2026-08-19'
+- nome: Return the Favor
+  categoria: Targeted Disruption
+  eixo: null
+  nota: 'ponte com o MOTOR DE COPIA: o modo de {1} copia habilidade disparada (gatilho de ataque do Drakuseth,
+    roubo do Hellkite Tyrant). O modo de redirecionar substitui a Deflecting Swat.'
+  mv: 2.0
+  custo: '{R}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'Spree (Choose one or more additional costs.)
+
+    + {1} — Copy target instant spell, sorcery spell, activated ability, or triggered ability. You may
+    choose new targets for the copy.
+
+    + {1} — Change the target of target spell or ability with a single target.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otj/142/return-the-favor?utm_source=api
+  fetched: '2026-08-19'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-19'
+- nome: Hellkite Tyrant
+  categoria: Plan Card
+  eixo: BOMBA DE ALUGUEL
+  nota: 'warp {2}{R} cobra o roubo dentro do turno (mudanca de controle nao tem duracao). Com Blade of
+    Selves equipada, o myriad atinge os 3 oponentes num combate so e rouba a mesa inteira. ATENCAO: a
+    vitoria alternativa e habilidade dele EM CAMPO no seu upkeep - warp nao serve para ela, so hardcast
+    ou token permanente do Helm of the Host.'
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Creature — Dragon
+  oracle: 'Flying, trample
+
+    Whenever this creature deals combat damage to a player, gain control of all artifacts that player
+    controls.
+
+    At the beginning of your upkeep, if you control twenty or more artifacts, you win the game.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/plst/RVR-111/hellkite-tyrant?utm_source=api
+  fetched: '2026-08-19'
+descartadas:
+- nome: Cogwork Assembler
+  motivo: ativacao de {7} por copia - inviavel no turno-alvo T6-7.
+  data: '2026-08-18'
+- nome: Erratic Portal
+  motivo: o MOTOR DE COPIA cobre melhor a funcao de extrair valor da bomba antes do exilio; slot convertido
+    para fechar a regua de 8 do eixo novo.
+  data: '2026-08-18'
+- nome: Terror of the Peaks
+  motivo: eixo MOTOR DE PING removido a pedido do usuario - estrategia ja usada no deck de Vivi dele.
+  data: '2026-08-18'
+- nome: Purphoros, God of the Forge
+  motivo: idem - eixo MOTOR DE PING removido.
+  data: '2026-08-18'
+- nome: Warstorm Surge
+  motivo: idem - eixo MOTOR DE PING removido.
+  data: '2026-08-18'
+- nome: Impact Tremors
+  motivo: idem - eixo MOTOR DE PING removido.
+  data: '2026-08-18'
+- nome: General Kreat, the Boltbringer
+  motivo: idem - eixo MOTOR DE PING removido.
+  data: '2026-08-18'
+- nome: Torbran, Thane of Red Fell
+  motivo: idem, e amplificacao de dano tambem se repete com o deck de Vivi.
+  data: '2026-08-18'
+- nome: Fiery Emancipation
+  motivo: idem - triplicacao de dano se repete com o deck de Vivi.
+  data: '2026-08-18'
+- nome: Twinflame
+  motivo: copia de uso unico; o eixo priorizou motores repetiveis.
+  data: '2026-08-18'
+- nome: Mirage Mirror
+  motivo: copia temporaria (ate o fim do turno) e nao produz corpo adicional - nao dobra o ataque.
+  data: '2026-08-18'
+- nome: Prototype Portal
+  motivo: tokens permanentes, mas {X} = mana value da carta imprintada; {12} por copia de Blightsteel
+    e inviavel no T6-7. Upgrade opcional.
+  data: '2026-08-18'
+- nome: Molten Echoes
+  motivo: exige escolher UM tipo de criatura, e as bombas do deck sao Golem/Construct/Dragon/Myr - espalhadas
+    demais.
+  data: '2026-08-18'
+- nome: Echo Chamber
+  motivo: copia criatura de OPONENTE, direcao errada para este deck.
+  data: '2026-08-18'
+- nome: Witty Roastmaster
+  motivo: cortado para devolver Balefire Dragon; era a copia mais fraca do MOTOR DE PING, eixo que esta
+    em revisao.
+  data: '2026-08-18'
+- nome: Cloudstone Curio
+  motivo: so gatilha com permanente NAO-artefato entrando, e a maioria das bombas do deck e artefato.
+    Slot devolvido ao 37o terreno.
+  data: '2026-08-18'
+- nome: Ancient Stone Idol
+  motivo: o token 6/12 so vem na MORTE, e warp exila - o pagamento nunca chega.
+  data: '2026-08-18'
+- nome: Steel Hellkite
+  motivo: remocao condicionada a conectar E a pagar {X} depois; lento demais para o turno-alvo T6-7.
+  data: '2026-08-18'
+- nome: Darksteel Colossus
+  motivo: redundante com Blightsteel Colossus (mesmos 11 de poder, mesma indestrutibilidade) sem o infect.
+  data: '2026-08-18'
+- nome: Endless Atlas
+  motivo: compra lenta demais; slot convertido em copia de Finisher para fechar a regua de 8.
+  data: '2026-08-18'
+- nome: Wurmcoil Engine
+  motivo: valor esta no gatilho de morte; o exilio do warp nega o death trigger. Aluguel sem retorno.
+  data: 2026-08-18
+- nome: Bygone Colossus
+  motivo: warp {3} nativo mas corpo baunilha - nenhum gatilho para cobrar dentro do turno.
+  data: 2026-08-18
+- nome: Phyrexian Triniform
+  motivo: mesmo problema do Wurmcoil - paga na morte, e warp exila.
+  data: 2026-08-18
+- nome: Marauding Raptor
+  motivo: reduz criaturas em {1} mas causa 2 de dano a CADA criatura propria que entra - mata os 4 Myr
+    do Battlesphere e os tokens.
+  data: 2026-08-18
+- nome: Utvara Hellkite
+  motivo: bom, mas exige contagem de dragoes maior do que o deck tem; cortado por Ilharg.
+  data: 2026-08-18
+- nome: Sword of Feast and Blood
+  motivo: combo infinito de 2 pecas com Aggravated Assault; Bracket 3 so permite no late game. Evitado
+    por seguranca social.
+  data: 2026-08-18
+- nome: Mishra's Workshop
+  motivo: 4o game changer estouraria o teto de 3 do Bracket 3.
+  data: 2026-08-18
+- nome: Mana Vault
+  motivo: idem - 4o game changer.
+  data: 2026-08-18
+- nome: Wild-Magic Sorcerer
+  motivo: eixo "cast from exile" morto - o primeiro cast do warp e da MAO, nao do exilio.
+  data: 2026-08-18
+- nome: Passionate Archaeologist
+  motivo: idem eixo morto de cast-from-exile.
+  data: 2026-08-18
+- nome: Kami of Celebration
+  motivo: idem eixo morto de cast-from-exile.
+  data: 2026-08-18
+- nome: Cold Storage
+  motivo: sub-rotulo "Aluguel vira Posse" limitado a 3 slots; perde para Conjurer's Closet e Erratic Portal.
+  data: 2026-08-18
+- nome: Helvault
+  motivo: idem - lento demais (custo de ativacao alto) para o turno-alvo T6-7.
+  data: 2026-08-18
+- nome: Combat Celebrant
+  motivo: loop deterministico de 2 cartas com Helm of the Host (token copia exerta -> combate extra ->
+    novo token). Bracket 4. Optamos por manter o Helm, que e o coracao do MOTOR DE COPIA.
+  data: &id002 2026-08-19
+- nome: Outpost Siege
+  motivo: 4 manas por 1 carta/turno em impulse; o usuario quer compra genuina, nao 'jogue neste turno'.
+  data: *id002
+- nome: Valakut Exploration
+  motivo: impulse preso a landfall (1 land/turno) e o dano de end step e o eixo MOTOR DE PING que ja saiu
+    por repeticao com o deck de Vivi.
+  data: *id002
+- nome: Jeska's Will
+  motivo: game changer caro (USD 41) sem contrapartida obrigatoria; Big Score cobre os dois papeis (carta
+    + mana) por USD 0,39.
+  data: *id002
+- nome: Wheel of Fortune
+  motivo: Reserved List, tres digitos. Magus of the Wheel entrega o mesmo efeito parcelado e ganha haste
+    do Tannuk.
+  data: *id002
+- nome: Neheb, the Eternal
+  motivo: combo com Aggravated Assault empurra o deck para Bracket 4; e o mana dele so chega na pos-combate,
+    tarde demais para financiar warps.
+  data: *id002
+- nome: Birgi, God of Storytelling // Harnfel, Horn of Bounty
+  motivo: USD 31 por um efeito que agrega (refunda {R} por warp), mas nao nesse preco. Cortada por orcamento,
+    nao por funcao.
+  data: *id002
+- nome: Deflecting Swat
+  motivo: USD 68. Return the Favor cobre o redirecionamento por USD 0,90 e ainda copia habilidade disparada.
+  data: *id002
+- nome: Idol of Oblivion
+  motivo: 'win-more: exige token no turno, e o deck so faz token quando o motor de copia ja esta online.'
+  data: *id002
+- nome: Ancient Tomb
+  motivo: game changer de USD 134; sem equivalente budget em mono-vermelho. Slot devolvido a Montanha,
+    aceitando a perda de aceleracao.
+  data: *id002
+- nome: Ancient Copper Dragon
+  motivo: trocada por Hellkite Tyrant a pedido do usuario (achado no EDHREC). Mesmo corpo 6/5 e mesmo
+    mv, mas o Tyrant tem trample, rouba artefatos e traz vitoria alternativa - e custa USD 4,90 contra
+    USD 123,94.
+  data: *id003
