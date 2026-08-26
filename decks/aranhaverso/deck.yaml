@@ -1,0 +1,1961 @@
+deck: aranhaverso
+commander: Cosmic Spider-Man
+bracket_alvo: 3
+turno_alvo: 7
+musa: musa.md
+atualizado: '2026-08-26'
+eixos:
+- id: Spider Legend
+  janela: mid
+  nota: corpo com o tipo Spider, que o comandante buffa
+- id: Copy
+  janela: late
+  nota: replicacao de Aranhas; Spider-Verse desliga o legend rule
+- id: Card Advantage
+  janela: mid
+  nota: a lacuna corrigida nesta revisao
+- id: Target Disruption
+  janela: early
+  nota: segurar a mesa ate o T5-6
+- id: Protecao
+  janela: mid
+  nota: 'blindar o board largo — RESOLVIDO em 2026-08-26 (8 copias). O pool Marvel tem so 4 efeitos de
+    protecao em massa: Heroic Intervention, Clever Concealment, Invisible Force Field e T''Challa''s Protection
+    (game changer, recusado)'
+- id: Mass Disruption
+  janela: late
+  nota: null
+cards:
+- nome: Amazing Acrobatics
+  eixo: Target Disruption
+  categoria: Targeted Disruption
+  mv: 3.0
+  custo: '{1}{U}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Choose one or both —
+
+    • Counter target spell.
+
+    • Tap one or two target creatures.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/25/amazing-acrobatics?utm_source=api
+  fetched: '2026-08-26'
+- nome: Arachnogenesis
+  eixo: Mass Disruption
+  categoria: Mass Disruption
+  mv: 3.0
+  custo: '{2}{G}'
+  cores:
+  - G
+  tipo: Instant
+  oracle: Create X 1/2 green Spider creature tokens with reach, where X is the number of creatures attacking
+    you. Prevent all combat damage that would be dealt this turn by non-Spider creatures.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/169/arachnogenesis?utm_source=api
+  fetched: '2026-08-26'
+- nome: Araña, Heart of the Spider
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 3.0
+  custo: '{1}{R}{W}'
+  cores:
+  - R
+  - W
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Whenever you attack, put a +1/+1 counter on target attacking creature.
+
+    Whenever a modified creature you control deals combat damage to a player, exile the top card of your
+    library. You may play that card this turn. (Equipment, Auras you control, and counters are modifications.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/123/ara%C3%B1a-heart-of-the-spider?utm_source=api
+  fetched: '2026-08-26'
+- nome: Beast Within
+  eixo: Target Disruption
+  categoria: Targeted Disruption
+  mv: 3.0
+  custo: '{2}{G}'
+  cores:
+  - G
+  tipo: Instant
+  oracle: Destroy target permanent. Its controller creates a 3/3 green Beast creature token.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/169/beast-within?utm_source=api
+  fetched: '2026-08-26'
+- nome: Blasphemous Act
+  eixo: Mass Disruption
+  categoria: Mass Disruption
+  mv: 9.0
+  custo: '{8}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'This spell costs {1} less to cast for each creature on the battlefield.
+
+    Blasphemous Act deals 13 damage to each creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/163/blasphemous-act?utm_source=api
+  fetched: '2026-08-26'
+  wipe: true
+- nome: Cavern of Souls
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: 'As this land enters, choose a creature type.
+
+    {T}: Add {C}.
+
+    {T}: Add one mana of any color. Spend this mana only to cast a creature spell of the chosen type,
+    and that spell can''t be countered.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/lci/269/cavern-of-souls?utm_source=api
+  fetched: '2026-08-26'
+- nome: Chromatic Lantern
+  eixo: Ramp
+  categoria: Ramp
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: 'Lands you control have "{T}: Add one mana of any color."
+
+    {T}: Add one mana of any color.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/73/chromatic-lantern?utm_source=api
+  fetched: '2026-08-26'
+- nome: City of Brass
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: 'Whenever this land becomes tapped, it deals 1 damage to you.
+
+    {T}: Add one mana of any color.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tmc/62/city-of-brass?utm_source=api
+  fetched: '2026-08-26'
+- nome: Comeuppance
+  eixo: Mass Disruption
+  categoria: Mass Disruption
+  mv: 4.0
+  custo: '{3}{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: Prevent all damage that would be dealt to you and planeswalkers you control this turn by sources
+    you don't control. If damage from a creature source is prevented this way, Comeuppance deals that
+    much damage to that creature. If damage from a noncreature source is prevented this way, Comeuppance
+    deals that much damage to the source's controller.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mkc/58/comeuppance?utm_source=api
+  fetched: '2026-08-26'
+- nome: Command Tower
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/233/command-tower?utm_source=api
+  fetched: '2026-08-26'
+- nome: Counterspell
+  eixo: Target Disruption
+  categoria: Targeted Disruption
+  mv: 2.0
+  custo: '{U}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Counter target spell.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/114/counterspell?utm_source=api
+  fetched: '2026-08-26'
+- nome: Daily Bugle Building
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {1}, {T}: Add one mana of any color.
+
+    Smear Campaign — {1}, {T}: Target legendary creature gains menace until end of turn. Activate only
+    as a sorcery.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/179/daily-bugle-building?utm_source=api
+  fetched: '2026-08-26'
+- nome: Deadly Dispute
+  eixo: Card Advantage
+  categoria: Card Advantage
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: 'As an additional cost to cast this spell, sacrifice an artifact or creature.
+
+    Draw two cards and create a Treasure token. (It''s an artifact with "{T}, Sacrifice this token: Add
+    one mana of any color.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/794/deadly-dispute?utm_source=api
+  fetched: '2026-08-26'
+- nome: Arcane Signet
+  eixo: Ramp
+  categoria: Ramp
+  nota: 'flavor name: Earth''s Mightiest Emblem (Marvel Super Heroes)'
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/191/arcane-signet?utm_source=api
+  fetched: '2026-08-26'
+- nome: Exotic Orchard
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add one mana of any color that a land an opponent controls could produce.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/79/exotic-orchard?utm_source=api
+  fetched: '2026-08-26'
+- nome: Feed the Swarm
+  eixo: Target Disruption
+  categoria: Targeted Disruption
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Destroy target creature or enchantment an opponent controls. You lose life equal to that permanent's
+    mana value.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/257/feed-the-swarm?utm_source=api
+  fetched: '2026-08-26'
+- nome: Forest
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: &id001
+  - G
+  tipo: Basic Land — Forest
+  oracle: '({T}: Add {G}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/325/forest?utm_source=api
+  fetched: '2026-08-26'
+- nome: Forest
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Forest
+  oracle: '({T}: Add {G}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/325/forest?utm_source=api
+  fetched: '2026-08-26'
+- nome: Forest
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Forest
+  oracle: '({T}: Add {G}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/325/forest?utm_source=api
+  fetched: '2026-08-26'
+- nome: Go for the Throat
+  eixo: Target Disruption
+  categoria: Targeted Disruption
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: Destroy target nonartifact creature.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/moc/250/go-for-the-throat?utm_source=api
+  fetched: '2026-08-26'
+- nome: Guy in the Chair
+  eixo: Ramp
+  categoria: Ramp
+  mv: 3.0
+  custo: '{2}{G}'
+  cores:
+  - G
+  tipo: Creature — Human Advisor
+  oracle: '{T}: Add one mana of any color.
+
+    Web Support — {2}{G}, {T}: Put a +1/+1 counter on target Spider. Activate only as a sorcery.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/102/guy-in-the-chair?utm_source=api
+  fetched: '2026-08-26'
+- nome: Gwen Stacy // Ghost-Spider
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  - U
+  - W
+  tipo: Legendary Creature — Human Performer Hero // Legendary Creature — Spider Human Hero
+  oracle: 'When Gwen Stacy enters, exile the top card of your library. You may play that card for as long
+    as you control this creature.
+
+    {2}{U}{R}{W}: Transform Gwen Stacy. Activate only as a sorcery.
+
+    //
+
+    Flying, vigilance, haste
+
+    Whenever you play a land from exile or cast a spell from exile, put a +1/+1 counter on Ghost-Spider.
+
+    Remove two counters from Ghost-Spider: Exile the top card of your library. You may play that card
+    this turn.'
+  layout: modal_dfc
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/78/gwen-stacy-ghost-spider?utm_source=api
+  fetched: '2026-08-26'
+- nome: Heroic Intervention
+  eixo: Protecao
+  categoria: Plan Card
+  mv: 2.0
+  custo: '{1}{G}'
+  cores:
+  - G
+  tipo: Instant
+  oracle: Permanents you control gain hexproof and indestructible until end of turn.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/295/heroic-intervention?utm_source=api
+  fetched: '2026-08-26'
+- nome: Hide on the Ceiling
+  eixo: Protecao
+  categoria: Plan Card
+  mv: 1.0
+  custo: '{X}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Exile X target artifacts and/or creatures. Return the exiled cards to the battlefield under
+    their owners' control at the beginning of the next end step.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/32/hide-on-the-ceiling?utm_source=api
+  fetched: '2026-08-26'
+- nome: Impostor Syndrome
+  eixo: Copy
+  categoria: Plan Card
+  mv: 6.0
+  custo: '{4}{U}{U}'
+  cores:
+  - U
+  tipo: Enchantment
+  oracle: Whenever a nontoken creature you control deals combat damage to a player, create a token that's
+    a copy of it, except it isn't legendary.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/34/impostor-syndrome?utm_source=api
+  fetched: '2026-08-26'
+- nome: Infernal Grasp
+  eixo: Target Disruption
+  categoria: Targeted Disruption
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: Destroy target creature. You lose 2 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/216/infernal-grasp?utm_source=api
+  fetched: '2026-08-26'
+- nome: Island
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: &id002
+  - U
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-08-26'
+- nome: Island
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: *id002
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-08-26'
+- nome: Island
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: *id002
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-08-26'
+- nome: Leyline Binding
+  eixo: Target Disruption
+  categoria: Targeted Disruption
+  mv: 6.0
+  custo: '{5}{W}'
+  cores:
+  - W
+  tipo: Enchantment
+  oracle: 'Flash
+
+    Domain — This spell costs {1} less to cast for each basic land type among lands you control.
+
+    When this enchantment enters, exile target nonland permanent an opponent controls until this enchantment
+    leaves the battlefield.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dmu/24/leyline-binding?utm_source=api
+  fetched: '2026-08-26'
+- nome: Lightning Greaves
+  eixo: Protecao
+  categoria: Plan Card
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature has haste and shroud. (It can''t be the target of spells or abilities.)
+
+    Equip {0}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/202/lightning-greaves?utm_source=api
+  fetched: '2026-08-26'
+- nome: Arasta of the Endless Web
+  eixo: Spider Legend
+  categoria: Plan Card
+  nota: 'flavor name: Master Weaver, Web Protector'
+  mv: 4.0
+  custo: '{2}{G}{G}'
+  cores:
+  - G
+  tipo: Legendary Enchantment Creature — Spider
+  oracle: 'Reach
+
+    Whenever an opponent casts an instant or sorcery spell, create a 1/2 green Spider creature token with
+    reach.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/244/arasta-of-the-endless-web?utm_source=api
+  fetched: '2026-08-26'
+- nome: Miles Morales // Ultimate Spider-Man
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 2.0
+  custo: '{1}{G}'
+  cores:
+  - G
+  - R
+  - W
+  tipo: Legendary Creature — Human Citizen Hero // Legendary Creature — Spider Human Hero
+  oracle: 'When Miles Morales enters, put a +1/+1 counter on each of up to two target creatures.
+
+    {3}{R}{G}{W}: Transform Miles Morales. Activate only as a sorcery.
+
+    //
+
+    First strike, haste
+
+    Camouflage — {2}: Put a +1/+1 counter on Ultimate Spider-Man. He gains hexproof and becomes colorless
+    until end of turn.
+
+    Whenever you attack, double the number of each kind of counter on each Spider and legendary creature
+    you control.'
+  layout: modal_dfc
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/108/miles-morales-ultimate-spider-man?utm_source=api
+  fetched: '2026-08-26'
+- nome: Mountain
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: &id003
+  - R
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-26'
+- nome: Mountain
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-08-26'
+- nome: Ominous Asylum
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {B} or {R}.
+
+    {4}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/181/ominous-asylum?utm_source=api
+  fetched: '2026-08-26'
+- nome: Oscorp Industries
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    When this land enters from a graveyard, you lose 2 life.
+
+    {T}: Add {U}, {B}, or {R}.
+
+    Mayhem (You may play this card from your graveyard if you discarded it this turn. Timing rules still
+    apply.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/182/oscorp-industries?utm_source=api
+  fetched: '2026-08-26'
+- nome: Path of Ancestry
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add one mana of any color in your commander''s color identity. When that mana is spent to cast
+    a creature spell that shares a creature type with your commander, scry 1. (Look at the top card of
+    your library. You may put that card on the bottom.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/80/path-of-ancestry?utm_source=api
+  fetched: '2026-08-26'
+- nome: Path to Exile
+  eixo: Target Disruption
+  categoria: Targeted Disruption
+  mv: 1.0
+  custo: '{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: Exile target creature. Its controller may search their library for a basic land card, put that
+    card onto the battlefield tapped, then shuffle.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/141/path-to-exile?utm_source=api
+  fetched: '2026-08-26'
+- nome: Peter Parker // Amazing Spider-Man
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 2.0
+  custo: '{1}{W}'
+  cores:
+  - G
+  - U
+  - W
+  tipo: Legendary Creature — Human Scientist Hero // Legendary Creature — Spider Human Hero
+  oracle: 'When Peter Parker enters, create a 2/1 green Spider creature token with reach.
+
+    {1}{G}{W}{U}: Transform Peter Parker. Activate only as a sorcery.
+
+    //
+
+    Vigilance, reach
+
+    Each legendary spell you cast that''s one or more colors has web-slinging {G}{W}{U}. (You may cast
+    a spell for its web-slinging cost if you also return a tapped creature you control to its owner''s
+    hand.)'
+  layout: modal_dfc
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/10/peter-parker-amazing-spider-man?utm_source=api
+  fetched: '2026-08-26'
+- nome: Plains
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: &id004
+  - W
+  tipo: Basic Land — Plains
+  oracle: '({T}: Add {W}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/317/plains?utm_source=api
+  fetched: '2026-08-26'
+- nome: Plains
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: *id004
+  tipo: Basic Land — Plains
+  oracle: '({T}: Add {W}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/317/plains?utm_source=api
+  fetched: '2026-08-26'
+- nome: Plains
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: *id004
+  tipo: Basic Land — Plains
+  oracle: '({T}: Add {W}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/317/plains?utm_source=api
+  fetched: '2026-08-26'
+- nome: Plaza of Heroes
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}: Add one mana of any color. Spend this mana only to cast a legendary spell.
+
+    {T}: Add one mana of any color among legendary permanents you control.
+
+    {3}, {T}, Exile this land: Target legendary creature gains hexproof and indestructible until end of
+    turn.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/255/plaza-of-heroes?utm_source=api
+  fetched: '2026-08-26'
+- nome: Radioactive Spider
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 1.0
+  custo: '{G}'
+  cores:
+  - G
+  tipo: Creature — Spider
+  oracle: 'Reach, deathtouch
+
+    Fateful Bite — {2}, Sacrifice this creature: Search your library for a Spider Hero card, reveal it,
+    put it into your hand, then shuffle. Activate only as a sorcery.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/111/radioactive-spider?utm_source=api
+  fetched: '2026-08-26'
+- nome: Rite of Replication
+  eixo: Copy
+  categoria: Plan Card
+  mv: 4.0
+  custo: '{2}{U}{U}'
+  cores:
+  - U
+  tipo: Sorcery
+  oracle: 'Kicker {5} (You may pay an additional {5} as you cast this spell.)
+
+    Create a token that''s a copy of target creature. If this spell was kicked, create five of those tokens
+    instead.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/202/rite-of-replication?utm_source=api
+  fetched: '2026-08-26'
+- nome: Savage Mansion
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - R
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {R} or {G}.
+
+    {4}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/183/savage-mansion?utm_source=api
+  fetched: '2026-08-26'
+- nome: Scarlet Spider, Ben Reilly
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 3.0
+  custo: '{1}{R}{G}'
+  cores:
+  - G
+  - R
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Web-slinging {R}{G} (You may cast this spell for {R}{G} if you also return a tapped creature
+    you control to its owner''s hand.)
+
+    Trample
+
+    Sensational Save — If Scarlet Spider was cast using web-slinging, he enters with X +1/+1 counters
+    on him, where X is the mana value of the returned creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/142/scarlet-spider-ben-reilly?utm_source=api
+  fetched: '2026-08-26'
+- nome: Silk, Web Weaver
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 4.0
+  custo: '{2}{G}{W}'
+  cores:
+  - G
+  - W
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Web-slinging {1}{G}{W} (You may cast this spell for {1}{G}{W} if you also return a tapped creature
+    you control to its owner''s hand.)
+
+    Whenever you cast a creature spell, create a 1/1 green and white Human Citizen creature token.
+
+    {3}{G}{W}: Creatures you control get +2/+2 and gain vigilance until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/145/silk-web-weaver?utm_source=api
+  fetched: '2026-08-26'
+- nome: Sinister Hideout
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {U} or {B}.
+
+    {4}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/184/sinister-hideout?utm_source=api
+  fetched: '2026-08-26'
+- nome: Sol Ring
+  eixo: Ramp
+  categoria: Ramp
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add {C}{C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/211/sol-ring?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spectacular Spider-Man
+  eixo: Protecao
+  categoria: Plan Card
+  mv: 2.0
+  custo: '{1}{W}'
+  cores:
+  - W
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Flash
+
+    {1}: Spectacular Spider-Man gains flying until end of turn.
+
+    {1}, Sacrifice Spectacular Spider-Man: Creatures you control gain hexproof and indestructible until
+    end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/pspl/6/spectacular-spider-man?utm_source=api
+  fetched: '2026-08-26'
+  nota: 'corpo de Spider, mas o slot se justifica pelo sac: hexproof + indestrutivel no time todo'
+- nome: Spider Manifestation
+  eixo: Ramp
+  categoria: Ramp
+  mv: 2.0
+  custo: '{1}{R/G}'
+  cores:
+  - G
+  - R
+  tipo: Creature — Spider Avatar
+  oracle: 'Reach
+
+    {T}: Add {R} or {G}.
+
+    Whenever you cast a spell with mana value 4 or greater, untap this creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/148/spider-manifestation?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Ham, Peter Porker
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 2.0
+  custo: '{1}{G}'
+  cores:
+  - G
+  tipo: Legendary Creature — Spider Boar Hero
+  oracle: 'When Spider-Ham enters, create a Food token. (It''s an artifact with "{2}, {T}, Sacrifice this
+    token: You gain 3 life.")
+
+    Animal May-Ham — Other Spiders, Boars, Bats, Bears, Birds, Cats, Dogs, Frogs, Jackals, Lizards, Mice,
+    Otters, Rabbits, Raccoons, Rats, Squirrels, Turtles, and Wolves you control get +1/+1.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/114/spider-ham-peter-porker?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Man 2099
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 2.0
+  custo: '{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'From the Future — You can''t cast Spider-Man 2099 during your first, second, or third turns
+    of the game.
+
+    Double strike, vigilance
+
+    At the beginning of your end step, if you''ve played a land or cast a spell this turn from anywhere
+    other than your hand, Spider-Man 2099 deals damage equal to his power to any target.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/150/spider-man-2099?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Man India
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 5.0
+  custo: '{3}{G}{W}'
+  cores:
+  - G
+  - W
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Web-slinging {1}{G}{W} (You may cast this spell for {1}{G}{W} if you also return a tapped creature
+    you control to its owner''s hand.)
+
+    Pavitr''s Sevā — Whenever you cast a creature spell, put a +1/+1 counter on target creature you control.
+    It gains flying until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/151/spider-man-india?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Man, Miles Morales
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 6.0
+  custo: '{4}{G}{G}'
+  cores:
+  - G
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Vigilance, trample (Attacking doesn''t cause this creature to tap. He can deal excess combat
+    damage to the player he''s attacking.)
+
+    Whenever Spider-Man enters or attacks, put a +1/+1 counter on each other creature you control. Those
+    creatures gain trample until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spe/18/spider-man-miles-morales?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Sense
+  eixo: Target Disruption
+  categoria: Targeted Disruption
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Web-slinging {U} (You may cast this spell for {U} if you also return a tapped creature you
+    control to its owner''s hand.)
+
+    Counter target instant spell, sorcery spell, or triggered ability.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/46/spider-sense?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Verse
+  eixo: Copy
+  categoria: Plan Card
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: 'The "legend rule" doesn''t apply to Spiders you control.
+
+    Whenever you cast a spell from anywhere other than your hand, you may copy it. If you do, you may
+    choose new targets for the copy. If the copy is a permanent spell, it gains haste. Do this only once
+    each turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/93/spider-verse?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Woman, Stunning Savior
+  eixo: Spider Legend
+  categoria: Plan Card
+  mv: 2.0
+  custo: '{1}{W/U}'
+  cores:
+  - U
+  - W
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Flying
+
+    Venom Blast — Artifacts and creatures your opponents control enter tapped.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/152/spider-woman-stunning-savior?utm_source=api
+  fetched: '2026-08-26'
+- nome: Suburban Sanctuary
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - W
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {G} or {W}.
+
+    {4}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/185/suburban-sanctuary?utm_source=api
+  fetched: '2026-08-26'
+- nome: Swamp
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: &id005
+  - B
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/321/swamp?utm_source=api
+  fetched: '2026-08-26'
+- nome: Swamp
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: *id005
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/321/swamp?utm_source=api
+  fetched: '2026-08-26'
+- nome: Swamp
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: *id005
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/321/swamp?utm_source=api
+  fetched: '2026-08-26'
+- nome: Swarmyard
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}: Regenerate target Insect, Rat, Spider, or Squirrel. (The next time it would be destroyed this
+    turn, instead tap it, remove it from combat, and heal all damage on it.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tsr/284/swarmyard?utm_source=api
+  fetched: '2026-08-26'
+- nome: Three Visits
+  eixo: Ramp
+  categoria: Ramp
+  mv: 2.0
+  custo: '{1}{G}'
+  cores:
+  - G
+  tipo: Sorcery
+  oracle: Search your library for a Forest card, put it onto the battlefield, then shuffle.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/181/three-visits?utm_source=api
+  fetched: '2026-08-26'
+- nome: University Campus
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores:
+  - U
+  - W
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {W} or {U}.
+
+    {4}, {T}: Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/186/university-campus?utm_source=api
+  fetched: '2026-08-26'
+- nome: Urban Retreat
+  eixo: null
+  categoria: Land
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - U
+  - W
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {G}, {W}, or {U}.
+
+    {2}, Return a tapped creature you control to its owner''s hand: Put this card from your hand onto
+    the battlefield. Activate only as a sorcery.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/187/urban-retreat?utm_source=api
+  fetched: '2026-08-26'
+- nome: Cosmic Spider-Man
+  categoria: Commander
+  eixo: null
+  mv: 5.0
+  custo: '{W}{U}{B}{R}{G}'
+  cores:
+  - B
+  - G
+  - R
+  - U
+  - W
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Flying, first strike, trample, lifelink, haste
+
+    At the beginning of combat on your turn, other Spiders you control gain flying, first strike, trample,
+    lifelink, and haste until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/127/cosmic-spider-man?utm_source=api
+  fetched: '2026-08-26'
+- nome: Bountiful Promenade
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - W
+  tipo: Land
+  oracle: 'This land enters tapped unless you have two or more opponents.
+
+    {T}: Add {G} or {W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/226/bountiful-promenade?utm_source=api
+  fetched: '2026-08-26'
+- nome: Luxury Suite
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  tipo: Land
+  oracle: 'This land enters tapped unless you have two or more opponents.
+
+    {T}: Add {B} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/252/luxury-suite?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spectator Seating
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - W
+  tipo: Land
+  oracle: 'This land enters tapped unless you have two or more opponents.
+
+    {T}: Add {R} or {W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/268/spectator-seating?utm_source=api
+  fetched: '2026-08-26'
+- nome: Rejuvenating Springs
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you have two or more opponents.
+
+    {T}: Add {G} or {U}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/260/rejuvenating-springs?utm_source=api
+  fetched: '2026-08-26'
+- nome: Avengers Tower
+  categoria: Land
+  eixo: null
+  nota: mana de qualquer cor para Heroes; todas as lendas do deck sao Hero
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}: Add one mana of any color. Spend this mana only to cast a Hero spell or to activate an ability
+    of a Hero source.
+
+    {4}, {T}: Look at the top three cards of your library. You may reveal a Hero card from among them
+    and put it into your hand. Put the rest on the bottom of your library in any order.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msh/260/avengers-tower?utm_source=api
+  fetched: '2026-08-26'
+- nome: Crumbling Necropolis
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {U}, {B}, or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/237/crumbling-necropolis?utm_source=api
+  fetched: '2026-08-26'
+- nome: Mystic Monastery
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  - W
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {U}, {R}, or {W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/253/mystic-monastery?utm_source=api
+  fetched: '2026-08-26'
+- nome: Savage Lands
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  - G
+  - R
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {B}, {R}, or {G}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/827/savage-lands?utm_source=api
+  fetched: '2026-08-26'
+- nome: Multiversal Passage
+  categoria: Land
+  eixo: null
+  nota: 2 vidas -> desvirada; vira tipo basico e liga o domain de Leyline Binding
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: 'As this land enters, choose a basic land type. Then you may pay 2 life. If you don''t, it enters
+    tapped.
+
+    This land is the chosen type.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/180/multiversal-passage?utm_source=api
+  fetched: '2026-08-26'
+- nome: Relic of Legends
+  categoria: Ramp
+  eixo: null
+  nota: as ~18 lendas viram fontes de mana de qualquer cor
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color.
+
+    Tap an untapped legendary creature you control: Add one mana of any color.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/209/relic-of-legends?utm_source=api
+  fetched: '2026-08-26'
+- nome: Patchwork Banner
+  categoria: Ramp
+  eixo: null
+  nota: 'nomeia Spider: anthem +1/+1 E mana de qualquer cor'
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: 'As this artifact enters, choose a creature type.
+
+    Creatures you control of the chosen type get +1/+1.
+
+    {T}: Add one mana of any color.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/207/patchwork-banner?utm_source=api
+  fetched: '2026-08-26'
+- nome: Fellwar Stone
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color that a land an opponent controls could produce.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/74/fellwar-stone?utm_source=api
+  fetched: '2026-08-26'
+- nome: Reconnaissance Mission
+  categoria: Card Advantage
+  eixo: Card Advantage
+  nota: 'o motor: 1 carta por criatura que conecta; o comandante da voar+trample a todas as Aranhas'
+  mv: 4.0
+  custo: '{2}{U}{U}'
+  cores:
+  - U
+  tipo: Enchantment
+  oracle: 'Whenever a creature you control deals combat damage to a player, you may draw a card.
+
+    Cycling {2} ({2}, Discard this card: Draw a card.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/153/reconnaissance-mission?utm_source=api
+  fetched: '2026-08-26'
+- nome: Mary Jane Watson
+  categoria: Card Advantage
+  eixo: Copy
+  nota: 1 carta por Aranha que ENTRA (1x/turno) — o payoff exato do eixo de Replicacao
+  mv: 2.0
+  custo: '{1}{G/W}'
+  cores:
+  - G
+  - W
+  tipo: Legendary Creature — Human Performer
+  oracle: Whenever a Spider you control enters, draw a card. This ability triggers only once each turn.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/134/mary-jane-watson?utm_source=api
+  fetched: '2026-08-26'
+- nome: Sensational Spider-Man
+  categoria: Card Advantage
+  eixo: Spider Legend
+  nota: 'Aranha; compra ~1 por ataque E trava um blocker. Na pratica 1 carta, nao 3: o stun counter some
+    quando a criatura destravaria'
+  mv: 3.0
+  custo: '{1}{W}{U}'
+  cores:
+  - U
+  - W
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: Whenever Sensational Spider-Man attacks, tap target creature defending player controls and put
+    a stun counter on it. Then you may remove up to three stun counters from among all permanents. Draw
+    cards equal to the number of stun counters removed this way.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spe/25/sensational-spider-man?utm_source=api
+  fetched: '2026-08-26'
+- nome: School Daze
+  categoria: Card Advantage
+  eixo: Card Advantage
+  nota: 'modal: compra 3 OU counter + compra 1 (Principio 3)'
+  mv: 5.0
+  custo: '{3}{U}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Choose one —
+
+    • Do Homework — Draw three cards.
+
+    • Fight Crime — Counter target spell. Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/42/school-daze?utm_source=api
+  fetched: '2026-08-26'
+- nome: The Clone Saga
+  categoria: Card Advantage
+  eixo: Copy
+  nota: cap. II copia uma criatura lendaria; cap. III compra
+  mv: 4.0
+  custo: '{3}{U}'
+  cores:
+  - U
+  tipo: Enchantment — Saga
+  oracle: '(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+
+    I — Surveil 3.
+
+    II — When you next cast a creature spell this turn, copy it, except the copy isn''t legendary.
+
+    III — Choose a card name. Whenever a creature with the chosen name deals combat damage to a player
+    this turn, draw a card.'
+  layout: saga
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/782/the-clone-saga?utm_source=api
+  fetched: '2026-08-26'
+- nome: Biorganic Carapace
+  categoria: Card Advantage
+  eixo: Card Advantage
+  nota: 1 carta por criatura MODIFICADA ao conectar; o deck e cheio de +1/+1 counters
+  mv: 4.0
+  custo: '{2}{W}{U}'
+  cores:
+  - U
+  - W
+  tipo: Artifact — Equipment
+  oracle: 'When this Equipment enters, attach it to target creature you control.
+
+    Equipped creature gets +2/+2 and has "Whenever this creature deals combat damage to a player, draw
+    a card for each modified creature you control." (Equipment, Auras you control, and counters are modifications.)
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/124/biorganic-carapace?utm_source=api
+  fetched: '2026-08-26'
+- nome: Tome of Legends
+  categoria: Card Advantage
+  eixo: Card Advantage
+  nota: compra a cada ataque do comandante
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact — Book
+  oracle: 'This artifact enters with a page counter on it.
+
+    Whenever your commander enters or attacks, put a page counter on this artifact.
+
+    {1}, {T}, Remove a page counter from this artifact: Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/223/tome-of-legends?utm_source=api
+  fetched: '2026-08-26'
+- nome: Black Market Connections
+  categoria: Card Advantage
+  eixo: Card Advantage
+  nota: Treasure + compra + corpo todo turno
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: 'At the beginning of your first main phase, choose one or more —
+
+    • Sell Contraband — Create a Treasure token. You lose 1 life.
+
+    • Buy Information — Draw a card. You lose 2 life.
+
+    • Hire a Mercenary — Create a 3/2 colorless Shapeshifter creature token with changeling. You lose
+    3 life. (It is every creature type.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/155/black-market-connections?utm_source=api
+  fetched: '2026-08-26'
+- nome: Three Steps Ahead
+  categoria: Targeted Disruption
+  eixo: Target Disruption
+  nota: 'spree: counter OU copia de criatura OU compra'
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Spree (Choose one or more additional costs.)
+
+    + {1}{U} — Counter target spell.
+
+    + {3} — Create a token that''s a copy of target artifact or creature you control.
+
+    + {2} — Draw two cards, then discard a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otj/75/three-steps-ahead?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Byte, Web Warden
+  categoria: Targeted Disruption
+  eixo: Spider Legend
+  nota: Aranha de 3 com bounce no ETB
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Legendary Creature — Spider Avatar Hero
+  oracle: When Spider-Byte enters, return up to one target nonland permanent to its owner's hand.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/44/spider-byte-web-warden?utm_source=api
+  fetched: '2026-08-26'
+- nome: Kindred Dominance
+  categoria: Mass Disruption
+  eixo: Mass Disruption
+  nota: 'nomeia Spider: destroi tudo que NAO for Aranha. Wipe 100% unilateral'
+  wipe: true
+  mv: 7.0
+  custo: '{5}{B}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Choose a creature type. Destroy all creatures that aren't of the chosen type.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/156/kindred-dominance?utm_source=api
+  fetched: '2026-08-26'
+- nome: Helm of the Host
+  categoria: Plan Card
+  eixo: Copy
+  nota: copia a criatura equipada todo combate e a copia NAO e lendaria; no proprio comandante, nasce
+    um Cosmic Spider-Man com haste por combate
+  mv: 4.0
+  custo: '{4}'
+  cores: []
+  tipo: Legendary Artifact — Equipment
+  oracle: 'At the beginning of combat on your turn, create a token that''s a copy of equipped creature,
+    except the token isn''t legendary. That token gains haste.
+
+    Equip {5}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/200/helm-of-the-host?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Man, To the Rescue
+  categoria: Plan Card
+  eixo: Protecao
+  nota: 'flash + Spider legend: corpo que o comandante buffa e protecao no mesmo slot (msh)'
+  mv: 3.0
+  custo: '{2}{G/W}'
+  cores:
+  - G
+  - W
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Flash
+
+    Reach, vigilance
+
+    No One Dies! — When Spider-Man enters, you may tap him. When you do, another target nonattacking creature
+    you control gains indestructible until end of turn. (Damage and effects that say "destroy" don''t
+    destroy it.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msh/228/spider-man-to-the-rescue?utm_source=api
+  fetched: '2026-08-26'
+- nome: Clever Concealment
+  categoria: Plan Card
+  eixo: Protecao
+  nota: convoke; phase out escapa de destroy, exilio, sacrificio e -X/-X. Unica resposta do pool que bate
+    Farewell (msc, Marvel nao-Aranha)
+  mv: 4.0
+  custo: '{2}{W}{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: 'Convoke (Your creatures can help cast this spell. Each creature you tap while casting this
+    spell pays for {1} or one mana of that creature''s color.)
+
+    Any number of target nonland permanents you control phase out. (Treat them and anything attached to
+    them as though they don''t exist until your next turn.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/125/clever-concealment?utm_source=api
+  fetched: '2026-08-26'
+- nome: Invisible Force Field
+  categoria: Plan Card
+  eixo: Protecao
+  nota: rebound = dois turnos protegidos por uma carta (msc, Marvel nao-Aranha)
+  mv: 2.0
+  custo: '{1}{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: 'Up to four target permanents you control gain indestructible until end of turn.
+
+    Rebound (If you cast this spell from your hand, exile it as it resolves. At the beginning of your
+    next upkeep, you may cast this card from exile without paying its mana cost.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/19/invisible-force-field?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spectacular Tactics
+  categoria: Plan Card
+  eixo: Protecao
+  nota: modal hexproof ou remocao de power 4+; Principio 3, e carta do set spm
+  mv: 2.0
+  custo: '{1}{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: 'Choose one —
+
+    • Put a +1/+1 counter on target creature you control. It gains hexproof until end of turn.
+
+    • Destroy target creature with power 4 or greater.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/775/spectacular-tactics?utm_source=api
+  fetched: '2026-08-26'
+- nome: Spider-Punk
+  categoria: Plan Card
+  eixo: Spider Legend
+  nota: 'riot nas outras Aranhas = as copias do Rite/Spider-Verse atacam no mesmo turno; ''damage can''t
+    be prevented'' impede fog adversario no alfa. CUSTO ACEITO: enquanto estiver em campo, desliga os
+    5 counterspells e Arachnogenesis/Comeuppance do proprio deck'
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Spider Human Hero
+  oracle: 'Riot (This creature enters with your choice of a +1/+1 counter or haste.)
+
+    Other Spiders you control have riot.
+
+    Spells and abilities can''t be countered.
+
+    Damage can''t be prevented.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/92/spider-punk?utm_source=api
+  fetched: '2026-08-26'
+- nome: Gwenom, Remorseless
+  categoria: Plan Card
+  eixo: Spider Legend
+  nota: 'Bolas''s Citadel ambulante: joga do topo pagando vida enquanto ataca'
+  mv: 5.0
+  custo: '{3}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Symbiote Spider Hero
+  oracle: 'Deathtouch, lifelink
+
+    Whenever Gwenom attacks, until end of turn, you may look at the top card of your library any time
+    and you may play cards from the top of your library. If you cast a spell this way, pay life equal
+    to its mana value rather than pay its mana cost.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/56/gwenom-remorseless?utm_source=api
+  fetched: '2026-08-26'
+- nome: SP//dr, Piloted by Peni
+  categoria: Card Advantage
+  eixo: Card Advantage
+  nota: 'RECATEGORIZADO de Plan Card: com Spider-Man Miles Morales pondo contador em cada outra criatura,
+    o board fica todo modified e ele saca 1 por criatura que conecta'
+  mv: 5.0
+  custo: '{3}{W}{U}'
+  cores:
+  - U
+  - W
+  tipo: Legendary Artifact Creature — Spider Hero
+  oracle: 'Vigilance
+
+    When SP//dr enters, put a +1/+1 counter on target creature.
+
+    Whenever a modified creature you control deals combat damage to a player, draw a card. (Equipment,
+    Auras you control, and counters are modifications.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/147/spdr-piloted-by-peni?utm_source=api
+  fetched: '2026-08-26'
+descartadas:
+- nome: Baron, Airship Kingdom
+  motivo: 'Town de Final Fantasy: fora do flavor Marvel e sempre entra virada'
+  data: '2026-08-26'
+- nome: Gohn, Town of Ruin
+  motivo: 'Town de Final Fantasy: fora do flavor Marvel e sempre entra virada'
+  data: '2026-08-26'
+- nome: Gongaga, Reactor Town
+  motivo: 'Town de Final Fantasy: fora do flavor Marvel e sempre entra virada'
+  data: '2026-08-26'
+- nome: Insomnia, Crown City
+  motivo: 'Town de Final Fantasy: fora do flavor Marvel e sempre entra virada'
+  data: '2026-08-26'
+- nome: Sharlayan, Nation of Scholars
+  motivo: 'Town de Final Fantasy: fora do flavor Marvel e sempre entra virada'
+  data: '2026-08-26'
+- nome: Treno, Dark City
+  motivo: 'Town de Final Fantasy: fora do flavor Marvel e sempre entra virada'
+  data: '2026-08-26'
+- nome: Vector, Imperial Capital
+  motivo: 'Town de Final Fantasy: fora do flavor Marvel e sempre entra virada'
+  data: '2026-08-26'
+- nome: Windurst, Federation Center
+  motivo: 'Town de Final Fantasy: fora do flavor Marvel e sempre entra virada'
+  data: '2026-08-26'
+- nome: Vibrant Cityscape
+  motivo: sacrifica-se por um basico VIRADO; lento demais para um WUBRG de comandante MV5
+  data: '2026-08-26'
+- nome: Hot Dog Cart
+  motivo: rocha de MV3 que produz 1 mana; Fellwar Stone e Relic of Legends fazem melhor
+  data: '2026-08-26'
+- nome: Hunter's Insight
+  motivo: compra de uso unico e condicional a conectar; Reconnaissance Mission e a versao recorrente do
+    mesmo efeito
+  data: '2026-08-26'
+- nome: Villainous Wrath
+  motivo: 'wipe SIMETRICO num deck go-wide: destroi o proprio board sem upside. Kindred Dominance nomeando
+    Spider faz o mesmo de forma unilateral'
+  data: '2026-08-26'
+- nome: Parallel Lives
+  motivo: 'multiplicando zero: o pool Marvel inteiro tem 6 geradores de token de Spider e o deck jogava
+    4'
+  data: '2026-08-26'
+- nome: Relentless Assault
+  motivo: 1 copia unica de um eixo (Armadilha das 4 copias); MV4 sorcery
+  data: '2026-08-26'
+- nome: Behold the Sinister Six!
+  motivo: MV7 sem self-mill e com poucas criaturas no cemiterio
+  data: '2026-08-26'
+- nome: Strength of Will
+  motivo: protecao de alvo unico, fraca perto de Heroic Intervention
+  data: '2026-08-26'
+- nome: Web of Life and Destiny
+  motivo: MV8 mesmo com convoke
+  data: '2026-08-26'
+- nome: Ephemerate
+  motivo: poucos ETBs que valem o blink depois dos cortes
+  data: '2026-08-26'
+- nome: Romantic Rendezvous
+  motivo: velocity net-0 e o deck nao tem payoff de descarte
+  data: '2026-08-26'
+- nome: Spider-Man Noir
+  motivo: 'ANTI-SINERGIA: premia ''whenever a creature you control attacks ALONE'' num deck go-wide'
+  data: '2026-08-26'
+- nome: Peter Parker's Camera
+  motivo: 3 usos, e a habilidade mais obvia de copiar (o gatilho do comandante) nao gera nada extra
+  data: '2026-08-26'
+- nome: Web-Warriors
+  motivo: ETB de uso unico a MV5
+  data: '2026-08-26'
+- nome: Frantic Search
+  motivo: velocity net-0; o slot rende mais como compra liquida
+  data: '2026-08-26'
+- nome: Mountain (2x)
+  motivo: R era a cor mais servida; corte leva os terrenos a 38, a referencia da CZ
+  data: '2026-08-26'
+- nome: Final Showdown
+  motivo: avaliada e recusada pelo Felipe nesta revisao
+  data: '2026-08-26'
+- nome: Symbiote Spider-Man
+  motivo: 'perde para Mary Jane Watson: depende de conectar, enquanto a MJ ja lucra quando a copia ENTRA'
+  data: '2026-08-26'
+- nome: Spider-UK
+  motivo: condicao (2+ criaturas entrando) so liga nos turnos grandes de copia; fora deles e um corpo
+    vanilla de MV4
+  data: '2026-08-26'
+- nome: Night's Whisper
+  motivo: cortada da proposta para caber Amazing Acrobatics, que o Felipe manteve
+  data: '2026-08-26'
+- nome: Spinneret and Spiderling
+  motivo: corpo mais fraco do eixo Spider Legend (20 copias); slot vale mais como protecao
+  data: '2026-08-26'
+- nome: Ponder
+  motivo: velocity puro, net 0 cartas e zero impacto no board; unica carta do deck sem eixo
+  data: '2026-08-26'
+- nome: Team Transmitter
+  motivo: o mais fraco dos cinco ramps de 3 manas; o ganho de vida por Hero e irrelevante, e Relic of
+    Legends / Patchwork Banner / Chromatic Lantern fazem mana com relevancia
+  data: '2026-08-26'
+- nome: Mystic Confluence
+  motivo: mv5 competindo com o deploy do comandante MV5; counterspell mais caro de uma suite de 5 que
+    o Spider-Punk deixa dormente em campo. Devolve o mv5 de 7 para 6
+  data: '2026-08-26'
