@@ -73,7 +73,24 @@ Conjurar 1 carta e acabar com **≥2 cartas adicionais** na mão (ganho líquido
 Sacrificar exatamente 1 carta própria para neutralizar exatamente 1 recurso do oponente: remoção pontual, counters, bounce, phasing pontual, destruição de terra utilitária, exílio direcionado de cemitério. **Proteções próprias (Heroic Intervention, Snakeskin Veil) NÃO contam aqui** — contam só como Plan Cards. 12 cartas ≈ 70,4% de ter resposta na mão até o 2º turno.
 
 ### Mass Disruption (6)
-Gastar 1 recurso para desestruturar/limpar coletivamente recursos de vários oponentes: wraths simétricos/assimétricos, varreduras de não-criatura, Goad/taxação em massa, fogs estratégicos, exílio de cemitério em área.
+Gastar 1 recurso para alterar o estado do jogo **globalmente**, quebrando a estratégia dos oponentes de forma coletiva. O critério é o **alcance global**, não a direção do efeito:
+
+- **Wipes simétricos e assimétricos** — Blasphemous Act, Farewell, Vandalblast em overload.
+- **Varreduras de não-criatura** — artefatos, encantamentos, cemitério em área.
+- **Stax e taxação em massa** — Propaganda, Ghostly Prison, Winter Orb, Goad coletivo.
+- **Proteção de campo total** — Teferi's Protection, Clever Concealment, Heroic Intervention.
+  Protegem o seu tabuleiro inteiro **e** desmontam o turno de ataque ou o wipe adversário.
+- **Fogs estratégicos.**
+
+> ⚠️ **A fronteira é o alcance, não a direção.** Proteção **global** ("permanents you
+> control", "any number of target permanents you control") é Mass Disruption. Proteção
+> de **alvo único** (Snakeskin Veil, Zack Fair, Mithril Coat) **não é** — é Plan Card,
+> e continua fora de Targeted Disruption, que exige neutralizar recurso do oponente.
+
+> **Por que a categoria pode ser larga sem virar mascaramento:** a salvaguarda abaixo
+> é um mecanismo separado. Marcar `wipe: true` no `deck.yaml` é o que garante o botão
+> de pânico; a contagem de 6 mede alcance global, o flag mede reset real. Os dois juntos
+> impedem que um deck cheio de proteção pareça ter interação que não tem.
 
 > 🚨 **Salvaguarda obrigatória dos ≥2–3 wipes reais.** A categoria é larga e pode esconder a ausência de um botão de reset genuíno. Dentro dos 6 slots, **garanta ≥2–3 wipes reais** (varreduras de tabuleiro tipo Blasphemous Act / Farewell). Diversifique as 6 vagas: ≈2–3 wipes de criaturas, 1 de artefato/encantamento, 1 de cemitério, etc. Um deck com 6 "Mass Disruption" que são todos goad e fog não tem botão de pânico.
 

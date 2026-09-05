@@ -1,0 +1,2015 @@
+deck: cloud
+commander: Cloud, Ex-SOLDIER
+bracket_alvo: 3
+turno_alvo: 7
+musa: musa.md
+atualizado: '2026-09-05'
+eixos:
+- id: LIMIAR 7
+  janela: mid
+  query: id<=rgw (o:"power 7 or greater" or o:"base power and toughness" or o:"+10/+10" or o:"+7/+7")
+    -t:land
+- id: CADEIA DE COMBATE
+  janela: mid
+  query: id<=rgw o:"additional combat phase" -t:land
+- id: FERRARIA
+  janela: early
+  query: id<=rgw (o:"Equipment spells you cast cost" or o:"equip abilities you activate cost" or o:"search
+    your library for an Equipment" or o:"equip {0}") -t:land
+- id: CONECTAR
+  janela: mid
+  query: id<=rgw (o:"hexproof" or o:"indestructible" or o:"trample" or o:"can't be blocked" or o:"phase
+    out") -t:land cmc<=4
+cards:
+- nome: Cloud, Ex-SOLDIER
+  categoria: Commander
+  eixo: LIMIAR 7
+  mv: 5.0
+  custo: '{2}{R}{G}{W}'
+  cores:
+  - G
+  - R
+  - W
+  tipo: Legendary Creature — Human Soldier Mercenary
+  oracle: 'Haste
+
+    When Cloud enters, attach up to one target Equipment you control to it.
+
+    Whenever Cloud attacks, draw a card for each equipped attacking creature you control. Then if Cloud
+    has power 7 or greater, create two Treasure tokens.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/2/cloud-ex-soldier?utm_source=api
+  fetched: '2026-09-05'
+  nota: 'Motor de card advantage: compra 1 por criatura equipada atacando. Com power>=7 vira ramp (2 Treasures).'
+- nome: Arcane Signet
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/191/arcane-signet?utm_source=api
+  fetched: '2026-09-05'
+- nome: Ash Barrens
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    Basic landcycling {1} ({1}, Discard this card: Search your library for a basic land card, reveal it,
+    put it into your hand, then shuffle.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tmc/60/ash-barrens?utm_source=api
+  fetched: '2026-09-05'
+- nome: Battlefield Forge
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - W
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {R} or {W}. This land deals 1 damage to you.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/362/battlefield-forge?utm_source=api
+  fetched: '2026-09-05'
+- nome: Bonders' Enclave
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {3}, {T}: Draw a card. Activate only if you control a creature with power 4 or greater.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/274/bonders-enclave?utm_source=api
+  fetched: '2026-09-05'
+- nome: Brushland
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - W
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {G} or {W}. This land deals 1 damage to you.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/bro/259/brushland?utm_source=api
+  fetched: '2026-09-05'
+- nome: Bugenhagen, Wise Elder
+  categoria: Ramp
+  eixo: LIMIAR 7
+  mv: 2.0
+  custo: '{1}{G}'
+  cores:
+  - G
+  tipo: Legendary Creature — Human Shaman
+  oracle: 'Reach
+
+    At the beginning of your upkeep, if you control a creature with power 7 or greater, draw a card.
+
+    {T}: Add one mana of any color.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/66/bugenhagen-wise-elder?utm_source=api
+  fetched: '2026-09-05'
+  nota: Dork de 2 que vira draw engine quando o limiar 7 esta ligado.
+- nome: Canopy Vista
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - W
+  tipo: Land — Forest Plains
+  oracle: '({T}: Add {G} or {W}.)
+
+    This land enters tapped unless you control two or more basic lands.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/227/canopy-vista?utm_source=api
+  fetched: '2026-09-05'
+- nome: Chaos Warp
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: The owner of target permanent shuffles it into their library, then reveals the top card of their
+    library. If it's a permanent card, they put it onto the battlefield.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/72/chaos-warp?utm_source=api
+  fetched: '2026-09-05'
+- nome: Cid, Freeflier Pilot
+  categoria: Plan Card
+  eixo: FERRARIA
+  mv: 2.0
+  custo: '{1}{W}'
+  cores:
+  - W
+  tipo: Legendary Creature — Human Warrior Pilot
+  oracle: 'Equipment and Vehicle spells you cast cost {1} less to cast.
+
+    Jump — During your turn, Cid has flying.
+
+    {2}, {T}: Return target Equipment or Vehicle card from your graveyard to your hand.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/13/cid-freeflier-pilot?utm_source=api
+  fetched: '2026-09-05'
+  nota: Equipment custa {1} menos + recupera EQ do cemiterio.
+- nome: Cinder Glade
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - R
+  tipo: Land — Mountain Forest
+  oracle: '({T}: Add {R} or {G}.)
+
+    This land enters tapped unless you control two or more basic lands.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/230/cinder-glade?utm_source=api
+  fetched: '2026-09-05'
+- nome: Clever Concealment
+  categoria: Mass Disruption
+  eixo: CONECTAR
+  mv: 4.0
+  custo: '{2}{W}{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: 'Convoke (Your creatures can help cast this spell. Each creature you tap while casting this
+    spell pays for {1} or one mana of that creature''s color.)
+
+    Any number of target nonland permanents you control phase out. (Treat them and anything attached to
+    them as though they don''t exist until your next turn.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/125/clever-concealment?utm_source=api
+  fetched: '2026-09-05'
+  nota: 'Protecao propria: nao conta em Targeted Disruption (secao 3).'
+- nome: Clifftop Retreat
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - W
+  tipo: Land
+  oracle: 'This land enters tapped unless you control a Mountain or a Plains.
+
+    {T}: Add {R} or {W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/231/clifftop-retreat?utm_source=api
+  fetched: '2026-09-05'
+- nome: Colossus Hammer
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature gets +10/+10 and loses flying.
+
+    Equip {8} ({8}: Attach to target creature you control. Equip only as a sorcery.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/afc/202/colossus-hammer?utm_source=api
+  fetched: '2026-09-05'
+  nota: +10/+10 cruza o limiar sozinho. Equip {8} exige a Ferraria.
+- nome: Command Tower
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/233/command-tower?utm_source=api
+  fetched: '2026-09-05'
+- nome: Conqueror's Flail
+  categoria: Plan Card
+  eixo: CONECTAR
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature gets +1/+1 for each color among permanents you control.
+
+    As long as this Equipment is attached to a creature, your opponents can''t cast spells during your
+    turn.
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/2x2/302/conquerors-flail?utm_source=api
+  fetched: '2026-09-05'
+  nota: Trava mágicas dos oponentes no seu turno enquanto anexada.
+- nome: Cultivate
+  categoria: Ramp
+  eixo: null
+  mv: 3.0
+  custo: '{2}{G}'
+  cores:
+  - G
+  tipo: Sorcery
+  oracle: Search your library for up to two basic land cards, reveal those cards, put one onto the battlefield
+    tapped and the other into your hand, then shuffle.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/172/cultivate?utm_source=api
+  fetched: '2026-09-05'
+- nome: Darksteel Plate
+  categoria: Plan Card
+  eixo: CONECTAR
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Indestructible
+
+    Equipped creature has indestructible.
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/2x2/304/darksteel-plate?utm_source=api
+  fetched: '2026-09-05'
+- nome: Dispatch
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 1.0
+  custo: '{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: 'Tap target creature.
+
+    Metalcraft — If you control three or more artifacts, exile that creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/130/dispatch?utm_source=api
+  fetched: '2026-09-05'
+  nota: Metalcraft trivial num deck com 18 equipamentos.
+- nome: Evolving Wilds
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}, Sacrifice this land: Search your library for a basic land card, put it onto the battlefield
+    tapped, then shuffle.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/240/evolving-wilds?utm_source=api
+  fetched: '2026-09-05'
+- nome: Exotic Orchard
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add one mana of any color that a land an opponent controls could produce.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/79/exotic-orchard?utm_source=api
+  fetched: '2026-09-05'
+- nome: Fire-Lit Thicket
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - R
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {R/G}, {T}: Add {R}{R}, {R}{G}, or {G}{G}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/2xm/317/fire-lit-thicket?utm_source=api
+  fetched: '2026-09-05'
+- nome: Forest
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: &id001
+  - G
+  tipo: Basic Land — Forest
+  oracle: '({T}: Add {G}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/325/forest?utm_source=api
+  fetched: '2026-09-05'
+- nome: Forest
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Forest
+  oracle: '({T}: Add {G}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/325/forest?utm_source=api
+  fetched: '2026-09-05'
+- nome: Forest
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Forest
+  oracle: '({T}: Add {G}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/325/forest?utm_source=api
+  fetched: '2026-09-05'
+- nome: Fortified Village
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - W
+  tipo: Land
+  oracle: 'As this land enters, you may reveal a Forest or Plains card from your hand. If you don''t,
+    this land enters tapped.
+
+    {T}: Add {G} or {W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/245/fortified-village?utm_source=api
+  fetched: '2026-09-05'
+- nome: Furycalm Snarl
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - W
+  tipo: Land
+  oracle: 'As this land enters, you may reveal a Mountain or Plains card from your hand. If you don''t,
+    this land enters tapped.
+
+    {T}: Add {R} or {W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/247/furycalm-snarl?utm_source=api
+  fetched: '2026-09-05'
+- nome: Game Trail
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - R
+  tipo: Land
+  oracle: 'As this land enters, you may reveal a Mountain or Forest card from your hand. If you don''t,
+    this land enters tapped.
+
+    {T}: Add {R} or {G}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mkc/264/game-trail?utm_source=api
+  fetched: '2026-09-05'
+- nome: Harmonize
+  categoria: Card Advantage
+  eixo: null
+  mv: 4.0
+  custo: '{2}{G}{G}'
+  cores:
+  - G
+  tipo: Sorcery
+  oracle: Draw three cards.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/175/harmonize?utm_source=api
+  fetched: '2026-09-05'
+- nome: Jungle Shrine
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - R
+  - W
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add {R}, {G}, or {W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ecc/154/jungle-shrine?utm_source=api
+  fetched: '2026-09-05'
+- nome: Lifestream's Blessing
+  categoria: Card Advantage
+  eixo: LIMIAR 7
+  mv: 6.0
+  custo: '{4}{G}{G}'
+  cores:
+  - G
+  tipo: Instant
+  oracle: 'Draw X cards, where X is the greatest power among creatures you controlled as you cast this
+    spell. If this spell was cast from exile, you gain twice X life.
+
+    Foretell {4}{G} (During your turn, you may pay {2} and exile this card from your hand face down. Cast
+    it on a later turn for its foretell cost.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/67/lifestreams-blessing?utm_source=api
+  fetched: '2026-09-05'
+  nota: Draw X = maior poder. Paga o limiar 7 diretamente.
+- nome: Lightning Greaves
+  categoria: Plan Card
+  eixo: CONECTAR
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature has haste and shroud. (It can''t be the target of spells or abilities.)
+
+    Equip {0}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/202/lightning-greaves?utm_source=api
+  fetched: '2026-09-05'
+  nota: Shroud impede equipar depois; hastear e a funcao real.
+- nome: Mossfire Valley
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - R
+  tipo: Land
+  oracle: '{1}, {T}: Add {R}{G}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/378/mossfire-valley?utm_source=api
+  fetched: '2026-09-05'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: &id002
+  - R
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-05'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id002
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-05'
+- nome: Mountain
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id002
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-05'
+- nome: Nature's Lore
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{1}{G}'
+  cores:
+  - G
+  tipo: Sorcery
+  oracle: Search your library for a Forest card, put that card onto the battlefield, then shuffle.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/177/natures-lore?utm_source=api
+  fetched: '2026-09-05'
+- nome: Path of Ancestry
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    {T}: Add one mana of any color in your commander''s color identity. When that mana is spent to cast
+    a creature spell that shares a creature type with your commander, scry 1. (Look at the top card of
+    your library. You may put that card on the bottom.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/80/path-of-ancestry?utm_source=api
+  fetched: '2026-09-05'
+- nome: Plains
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: &id003
+  - W
+  tipo: Basic Land — Plains
+  oracle: '({T}: Add {W}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/317/plains?utm_source=api
+  fetched: '2026-09-05'
+- nome: Plains
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Plains
+  oracle: '({T}: Add {W}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/317/plains?utm_source=api
+  fetched: '2026-09-05'
+- nome: Plains
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Plains
+  oracle: '({T}: Add {W}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/317/plains?utm_source=api
+  fetched: '2026-09-05'
+- nome: Professor Hojo
+  categoria: Card Advantage
+  eixo: FERRARIA
+  mv: 2.0
+  custo: '{1}{G}'
+  cores:
+  - G
+  tipo: Legendary Creature — Human Scientist
+  oracle: 'The first activated ability you activate during your turn that targets a creature you control
+    costs {2} less to activate.
+
+    Whenever one or more creatures you control become the target of an activated ability, draw a card.
+    This ability triggers only once each turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/69/professor-hojo?utm_source=api
+  fetched: '2026-09-05'
+  nota: Reduz a primeira habilidade ativada do turno em {2} = equip mais barato.
+- nome: Puresteel Paladin
+  categoria: Card Advantage
+  eixo: FERRARIA
+  mv: 2.0
+  custo: '{W}{W}'
+  cores:
+  - W
+  tipo: Creature — Human Knight
+  oracle: 'Whenever an Equipment you control enters, you may draw a card.
+
+    Metalcraft — Equipment you control have equip {0} as long as you control three or more artifacts.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/51/puresteel-paladin?utm_source=api
+  fetched: '2026-09-05'
+  nota: 'Metalcraft: equip {0}. Peca central da Ferraria.'
+- nome: Radiant Grove
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - W
+  tipo: Land — Forest Plains
+  oracle: '({T}: Add {G} or {W}.)
+
+    This land enters tapped.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/385/radiant-grove?utm_source=api
+  fetched: '2026-09-05'
+- nome: Rampant Growth
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{1}{G}'
+  cores:
+  - G
+  tipo: Sorcery
+  oracle: Search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/265/rampant-growth?utm_source=api
+  fetched: '2026-09-05'
+- nome: Red XIII, Proud Warrior
+  categoria: Plan Card
+  eixo: CONECTAR
+  mv: 3.0
+  custo: '{1}{R}{G}'
+  cores:
+  - G
+  - R
+  tipo: Legendary Creature — Beast Warrior
+  oracle: 'Vigilance, trample
+
+    Other modified creatures you control have vigilance and trample. (Equipment, Auras you control, and
+    counters are modifications.)
+
+    Cosmo Memory — When Red XIII enters, return target Aura or Equipment card from your graveyard to your
+    hand.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/91/red-xiii-proud-warrior?utm_source=api
+  fetched: '2026-09-05'
+  nota: Vigilance+trample nas modificadas; recupera EQ/Aura.
+- nome: Rootbound Crag
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - R
+  tipo: Land
+  oracle: 'This land enters tapped unless you control a Mountain or a Forest.
+
+    {T}: Add {R} or {G}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/261/rootbound-crag?utm_source=api
+  fetched: '2026-09-05'
+- nome: Rugged Prairie
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - W
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {R/W}, {T}: Add {R}{R}, {R}{W}, or {W}{W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/401/rugged-prairie?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sacred Peaks
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - W
+  tipo: Land — Mountain Plains
+  oracle: '({T}: Add {R} or {W}.)
+
+    This land enters tapped.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/402/sacred-peaks?utm_source=api
+  fetched: '2026-09-05'
+- nome: Scavenger Grounds
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land — Desert
+  oracle: '{T}: Add {C}.
+
+    {2}, {T}, Sacrifice a Desert: Exile all graveyards.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/263/scavenger-grounds?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sephiroth, Fallen Hero
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  mv: 5.0
+  custo: '{3}{R}{W}'
+  cores:
+  - R
+  - W
+  tipo: Legendary Creature — Human Avatar Soldier
+  oracle: 'Jenova Cells — Whenever Sephiroth attacks, you may put a cell counter on target creature. Until
+    end of turn, each modified creature you control has base power and toughness 7/5. (Equipment, Auras
+    you control, and counters are modifications.)
+
+    The Reunion — {3}, Sacrifice a modified creature: Return this card from your graveyard to the battlefield
+    tapped.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/92/sephiroth-fallen-hero?utm_source=api
+  fetched: '2026-09-05'
+  nota: Poe TODAS as modificadas em base 7/5. Enabler em massa do limiar.
+- nome: Slayers' Stronghold
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - W
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {R}{W}, {T}: Target creature gets +2/+0 and gains vigilance and haste until end of turn.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mkc/295/slayers-stronghold?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sol Ring
+  categoria: Ramp
+  eixo: null
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add {C}{C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/211/sol-ring?utm_source=api
+  fetched: '2026-09-05'
+- nome: Spire of Industry
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}, Pay 1 life: Add one mana of any color. Activate only if you control an artifact.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/eoc/183/spire-of-industry?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sungrass Prairie
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - W
+  tipo: Land
+  oracle: '{1}, {T}: Add {G}{W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/270/sungrass-prairie?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sunpetal Grove
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - W
+  tipo: Land
+  oracle: 'This land enters tapped unless you control a Forest or a Plains.
+
+    {T}: Add {G} or {W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/272/sunpetal-grove?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sunscorched Divide
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - W
+  tipo: Land
+  oracle: '{1}, {T}: Add {R}{W}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/410/sunscorched-divide?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sword of the Animist
+  categoria: Ramp
+  eixo: null
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Legendary Artifact — Equipment
+  oracle: 'Equipped creature gets +1/+1.
+
+    Whenever equipped creature attacks, you may search your library for a basic land card, put it onto
+    the battlefield tapped, then shuffle.
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/413/sword-of-the-animist?utm_source=api
+  fetched: '2026-09-05'
+  nota: Ramp permanente repetivel anexado a um atacante.
+- nome: Tifa, Martial Artist
+  categoria: Plan Card
+  eixo: CADEIA DE COMBATE
+  mv: 4.0
+  custo: '{1}{R}{G}{W}'
+  cores:
+  - G
+  - R
+  - W
+  tipo: Legendary Creature — Human Monk
+  oracle: 'Melee (Whenever this creature attacks, it gets +1/+1 until end of turn for each opponent you
+    attacked this combat.)
+
+    Whenever one or more creatures you control with power 7 or greater deal combat damage to a player,
+    untap all creatures you control. If it''s the first combat phase of your turn, there is an additional
+    combat phase after this phase.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/6/tifa-martial-artist?utm_source=api
+  fetched: '2026-09-05'
+  nota: 'O payoff do limiar 7: destrava tudo + combate adicional.'
+- nome: Vandalblast
+  categoria: Mass Disruption
+  eixo: null
+  mv: 1.0
+  custo: '{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Destroy target artifact you don''t control.
+
+    Overload {4}{R} (You may cast this spell for its overload cost. If you do, change "target" in its
+    text to "each.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/168/vandalblast?utm_source=api
+  fetched: '2026-09-05'
+  nota: Overload = wipe assimetrico de artefatos.
+- nome: Vanquish the Horde
+  categoria: Mass Disruption
+  eixo: null
+  mv: 8.0
+  custo: '{6}{W}{W}'
+  cores:
+  - W
+  tipo: Sorcery
+  oracle: 'This spell costs {1} less to cast for each creature on the battlefield.
+
+    Destroy all creatures.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/146/vanquish-the-horde?utm_source=api
+  fetched: '2026-09-05'
+  wipe: true
+- nome: Vincent, Vengeful Atoner
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Assassin
+  oracle: 'Menace
+
+    Whenever one or more creatures you control deal combat damage to a player, put a +1/+1 counter on
+    Vincent.
+
+    Chaos — Whenever Vincent deals combat damage to an opponent, it deals that much damage to each other
+    opponent if Vincent''s power is 7 or greater.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/64/vincent-vengeful-atoner?utm_source=api
+  fetched: '2026-09-05'
+  nota: Com power>=7 replica o dano em cada outro oponente. Finisher.
+- nome: Wooded Ridgeline
+  categoria: Land
+  eixo: null
+  mv: 0.0
+  custo: ''
+  cores:
+  - G
+  - R
+  tipo: Land — Mountain Forest
+  oracle: '({T}: Add {R} or {G}.)
+
+    This land enters tapped.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dmu/260/wooded-ridgeline?utm_source=api
+  fetched: '2026-09-05'
+- nome: Wrecking Ball Arm
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Legendary Artifact — Equipment
+  oracle: 'Equipped creature has base power and toughness 7/7 and can''t be blocked by creatures with
+    power 2 or less.
+
+    Equip legendary creature {3}
+
+    Equip {7}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/100/wrecking-ball-arm?utm_source=api
+  fetched: '2026-09-05'
+  nota: Base 7/7 por {2}. O enabler mais limpo do limiar.
+- nome: Yuffie, Materia Hunter
+  categoria: Targeted Disruption
+  eixo: null
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Human Ninja
+  oracle: 'Ninjutsu {1}{R} ({1}{R}, Return an unblocked attacker you control to hand: Put this card onto
+    the battlefield from your hand tapped and attacking.)
+
+    When Yuffie enters, gain control of target noncreature artifact for as long as you control Yuffie.
+    Then you may attach an Equipment you control to Yuffie.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/65/yuffie-materia-hunter?utm_source=api
+  fetched: '2026-09-05'
+  nota: Rouba artefato nao-criatura permanentemente.
+- nome: Steelshaper's Gift
+  categoria: Plan Card
+  eixo: FERRARIA
+  nota: Tutor de EQ por {W}. Busca Colossus Hammer ou Belt conforme o board.
+  mv: 1.0
+  custo: '{W}'
+  cores:
+  - W
+  tipo: Sorcery
+  oracle: Search your library for an Equipment card, reveal that card, put it into your hand, then shuffle.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/59/steelshapers-gift?utm_source=api
+  fetched: '2026-09-05'
+- nome: Cloud, Midgar Mercenary
+  categoria: Plan Card
+  eixo: FERRARIA
+  nota: Tutor de EQ e, equipado, DOBRA os gatilhos do proprio Cloud e dos equipamentos.
+  mv: 2.0
+  custo: '{W}{W}'
+  cores:
+  - W
+  tipo: Legendary Creature — Human Soldier Mercenary
+  oracle: 'When Cloud enters, search your library for an Equipment card, reveal it, put it into your hand,
+    then shuffle.
+
+    As long as Cloud is equipped, if a triggered ability of Cloud or an Equipment attached to it triggers,
+    that ability triggers an additional time.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/10/cloud-midgar-mercenary?utm_source=api
+  fetched: '2026-09-05'
+- nome: Forge Anew
+  categoria: Plan Card
+  eixo: FERRARIA
+  nota: Primeiro equip do turno de graca + equipar em instant speed + reanima EQ.
+  mv: 3.0
+  custo: '{2}{W}'
+  cores:
+  - W
+  tipo: Enchantment
+  oracle: 'When this enchantment enters, return target Equipment card from your graveyard to the battlefield.
+
+    During your turn, you may activate equip abilities any time you could cast an instant.
+
+    You may pay {0} rather than pay the equip cost of the first equip ability you activate during each
+    of your turns.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ltr/17/forge-anew?utm_source=api
+  fetched: '2026-09-05'
+- nome: Danitha Capashen, Paragon
+  categoria: Plan Card
+  eixo: FERRARIA
+  nota: EQ e Aura custam {1} menos, num corpo com first strike/vigilance/lifelink.
+  mv: 3.0
+  custo: '{2}{W}'
+  cores:
+  - W
+  tipo: Legendary Creature — Human Knight
+  oracle: 'First strike, vigilance, lifelink
+
+    Aura and Equipment spells you cast cost {1} less to cast.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/20/danitha-capashen-paragon?utm_source=api
+  fetched: '2026-09-05'
+- nome: Waves of Aggression
+  categoria: Plan Card
+  eixo: CADEIA DE COMBATE
+  nota: 'Retrace: o unico ACP repetivel do deck, transformando terreno morto em combate.'
+  mv: 5.0
+  custo: '{3}{R/W}{R/W}'
+  cores:
+  - R
+  - W
+  tipo: Sorcery
+  oracle: 'Untap all creatures that attacked this turn. After this main phase, there is an additional
+    combat phase followed by an additional main phase.
+
+    Retrace (You may cast this card from your graveyard by discarding a land card in addition to paying
+    its other costs.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/eve/148/waves-of-aggression?utm_source=api
+  fetched: '2026-09-05'
+- nome: Overpowering Attack
+  categoria: Plan Card
+  eixo: CADEIA DE COMBATE
+  nota: Freerunning {2}{R} depois que o comandante conecta; ACP barato de verdade.
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Freerunning {2}{R} (You may cast this spell for its freerunning cost if you dealt combat damage
+    to a player this turn with an Assassin or commander.)
+
+    Untap all creatures you control that attacked this turn. If it''s your main phase, there is an additional
+    combat phase after this phase, followed by an additional main phase.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/acr/37/overpowering-attack?utm_source=api
+  fetched: '2026-09-05'
+- nome: Godo, Bandit Warlord
+  categoria: Plan Card
+  eixo: FERRARIA
+  nota: 'Double duty: tutora EQ direto para o CAMPO e da combate adicional.'
+  mv: 6.0
+  custo: '{5}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Human Barbarian
+  oracle: 'When Godo enters, you may search your library for an Equipment card, put it onto the battlefield,
+    then shuffle.
+
+    Whenever Godo attacks for the first time each turn, untap it and all Samurai you control. After this
+    phase, there is an additional combat phase.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/227/godo-bandit-warlord?utm_source=api
+  fetched: '2026-09-05'
+- nome: Great Train Heist
+  categoria: Plan Card
+  eixo: CADEIA DE COMBATE
+  nota: Instant de {R} com spree; ACP mais barato do pool.
+  mv: 1.0
+  custo: '{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'Spree (Choose one or more additional costs.)
+
+    + {2}{R} — Untap all creatures you control. If it''s your combat phase, there is an additional combat
+    phase after this phase.
+
+    + {2} — Creatures you control get +1/+0 and gain first strike until end of turn.
+
+    + {R} — Choose target opponent. Whenever a creature you control deals combat damage to that player
+    this turn, create a tapped Treasure token.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otj/125/great-train-heist?utm_source=api
+  fetched: '2026-09-05'
+- nome: Belt of Giant Strength
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  nota: 'Base 10/10 por {1}{G}. Equip {10} menos o poder do alvo: quanto maior a criatura, mais barato.'
+  mv: 2.0
+  custo: '{1}{G}'
+  cores:
+  - G
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature has base power and toughness 10/10.
+
+    Equip {10}. This ability costs {X} less to activate, where X is the power of the creature it targets.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/afc/38/belt-of-giant-strength?utm_source=api
+  fetched: '2026-09-05'
+- nome: Nettlecyst
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  nota: 'Living weapon: entra com corpo proprio e escala com os 18+ artefatos do deck.'
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Living weapon (When this Equipment enters, create a 0/0 black Phyrexian Germ creature token,
+    then attach this to it.)
+
+    Equipped creature gets +1/+1 for each artifact and/or enchantment you control.
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mkc/233/nettlecyst?utm_source=api
+  fetched: '2026-09-05'
+- nome: Buster Sword
+  categoria: Card Advantage
+  eixo: LIMIAR 7
+  nota: +3/+2, compra ao conectar e joga de graca uma magica com mv <= o dano causado.
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature gets +3/+2.
+
+    Whenever equipped creature deals combat damage to a player, draw a card, then you may cast a spell
+    from your hand with mana value less than or equal to that damage without paying its mana cost.
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/255/buster-sword?utm_source=api
+  fetched: '2026-09-05'
+- nome: Generous Gift
+  categoria: Targeted Disruption
+  eixo: null
+  nota: Destroi QUALQUER permanente por {2}{W}.
+  mv: 3.0
+  custo: '{2}{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: Destroy target permanent. Its controller creates a 3/3 green Elephant creature token.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/133/generous-gift?utm_source=api
+  fetched: '2026-09-05'
+- nome: Winds of Abandon
+  categoria: Targeted Disruption
+  eixo: null
+  nota: 'Flexivel (Principio 3): remocao de {1}{W} cedo ou overload = wipe unilateral no late.'
+  mv: 2.0
+  custo: '{1}{W}'
+  cores:
+  - W
+  tipo: Sorcery
+  oracle: 'Exile target creature you don''t control. For each creature exiled this way, its controller
+    searches their library for a basic land card. Those players put those cards onto the battlefield tapped,
+    then shuffle.
+
+    Overload {4}{W}{W} (You may cast this spell for its overload cost. If you do, change "target" in its
+    text to "each.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mh1/37/winds-of-abandon?utm_source=api
+  fetched: '2026-09-05'
+- nome: Nibelheim Aflame
+  categoria: Mass Disruption
+  eixo: LIMIAR 7
+  nota: Com uma criatura de poder 7+, vira wipe UNILATERAL. Flashback ainda compra 4.
+  wipe: true
+  mv: 4.0
+  custo: '{2}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Choose target creature you control. It deals damage equal to its power to each other creature.
+    If this spell was cast from a graveyard, discard your hand and draw four cards.
+
+    Flashback {5}{R}{R} (You may cast this card from your graveyard for its flashback cost. Then exile
+    it.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/146/nibelheim-aflame?utm_source=api
+  fetched: '2026-09-05'
+- nome: Akiri, Fearless Voyager
+  categoria: Card Advantage
+  eixo: CONECTAR
+  nota: Compra sempre que ataca com equipada; {W} desanexa para dar indestrutivel. CA + blindagem no mesmo
+    card.
+  mv: 3.0
+  custo: '{1}{R}{W}'
+  cores:
+  - R
+  - W
+  tipo: Legendary Creature — Kor Warrior
+  oracle: 'Whenever you attack a player with one or more equipped creatures, draw a card.
+
+    {W}: You may unattach an Equipment from a creature you control. If you do, tap that creature and it
+    gains indestructible until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/335/akiri-fearless-voyager?utm_source=api
+  fetched: '2026-09-05'
+- nome: Kutzil, Malamet Exemplar
+  categoria: Card Advantage
+  eixo: CONECTAR
+  nota: Compra quando modificadas conectam E trava magicas dos oponentes no seu turno, protegendo a cadeia
+    de combate.
+  mv: 3.0
+  custo: '{1}{G}{W}'
+  cores:
+  - G
+  - W
+  tipo: Legendary Creature — Cat Warrior
+  oracle: 'Your opponents can''t cast spells during your turn.
+
+    Whenever one or more creatures you control each with power greater than its base power deals combat
+    damage to a player, draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/lci/232/kutzil-malamet-exemplar?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sram, Senior Edificer
+  categoria: Card Advantage
+  eixo: FERRARIA
+  nota: Compra a cada Equipment/Aura conjurado. Com 13 EQ + tutores, e draw quase todo turno.
+  mv: 2.0
+  custo: '{1}{W}'
+  cores:
+  - W
+  tipo: Legendary Creature — Dwarf Advisor
+  oracle: Whenever you cast an Aura, Equipment, or Vehicle spell, draw a card.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/176/sram-senior-edificer?utm_source=api
+  fetched: '2026-09-05'
+- nome: Garruk's Uprising
+  categoria: Card Advantage
+  eixo: CONECTAR
+  nota: Trample para todo o time (essencial para o dano de 7+ passar) e compra por criatura de poder 4+.
+  mv: 3.0
+  custo: '{2}{G}'
+  cores:
+  - G
+  tipo: Enchantment
+  oracle: 'When this enchantment enters, if you control a creature with power 4 or greater, draw a card.
+
+    Creatures you control have trample. (Each of those creatures can deal excess combat damage to the
+    player or planeswalker it''s attacking.)
+
+    Whenever a creature you control with power 4 or greater enters, draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ecc/109/garruks-uprising?utm_source=api
+  fetched: '2026-09-05'
+- nome: Machinist's Arsenal
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  nota: +2/+2 por artefato. Com 13+ EQ em jogo e o maior numero do deck. Flavor FF.
+  mv: 5.0
+  custo: '{4}{W}'
+  cores:
+  - W
+  tipo: Artifact — Equipment
+  oracle: 'Job select (When this Equipment enters, create a 1/1 colorless Hero creature token, then attach
+    this to it.)
+
+    Equipped creature gets +2/+2 for each artifact you control and is an Artificer in addition to its
+    other types.
+
+    Machina — Equip {4} ({4}: Attach to target creature you control. Equip only as a sorcery.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/23/machinists-arsenal?utm_source=api
+  fetched: '2026-09-05'
+- nome: Summoning Materia
+  categoria: Card Advantage
+  eixo: CONECTAR
+  nota: Castar criaturas do topo + vigilance (ataca de novo no combate extra sem precisar destravar).
+  mv: 3.0
+  custo: '{2}{G}'
+  cores:
+  - G
+  tipo: Artifact — Equipment
+  oracle: 'You may look at the top card of your library any time.
+
+    As long as this Equipment is attached to a creature, you may cast creature spells from the top of
+    your library.
+
+    Equipped creature gets +2/+2 and has vigilance and "{T}: Add {G}."
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/72/summoning-materia?utm_source=api
+  fetched: '2026-09-05'
+- nome: A Realm Reborn
+  categoria: Ramp
+  eixo: null
+  nota: Cada equipamento vira fonte de mana; anexar nao tapa. Gaea's Cradle de artefato.
+  mv: 6.0
+  custo: '{4}{G}{G}'
+  cores:
+  - G
+  tipo: Enchantment
+  oracle: 'Other permanents you control have "{T}: Add one mana of any color."'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/196/a-realm-reborn?utm_source=api
+  fetched: '2026-09-05'
+- nome: 'Ultimate Magic: Holy'
+  categoria: Mass Disruption
+  eixo: CONECTAR
+  nota: Redundancia de protecao em massa; foretell suaviza o custo.
+  mv: 3.0
+  custo: '{2}{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: 'Permanents you control gain indestructible until end of turn. If this spell was cast from exile,
+    prevent all damage that would be dealt to you this turn.
+
+    Foretell {2}{W} (During your turn, you may pay {2} and exile this card from your hand face down. Cast
+    it on a later turn for its foretell cost.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/32/ultimate-magic:-holy?utm_source=api
+  fetched: '2026-09-05'
+- nome: Hero's Blade
+  categoria: Plan Card
+  eixo: FERRARIA
+  nota: +3/+2 e auto-attach em lendaria que entra — dribla o equip.
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature gets +3/+2.
+
+    Whenever a legendary creature you control enters, you may attach this Equipment to it.
+
+    Equip {4} ({4}: Attach to target creature you control. Equip only as a sorcery.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/201/heros-blade?utm_source=api
+  fetched: '2026-09-05'
+- nome: Behemoth Sledge
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  nota: +2/+2 empilhavel com lifelink; Felipe preferiu ao Loxodon Warhammer.
+  mv: 3.0
+  custo: '{1}{G}{W}'
+  cores:
+  - G
+  - W
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature gets +2/+2 and has trample and lifelink.
+
+    Equip {3}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/afc/180/behemoth-sledge?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sword of Feast and Famine
+  categoria: Plan Card
+  eixo: CONECTAR
+  nota: Protecao de preto E verde + destrava todos os terrenos ao conectar.
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature gets +2/+2 and has protection from black and from green.
+
+    Whenever equipped creature deals combat damage to a player, that player discards a card and you untap
+    all lands you control.
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/2xm/296/sword-of-feast-and-famine?utm_source=api
+  fetched: '2026-09-05'
+- nome: Return the Favor
+  categoria: Targeted Disruption
+  eixo: null
+  nota: 'Spree: copia magia/habilidade E/OU redireciona. Flexivel (Principio 3).'
+  mv: 2.0
+  custo: '{R}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'Spree (Choose one or more additional costs.)
+
+    + {1} — Copy target instant spell, sorcery spell, activated ability, or triggered ability. You may
+    choose new targets for the copy.
+
+    + {1} — Change the target of target spell or ability with a single target.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otj/142/return-the-favor?utm_source=api
+  fetched: '2026-09-05'
+- nome: Sword of Wealth and Power
+  categoria: Plan Card
+  eixo: CONECTAR
+  nota: 'Protecao de instant E sorcery: blanka Swords, Path, Chaos Warp. Resolve o problema n1 do Voltron.'
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature gets +2/+2 and has protection from instants and from sorceries.
+
+    Whenever equipped creature deals combat damage to a player, create a Treasure token. When you next
+    cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for the copy.
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/big/26/sword-of-wealth-and-power?utm_source=api
+  fetched: '2026-09-05'
+- nome: Raph & Leo, Sibling Rivals
+  categoria: Plan Card
+  eixo: CADEIA DE COMBATE
+  nota: Destrava 1-2 atacantes + combate extra TODO turno, sem exert.
+  mv: 3.0
+  custo: '{1}{R/W}{R/W}'
+  cores:
+  - R
+  - W
+  tipo: Legendary Creature — Mutant Ninja Turtle
+  oracle: Whenever Raph & Leo attack, if it's the first combat phase of the turn, untap one or two target
+    attacking creatures. After this phase, there is an additional combat phase.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tmt/166/raph-&-leo-sibling-rivals?utm_source=api
+  fetched: '2026-09-05'
+- nome: Stroke of Midnight
+  categoria: Targeted Disruption
+  eixo: null
+  nota: Flavor name 'Memories of Nibelheim' (FCA). Alcanca pillowfort, que trava a cadeia de combate.
+  mv: 3.0
+  custo: '{2}{W}'
+  cores:
+  - W
+  tipo: Instant
+  oracle: Destroy target nonland permanent. Its controller creates a 1/1 white Human creature token.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/132/stroke-of-midnight?utm_source=api
+  fetched: '2026-09-05'
+- nome: Firion, Wild Rose Warrior
+  categoria: Plan Card
+  eixo: FERRARIA
+  nota: Haste em toda equipada (o EQ tutorado ataca no mesmo turno) + copia-token de cada EQ com equip
+    {2} menos.
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Human Rebel Warrior
+  oracle: 'Equipped creatures you control have haste.
+
+    Whenever a nontoken Equipment you control enters, create a token that''s a copy of it, except it has
+    "This Equipment''s equip abilities cost {2} less to activate." Sacrifice that token at the beginning
+    of the next upkeep.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/137/firion-wild-rose-warrior?utm_source=api
+  fetched: '2026-09-05'
+- nome: Lightning, Army of One
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  nota: 'Stagger dura ATE SEU PROXIMO TURNO: dobra o dano nas fases de combate adicionais. Combina com
+    o Vincent.'
+  mv: 3.0
+  custo: '{1}{R}{W}'
+  cores:
+  - R
+  - W
+  tipo: Legendary Creature — Human Soldier
+  oracle: 'First strike, trample, lifelink
+
+    Stagger — Whenever Lightning deals combat damage to a player, until your next turn, if a source would
+    deal damage to that player or a permanent that player controls, it deals double that damage instead.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/233/lightning-army-of-one?utm_source=api
+  fetched: '2026-09-05'
+- nome: Blackblade Reforged
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  nota: '+1/+1 por terreno: com ~7 terrenos e +7/+7 no Cloud 4/4 = 11/11. Equip legendary {3} e o deck
+    tem 12 lendarias — 5 manas totais para cruzar o limiar, mais barato que o Colossus Hammer.'
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Legendary Artifact — Equipment
+  oracle: 'Equipped creature gets +1/+1 for each land you control.
+
+    Equip legendary creature {3}
+
+    Equip {7}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dmc/178/blackblade-reforged?utm_source=api
+  fetched: '2026-09-05'
+- nome: Super-Soldier Serum
+  categoria: Plan Card
+  eixo: FERRARIA
+  nota: 'Mass-equip GRATIS toda vez que ataca ou bloqueia, e redispara em cada fase de combate adicional.
+    Ainda da vigilancia. Risco: e Aura, remocao na criatura leva as duas.'
+  mv: 2.0
+  custo: '{1}{W}'
+  cores:
+  - W
+  tipo: Enchantment — Aura
+  oracle: 'Enchant creature
+
+    Enchanted creature gets +2/+2, has first strike and vigilance, and is a legendary Soldier in addition
+    to its other types.
+
+    Whenever enchanted creature attacks or blocks, attach any number of target Equipment you control to
+    it.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msh/38/super-soldier-serum?utm_source=api
+  fetched: '2026-09-05'
+- nome: Danitha, New Benalia's Light
+  categoria: Plan Card
+  eixo: FERRARIA
+  nota: Conjura Aura/Equipment direto DO CEMITERIO uma vez por turno — Cid e Red XIII so devolvem para
+    a mao. Vigilance+trample+lifelink de brinde.
+  mv: 3.0
+  custo: '{1}{G}{W}'
+  cores:
+  - G
+  - W
+  tipo: Legendary Creature — Human Knight
+  oracle: 'Vigilance, trample, lifelink
+
+    Once during each of your turns, you may cast an Aura or Equipment spell from your graveyard.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mat/29/danitha-new-benalias-light?utm_source=api
+  fetched: '2026-09-05'
+- nome: Reyav, Master Smith
+  categoria: Plan Card
+  eixo: LIMIAR 7
+  nota: 'Double strike em toda equipada que ataca. DOBRA os gatilhos: Tifa dispara no passo de first strike
+    (combate extra mais cedo) e Vincent replica o dano duas vezes.'
+  mv: 2.0
+  custo: '{R}{W}'
+  cores:
+  - R
+  - W
+  tipo: Legendary Creature — Dwarf Artificer
+  oracle: Whenever a creature you control that's enchanted or equipped attacks, that creature gains double
+    strike until end of turn.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmr/290/reyav-master-smith?utm_source=api
+  fetched: '2026-09-05'
+descartadas:
+- nome: Aerith, Last Ancient
+  motivo: Reanimacao condicionada a ganhar vida; o deck nao tem ganho de vida confiavel.
+  data: '2026-09-05'
+- nome: Armory Automaton
+  motivo: Corpo 3/3 sem evasao; mover equipamentos ja e feito melhor por Hammer/Forge Anew/Sokka-likes.
+  data: '2026-09-05'
+- nome: Barret Wallace
+  motivo: Dano fixo pequeno, nao cruza nem ajuda a cruzar o limiar 7.
+  data: '2026-09-05'
+- nome: Bronze Guardian
+  motivo: mv 5 defensivo; o deck precisa de velocidade, nao de ward.
+  data: '2026-09-05'
+- nome: Conformer Shuriken
+  motivo: +0/+0 base; contribui zero para o limiar 7.
+  data: '2026-09-05'
+- nome: Decimate
+  motivo: Exige alvos legais nos quatro tipos; falha justamente contra mesa vazia.
+  data: '2026-09-05'
+- nome: Elena, Turk Recruit
+  motivo: Recursao de historic generica, fora dos cinco eixos.
+  data: '2026-09-05'
+- nome: Explorer's Scope
+  motivo: Ramp condicional ao topo do grimorio; ocupa slot de EQ sem pagar o limiar.
+  data: '2026-09-05'
+- nome: Heidegger, Shinra Executive
+  motivo: Token gen de Soldier; o deck nao e go-wide.
+  data: '2026-09-05'
+- nome: Hellkite Tyrant
+  motivo: Wincon alternativa de outro deck; o proprio usuario reconheceu que nao combina.
+  data: '2026-09-05'
+- nome: Hero's Blade
+  motivo: Equip {4}; o auto-attach so dispara em ETB de lendaria.
+  data: '2026-09-05'
+- nome: Hero's Heirloom
+  motivo: +2/+1 e trample/haste so em lendaria; Wrecking Ball Arm faz mais pelo mesmo custo.
+  data: '2026-09-05'
+- nome: Inspiring Statuary
+  motivo: Improvise nao e avanco permanente de mana; nao resolve o custo de equip.
+  data: '2026-09-05'
+- nome: Machinist's Arsenal
+  motivo: 'mv 5 com equip {4}: caro demais para o turno-alvo 7.'
+  data: '2026-09-05'
+- nome: Mask of Memory
+  motivo: Draw 2 / descarta 1 travado a conectar; Buster Sword faz o mesmo e ainda joga a carta de graca.
+  data: '2026-09-05'
+- nome: Secret Rendezvous
+  motivo: 'Simetrica: da 3 cartas a um oponente num deck que quer ser ameaca numero 1.'
+  data: '2026-09-05'
+- nome: Skullclamp
+  motivo: Sem geracao de tokens 1/1, nao tem o que alimentar.
+  data: '2026-09-05'
+- nome: SOLDIER Military Program
+  motivo: Token gen lento, fora dos eixos.
+  data: '2026-09-05'
+- nome: 'Summon: Kujata'
+  motivo: Saga de mv 6 sem interacao com equipamento nem com o limiar 7.
+  data: '2026-09-05'
+- nome: Summoning Materia
+  motivo: +2/+2 e mana num slot de EQ que precisa cruzar 7 ou comprar.
+  data: '2026-09-05'
+- nome: 'Ultimate Magic: Meteor'
+  motivo: 7 de dano simetrico mata as proprias 7/5 do Sephiroth; Nibelheim Aflame faz o mesmo de forma
+    unilateral.
+  data: '2026-09-05'
+- nome: Unfinished Business
+  motivo: mv 5 sorcery reanimate; lento demais para o plano de combate.
+  data: '2026-09-05'
+- nome: Helitrooper
+  motivo: Reduz equip apenas quando ALVEJA ele mesmo; Ferraria generica (Fighter Class, Forge Anew) cobre
+    melhor.
+  data: '2026-09-05'
+- nome: Barret, Avalanche Leader
+  motivo: Depende de Rebels, que sairam da lista junto com o pacote de tokens.
+  data: '2026-09-05'
+- nome: Open the Armory
+  motivo: 'Entrou e saiu na mesma sessao: quinto tutor de EQ, redundante depois de Steelshaper''s Gift,
+    Stoneforge, Fighter Class, Cloud Midgar e Godo. Nunca foi carta da lista original.'
+  data: '2026-09-05'
+- nome: 'Ultimate Magic: Holy'
+  motivo: Protecao em massa redundante com Clever Concealment, que ainda driblar wraths por phasing.
+  data: '2026-09-05'
+- nome: Stoneforge Mystic
+  motivo: UPGRADE FUTURO — preco alto hoje; tutora E poe o EQ em jogo por {1}{W}.
+  data: '2026-09-05'
+- nome: Skyclave Apparition
+  motivo: 'Felipe: da para fazer melhor no slot de remocao.'
+  data: '2026-09-05'
+- nome: Bastion Protector
+  motivo: So afeta comandante; Darksteel Plate e Sword of Wealth and Power ja cobrem protecao.
+  data: '2026-09-05'
+- nome: Fighter Class
+  motivo: Paga o slot do Godo. Desconto bom, mas exige 5 de mana em duas etapas para ligar.
+  data: '2026-09-05'
+- nome: Talisman of Conviction
+  motivo: Com A Realm Reborn de volta, a densidade de fontes de mana melhorou.
+  data: '2026-09-05'
+- nome: Deflecting Swat
+  motivo: 'Trocado por Return the Favor (spree: copia E/OU redireciona).'
+  data: '2026-09-05'
+- nome: Sword of Hearth and Home
+  motivo: Trocado por Sword of Wealth and Power; o blink nao era aproveitado.
+  data: '2026-09-05'
+- nome: Combat Celebrant
+  motivo: 'Trocado por Raph & Leo: mesmo efeito sem o custo do exert.'
+  data: '2026-09-05'
+- nome: Swords to Plowshares
+  motivo: 'Trocado por Stroke of Midnight / Memories of Nibelheim: flavor FF7, alcanca qualquer permanente
+    nao-terreno (inclusive pillowfort) e evita a 3a repeticao.'
+  data: '2026-09-05'
+- nome: Karlach, Fury of Avernus
+  motivo: UPGRADE FUTURO — destrava TODOS os atacantes + first strike + combate extra, todo turno.
+  data: '2026-09-05'
+- nome: Loxodon Warhammer
+  motivo: UPGRADE FUTURO — Felipe preferiu Behemoth Sledge; +3/+0 incolor seria upgrade de poder.
+  data: '2026-09-05'
+- nome: Ultima Weapon
+  motivo: UPGRADE FUTURO — mv 7 com equip {7}, caro demais para o turno-alvo 7.
+  data: '2026-09-05'
+- nome: Champion's Helm
+  motivo: Hexproof so em lendaria; terceira camada do mesmo seguro depois de Darksteel Plate e Sword of
+    Wealth and Power.
+  data: '2026-09-05'
+- nome: Cloud's Limit Break
+  motivo: Os tres modos exigem criatura TAPADA; blocker nao tapa. Remocao condicional demais.
+  data: '2026-09-05'
+- nome: Genji Glove
+  motivo: mv 5 com equip {3} = 8 de mana para funcionar. Topo da curva num deck com 23 cartas de mv 3.
+  data: '2026-09-05'
+- nome: Aurelia, the Warleader
+  motivo: UPGRADE FUTURO — {2}{R}{R}{W}{W} e o custo mais dificil do deck; volta se a base de mana melhorar.
+  data: '2026-09-05'
+- nome: Austere Command
+  motivo: 'Obriga escolher DOIS modos e os quatro machucam esta lista: artefatos mata os 18 proprios,
+    mv<=3 mata 17 das 21 criaturas, mv>=4 mata Cloud/Tifa/Sephiroth/Godo. Carta de deck reativo num deck
+    agressor. Felipe optou por nao repor com outro wipe.'
+  data: '2026-09-05'
+- nome: Trailblazer's Boots
+  motivo: Evasao real, mas o EQ de menor impacto da lista; slot cedido ao Super-Soldier Serum.
+  data: '2026-09-05'
+- nome: Full Throttle
+  motivo: UPGRADE FUTURO — DUAS fases de combate adicionais e o efeito mais potente do eixo, mas mv 6
+    num eixo reduzido para 5.
+  data: '2026-09-05'
+- nome: Cloud, Planet's Champion
+  motivo: O texto cita o proprio nome, entao so beneficia a si mesmo (nao os outros Clouds). mv 5 que
+    so melhora a si proprio.
+  data: '2026-09-05'
+- nome: Dancer's Chakrams
+  motivo: Job select traz corpo proprio (+1 carta no gatilho do Cloud) e mv 4 ajudaria a curva, mas a
+    linha 'other commanders' e quase morta com um comandante so.
+  data: '2026-09-05'
+- nome: Bureau Headmaster
+  motivo: FERRARIA solida em mv 2, mas o eixo fechou em 12 com o Super-Soldier Serum.
+  data: '2026-09-05'
+- nome: Zack Fair
+  motivo: 'Slot cedido a Danitha, New Benalia''s Light: recursao mais forte. Perde-se o truque de mover
+    Equipment de uma criatura que ia morrer, e um dos 7 cards de mv 1.'
+  data: '2026-09-05'
+- nome: Professional Face-Breaker
+  motivo: 'Felipe: o card advantage dele (impulse via sacrificio de Treasure) e condicional demais. Slot
+    cedido ao Reyav.'
+  data: '2026-09-05'
