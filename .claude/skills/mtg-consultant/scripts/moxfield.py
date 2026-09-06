@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-moxfield.py — ponte entre a lista de texto e o deck.yaml.
+moxfield.py — ponte entre a lista de texto e o deck.yaml / pool.yaml.
 
 Aceita dois formatos de entrada:
 
@@ -15,15 +15,21 @@ O rotulo depois de " - " (ou " | " ou " #") vira o campo 'eixo'. A CATEGORIA
 nao e inferida aqui: eixo e categoria sao classificacoes diferentes, e a
 categoria e derivada do oracle text pelo agente e confirmada pelo usuario.
 
+O modo --pool le o MESMO formato e gera o pool.yaml da triagem: a lista de
+cartas de interesse levantada no Scryfall/EDHREC ANTES de existir deck. La o
+rotulo depois de " - " vira 'palpite' (hipotese de eixo), nao 'eixo'.
+
 Uso:
     python3 moxfield.py --import lista.txt --deck decks/toph/deck.yaml \
         --commander "Toph, the First Metalbender"
     python3 moxfield.py --export decks/toph/deck.yaml > decks/toph/moxfield.txt
+    python3 moxfield.py --pool triagem.txt --out decks/toph/pool.yaml
 """
 import argparse
 import re
 import sys
 from datetime import date
+from pathlib import Path
 
 import yaml
 
@@ -81,7 +87,7 @@ def do_import(txt_path, deck_path, commander, slug, bracket, turno):
             card = dict(prev) if prev else {"nome": nome}
             if eixo:
                 if eixo.strip().lower() in ("commander", "comandante"):
-                    card["categoria"] = "Commander"
+                    card["categoria"] = ["Commander"]
                     card["eixo"] = None
                 else:
                     card["eixo"] = eixo
@@ -91,6 +97,7 @@ def do_import(txt_path, deck_path, commander, slug, bracket, turno):
 
     deck = {
         "deck": slug or existing.get("deck") or "sem-slug",
+        "schema": existing.get("schema", 4),
         "commander": commander or existing.get("commander"),
         "bracket_alvo": bracket or existing.get("bracket_alvo"),
         "turno_alvo": turno or existing.get("turno_alvo"),
@@ -111,6 +118,53 @@ def do_import(txt_path, deck_path, commander, slug, bracket, turno):
     print(f"\nProximo passo: python3 card.py --fill {deck_path}")
 
 
+def do_pool(txt_path, pool_path):
+    """Triagem -> pool.yaml. O rotulo apos " - " vira 'palpite', nao 'eixo'."""
+    with open(txt_path) as f:
+        parsed = [p for p in (parse_line(l) for l in f) if p]
+
+    if not parsed:
+        raise SystemExit("Nenhuma carta reconhecida no arquivo.")
+
+    existing = {}
+    try:
+        with open(pool_path) as f:
+            existing = yaml.safe_load(f) or {}
+    except FileNotFoundError:
+        pass
+
+    # preserva julgamento ja registrado (palpite/nota) e os campos tecnicos
+    keep = {c["nome"].lower(): c for c in (existing.get("cards") or [])}
+
+    cards, vistos = [], set()
+    for _, nome, palpite in parsed:
+        if nome.lower() in vistos:      # pool e singleton por definicao
+            continue
+        vistos.add(nome.lower())
+        card = dict(keep.get(nome.lower(), {})) or {"nome": nome}
+        if palpite:
+            card["palpite"] = palpite
+        card.setdefault("palpite", None)
+        card.setdefault("nota", None)
+        cards.append(card)
+
+    pool = {
+        "pool": existing.get("pool") or Path(pool_path).parent.name,
+        "atualizado": date.today().isoformat(),
+        "cards": cards,
+    }
+
+    with open(pool_path, "w") as f:
+        yaml.safe_dump(pool, f, allow_unicode=True, sort_keys=False, width=100)
+
+    com_palpite = sum(1 for c in cards if c.get("palpite"))
+    print(f"{len(cards)} carta(s) na triagem -> {pool_path}")
+    print(f"  com palpite de eixo: {com_palpite}")
+    print(f"\nProximo passo: python3 card.py --fill {pool_path}")
+    print("Lembre: palpite e hipotese a testar, nao rotulo. Carta do pool passa")
+    print("pelo Teste das 3 Perguntas igual a qualquer outra.")
+
+
 def do_export(deck_path):
     with open(deck_path) as f:
         deck = yaml.safe_load(f) or {}
@@ -118,7 +172,11 @@ def do_export(deck_path):
     linhas, cmd = [], None
     for c in deck.get("cards") or []:
         nome = c["nome"]
-        if nome.lower() == commander or (c.get("categoria") or "").lower() == "commander":
+        cat = c.get("categoria")
+        cats = cat if isinstance(cat, (list, tuple)) else [cat]
+        eh_cmd = any(str(x).strip().lower() in ("commander", "comandante")
+                     for x in cats if x)
+        if nome.lower() == commander or eh_cmd:
             cmd = nome
             continue
         linhas.append(f"1 {nome}")
@@ -133,6 +191,8 @@ def main():
     p = argparse.ArgumentParser(description="Moxfield <-> deck.yaml")
     p.add_argument("--import", dest="imp", metavar="LISTA.TXT")
     p.add_argument("--export", metavar="DECK_YAML")
+    p.add_argument("--pool", metavar="TRIAGEM.TXT")
+    p.add_argument("--out", metavar="POOL_YAML", help="destino do --pool")
     p.add_argument("--deck", metavar="DECK_YAML", help="destino do --import")
     p.add_argument("--commander")
     p.add_argument("--slug")
@@ -142,6 +202,10 @@ def main():
 
     if args.export:
         return do_export(args.export)
+    if args.pool:
+        if not args.out:
+            raise SystemExit("--pool exige --out")
+        return do_pool(args.pool, args.out)
     if args.imp:
         if not args.deck:
             raise SystemExit("--import exige --deck")

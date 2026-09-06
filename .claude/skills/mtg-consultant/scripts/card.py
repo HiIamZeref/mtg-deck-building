@@ -76,7 +76,8 @@ def extract(card):
 
     layout = card.get("layout", "")
     is_land = "Land" in type_line
-    # MDFC: conta 1-para-1 como terreno se qualquer face for terreno
+    # MDFC: marca que ALGUMA face e terreno (campo tecnico). Em que categorias
+    # a carta conta e julgamento humano — ver proportions.md secao 7.
     is_mdfc_land = layout == "modal_dfc" and any(
         "Land" in f.get("type_line", "") for f in faces
     )

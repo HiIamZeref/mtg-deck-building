@@ -25,25 +25,38 @@ from pathlib import Path
 
 import card as card_mod
 
-# Bloco de eixos no musa.md:  - id: EL | janela: early | query: o:"..."
-EIXO = re.compile(
-    r"^\s*[-*]\s*id:\s*(?P<id>[^|]+?)\s*(?:\|\s*janela:\s*(?P<janela>\w+)\s*)?"
-    r"\|\s*query:\s*(?P<query>.+?)\s*$",
-    re.MULTILINE,
-)
+# Bloco de eixos no musa.md:
+#   - id: EL | papel: enabler | janela: early | query: o:"..."
+# Os campos do meio (papel, janela) sao opcionais e vem em qualquer ordem; so
+# 'id' e 'query' sao obrigatorios. 'query' e sempre o ultimo, porque a propria
+# query pode conter '|' (or do Scryfall).
+EIXO_LINHA = re.compile(r"^\s*[-*]\s*id:\s*.+\|\s*query:\s*.+$", re.MULTILINE)
 REGUA = {"early": 12, "mid": 8, "late": 6}
 IDENTIDADE = re.compile(r"^\s*\*{0,2}identidade\s*(?:de\s*cor)?\*{0,2}\s*:\s*(.+)$",
                         re.IGNORECASE | re.MULTILINE)
 
 
+def parse_eixo(linha):
+    """'- id: X | papel: p | janela: j | query: q' -> dict. Query fica inteira."""
+    corpo = linha.strip().lstrip("-*").strip()
+    cabeca, _, query = corpo.partition("query:")
+    eixo = {"id": None, "janela": None, "papel": None,
+            "query": query.strip().strip("`")}
+    for campo in cabeca.split("|"):
+        chave, sep, valor = campo.partition(":")
+        if not sep:
+            continue
+        chave, valor = chave.strip().lower(), valor.strip()
+        if chave in ("id", "janela", "papel") and valor:
+            valor = valor.strip("*").strip()   # ids as vezes vem em **negrito**
+            eixo[chave] = valor.lower() if chave in ("janela", "papel") else valor
+    return eixo
+
+
 def ler_eixos(musa_path):
     texto = Path(musa_path).read_text()
-    eixos = [
-        {"id": m.group("id").strip(),
-         "janela": (m.group("janela") or "").lower() or None,
-         "query": m.group("query").strip().strip("`")}
-        for m in EIXO.finditer(texto)
-    ]
+    eixos = [e for e in (parse_eixo(m.group(0)) for m in EIXO_LINHA.finditer(texto))
+             if e["id"] and e["query"]]
     return eixos, ler_identidade(texto)
 
 
@@ -97,8 +110,8 @@ def viabilidade(eixos, identidade):
         elif total >= exigido:
             veredito = f"VIAVEL (pool {total} >= {exigido})"
         elif total >= exigido * 0.4:
-            veredito = (f"MARGINAL (pool {total} vs {exigido}) — "
-                        "vire sub-rotulo, nao eixo proprio")
+            veredito = (f"MARGINAL (pool {total} vs {exigido}) — nao vire eixo "
+                        "proprio; absorva as cartas em outro eixo")
         else:
             veredito = f"INVIAVEL (pool {total} vs {exigido}) — mate o eixo agora"
             mortos.append(e["id"])

@@ -1,0 +1,16 @@
+# A triagem: cartas de interesse levantadas no Scryfall/EDHREC ANTES de existir
+# deck. Gerado por `moxfield.py --pool triagem.txt --out pool.yaml` e preenchido
+# por `card.py --fill` (mesmos campos técnicos do deck.yaml).
+#
+# `palpite` é o eixo que VOCÊ imagina para a carta — hipótese a testar, não
+# rótulo. Carta do pool passa pelo Teste das 3 Perguntas igual a qualquer outra;
+# ter sido escolhida antes não a isenta.
+pool: <slug>
+atualizado: <AAAA-MM-DD>
+
+cards:
+  - nome: <Nome exato da carta>
+    palpite: <NOME DO EIXO que você imagina, ou null>
+    nota: <por que ela te chamou atenção>
+    # --- preenchido por card.py --fill ---
+    # mv, custo, cores, tipo, oracle, layout, terreno, mdfc, game_changer, fetched

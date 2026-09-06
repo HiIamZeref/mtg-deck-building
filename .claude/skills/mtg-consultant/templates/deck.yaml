@@ -1,6 +1,8 @@
 # Fonte da verdade do deck. Campos técnicos (mv/cores/tipo/oracle/terreno/
 # game_changer/fetched) são preenchidos por `card.py --fill` e NUNCA editados
-# à mão. Campos de julgamento (categoria/eixo/nota/wipe) são humanos.
+# à mão. Campos de julgamento (categoria/eixo/papel/nota/wipe/finisher e os
+# blocos eixos/calibracao) são humanos.
+schema: 4            # 4 = categoria/eixo em lista, papel, calibracao, finisher
 deck: <slug>
 commander: <Nome do Comandante>
 color_identity: [<R>, <G>]
@@ -9,18 +11,40 @@ turno_alvo: 6
 musa: musa.md
 atualizado: <AAAA-MM-DD>
 
-# Espelha os eixos do musa.md. A janela alimenta a régua de cópias.
+# Espelha os eixos do musa.md. O eixo é a subdivisão do PLANO (não dos Plan
+# Cards). `janela` alimenta a régua de cópias; `papel` é declarado aqui, no
+# eixo, e as cartas herdam.
 eixos:
   - id: <NOME DO EIXO>
+    papel: enabler       # enabler | payoff | enhancer
     janela: early        # early=12 | mid=8 | late=5-6
     query: <query Scryfall>
 
+# Os alvos que ESTE deck declara, com o gatilho que os justifica. Desvio com
+# gatilho vira linha informativa no relatório; desvio SEM gatilho é o que o
+# validador cobra. Gatilhos válidos: proportions.md seção 9.
+# calibracao:
+#   Mass Disruption:
+#     alvo: 3
+#     gatilho: empirico
+#     detalhe: <o que aconteceu na mesa — obrigatório em 'empirico'>
+#   eixos:
+#     <NOME DO EIXO>:
+#       alvo: 6
+#       gatilho: comandante-no-eixo
+#       detalhe: <por que menos cópias bastam>
+
 cards:
   - nome: <Nome exato da carta>
-    categoria: <Land|Ramp|Card Advantage|Targeted Disruption|Mass Disruption|Plan Card|Commander>
-    eixo: <NOME DO EIXO ou null>
+    # Lista: a função estrutural PRINCIPAL vem primeiro. A segunda só entra se
+    # for acessível numa partida típica (proportions.md seção 7).
+    categoria: [<Land|Ramp|Card Advantage|Targeted Disruption|Mass Disruption|Plan Card|Commander>]
+    eixo: [<NOME DO EIXO>]     # lista; ter eixo NÃO concede categoria
     nota: <por que esta carta está aqui — opcional, mas é o mais valioso>
+    # papel: enhancer   # SÓ no comandante — ele é a premissa do plano, não membro
     # wipe: true        # só em Mass Disruption que seja varredura REAL
+    # finisher: true    # carta que FECHA o jogo (piso 3); a mesma do "estado
+                        # de mesa vitorioso" do musa.md
     # --- daqui para baixo, preenchido por card.py ---
     # mv, custo, cores, tipo, oracle, layout, terreno, mdfc, game_changer, fetched
 
