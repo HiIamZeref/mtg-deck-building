@@ -184,6 +184,10 @@ def do_export(deck_path):
     if cmd:
         out += ["Commander", f"1 {cmd}", ""]
     out += ["Deck"] + sorted(linhas)
+    considerando = [c["nome"] for c in (deck.get("considerando") or [])
+                    if isinstance(c, dict) and c.get("nome")]
+    if considerando:
+        out += ["", "Considering"] + sorted(f"1 {n}" for n in considerando)
     print("\n".join(out))
 
 

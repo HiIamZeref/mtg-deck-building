@@ -231,3 +231,200 @@ Contrapartida registrada: Deadly Rollick sai **de graça** quando você controla
 comandante (e ainda assim é MV 4, ligando o gatilho sem gastar mana). Stroke
 cobra 3 e dá um token 1/1 ao oponente. Troca de **eficiência de mana por
 flexibilidade de alvo** — correta para este deck.
+
+---
+
+## Sessão 2026-09-08 — migração para schema 4 + revisão dos eixos de cópia e prisão
+
+### Migração de schema (WORKFLOW B, passo 4.5)
+
+Primeiro deck do repo em `schema: 4`. Migrar foi **reler os rótulos**, não
+acrescentar campos — eles tinham sido atribuídos sob a regra antiga de "uma
+categoria só".
+
+**O achado da releitura:** Propaganda, Ghostly Prison, Norn's Annex e Painful
+Quandary estavam como `Plan Card`. O `proportions.md` §3 **nomeia Propaganda e
+Ghostly Prison como exemplos de Mass Disruption** (taxação em massa). Mass
+Disruption saiu de 3/6 — o maior desvio declarado da revisão 1 — para 7 efetivo
+sem trocar nenhuma carta. O desvio nunca existiu: era erro de rotulagem.
+
+Outros double-duties declarados: Cornered by Black Mages `[Plan Card, Targeted
+Disruption]` (o edict é metade da carta) e Bolas's Citadel `[Plan Card, Card
+Advantage]`.
+
+**Papéis.** Comandante = **payoff** (o deck precisa de enablers: mágicas MV ≥ 3,
+redutores, corpos). Multiplicação de Pingue = `enhancer` · Vida→Dreno = `payoff`
+· Prisão e Taxa / Cost Reducer / Proteção = `enabler`.
+
+**Finishers** (`finisher: true`): Debt to the Deathless, Exsanguinate e
+**Bolas's Citadel** — decisão do Felipe, e o "estado de mesa vitorioso" do
+`musa.md` foi atualizado para nomeá-lo, como a regra exige.
+
+**Bug corrigido no `musa.md`:** as queries dos eixos tinham as contagens coladas
+nelas e o `scan.py --viabilidade` lia `INVIÁVEL` em 4 dos 5 eixos. Rodando
+limpas: pool de 13 (Vida→Dreno), 187 (Prisão), 271 (Proteção). **Nenhum eixo
+morre por falta de pool** — estavam subpreenchidos, não inviáveis.
+
+### A interação que mudou a leitura do eixo de cópia
+
+Pergunta do Felipe: o Rite of Replication consegue copiar *a cópia* da Y'shtola?
+Verificado nas rulings oficiais (Scryfall), e a resposta separa três casos:
+
+- **Token feito "except it isn't legendary"** (Multiversal Recruitment, Quantum
+  Misalignment, Irenicus) → *"If the copied creature is a token, the tokens
+  created copy the original characteristics of that token as stated by the
+  effect that created that token."* → os novos tokens saem **não-lendários**.
+  ✅ **Funciona sem quebrador nenhum.**
+- **Spark Double copiando a Y'shtola** → *"this exception is copiable. If
+  something else copies Spark Double later, that copy also won't be legendary."*
+  ✅ **Funciona.**
+- **Chameleon copiando a Y'shtola** → a exceção dele é *"except his name is
+  Chameleon"*; o token sai **lendário e com o mesmo nome do original**.
+  ❌ **Não funciona** — legend rule mata um dos dois.
+
+Consequência: **Rite of Replication não é "morta sem habilitador"**, como estava
+registrado. Ela é morta só quando o único corpo disponível é a Y'shtola real ou
+o Chameleon. Fica no deck (decisão do Felipe: flavour + carta do precon), e a
+avaliação dela sobe.
+
+Segunda consequência: **Council of Reeds virou redundante e saiu.** Não porque o
+Mirror Box faz o mesmo (Mirror Box cobre permanentes, Council só criaturas —
+Mirror Box é mais largo), mas porque 5 das 6 cartas de cópia driblam a legend
+rule sozinhas. Sobram Sakashima + Mirror Box para os dois casos residuais.
+
+### Mirror Box e o teto de combate
+
+Ruling: *"tokens que são cópias de criaturas não-token melhoram o bônus que
+essas criaturas recebem"*. Com Rite kickado na Y'shtola **real** (legal com o
+Mirror Box em campo), os 5 tokens saem **lendários** → +1/+1 cada = 3/5
+vigilance, e a Y'shtola real vira **8/10 vigilance** (2/4, +1 de lendária, +5 de
+mesmo nome). 23 de dano em combate **e** 12 de dreno por feitiço MV ≥ 3.
+
+Nuance registrada: o anthem premia cópia **lendária**. Token não-lendário
+(Multiversal, Quantum, Irenicus) fica 2/4 seco — pinga igual, não ataca.
+**Mirror Box e Rite são um par; Mirror Box e Quantum Misalignment não são.**
+
+### Glamdring, Foe-hammer
+
+Pedida pelo Felipe. Três correções à descrição inicial dele, todas a favor: é
+**estática** (não depende de ataque), equip {2} (não {3}), e a restrição real é
+cobrir só instantâneas/feitiçarias — que são **20 das 31 mágicas MV ≥ 3** do
+deck. Redução mexe no *total cost*, não no *mana cost*, então todo feitiço
+continua MV ≥ 3 e continua ligando a comandante.
+
+É duas cartas: **Gleam of Death** {3}{U} é MV 4, **liga o gatilho**, cava
+instantâneas/feitiçarias, e o equipamento fica no exílio para depois. Não chega
+a Card Advantage: mill 6 num deck com 22 instantâneas/feitiçarias devolve ~1,3
+carta, abaixo do "≥2 líquidas" da §3.
+
+### Prisão e Taxa — reforço com freio declarado
+
+Filtro que definiu os candidatos: o eixo é `enabler` e cada peça deveria **ser
+ela mesma um gatilho** — não-criatura, MV ≥ 3. Isso elimina os Propagandas em
+corpo de criatura (Windborn Muse, Archon of Absolution, Baird): não ligam a
+comandante.
+
+**Entraram:** Collective Restraint (Domain = taxa {3} fixa, 50% acima de
+Propaganda, com Plains/Island/Swamp na base) e Sphere of Safety (escala com
+encantamentos; 9 na lista, tipicamente 3–4 em campo no T7 = taxa real {4}–{5} —
+carta de late, não de mid).
+
+**Isolation Cell rejeitada**, apesar do interesse inicial do Felipe: taxa
+*feitiço de criatura*, não ataque. Não compra os turnos que o eixo existe para
+comprar, e paga o preço social de parecer stax do mesmo jeito.
+
+**Freio social (Princípio 0.5):** o Felipe não quis encher o eixo por causa do
+hate que pillowfort atrai na mesa dele. Motivo legítimo — virou `alvo: 7` com
+gatilho `empirico` em vez de ficar como lacuna acusada para sempre.
+
+### Pingers independentes — corte parcial, não total
+
+Leitura inicial do Felipe: cortar os três para abrir espaço a cópias.
+Diagnóstico contrário, com um critério que os separa: **Papalymo é criatura MV 2
+— conjurá-lo não liga a Y'shtola. Cornered by Black Mages e Transpose são
+não-criatura MV 3: conjurá-los já é um gatilho, ou seja, eles se pagam.**
+Transpose ainda tem Rebound (dois tokens e dois gatilhos de uma carta) e
+Cornered carrega o edict, que é um Targeted Disruption. Saiu só o Papalymo.
+
+### Entradas e saídas
+
+| Entra | Sai |
+|---|---|
+| Glamdring, Foe-hammer | Council of Reeds |
+| Quantum Misalignment | Sublime Epiphany |
+| Irenicus's Vile Duplication | Papalymo Totolymo |
+| Mirror Box | South Wind Avatar |
+| Collective Restraint | Forbid |
+| Sphere of Safety | Stormscape Familiar |
+
+**Amazing Acrobatics mantida** por pedido do Felipe (carta física), contra a
+minha proposta de corte.
+
+### Estado após a revisão 4
+
+Land 37 · Ramp 10 · CA 12 · **TD 9** · **MD 9** · Plan Card 30.
+Saldo de double-duty: 8 de 8 (no limite do orçamento).
+Multiplicação de Pingue **11/8** — e, o que importa mais, **6 cópias confiáveis
+da Y'shtola contra 3 antes da revisão**. Vida→Dreno 8/8. Prisão e Taxa 7/8.
+Cost Reducer 5/6. Proteção 3/6.
+
+**Duas lacunas abertas, ainda sem gatilho declarado:** Targeted Disruption caiu
+para 9/12 (Forbid e Sublime Epiphany saíram) e Mass Disruption subiu para 9/6 —
+o deck trocou interação pontual por parede. Fica para a próxima sessão decidir
+se é decisão ou acidente.
+
+### Ajuste — The Wind Crystal entra no lugar de Transpose
+
+**Correção de leitura minha, registrada porque muda a avaliação da carta:** eu
+havia afirmado que Transpose entregava "dois tokens e dois gatilhos de uma carta
+só". Os dois gatilhos estão certos (duas conjurações, ambas MV 3); **os dois
+tokens não**. O oracle condiciona o token a *"if this spell was **cast from your
+hand**"*, e o Rebound conjura **do exílio** — a segunda conjuração não cria
+token. Transpose é 1 token, não 2.
+
+**Por que Transpose e não Cornered by Black Mages** (a alternativa que o Felipe
+considerou): Cornered é um dos **9 Targeted Disruption** do deck, pelo edict.
+Cortá-la levaria TD de 9 para **8/12**, aprofundando a lacuna aberta na revisão
+desta mesma sessão. Cortar Transpose mantém TD em 9.
+
+Perda registrada: o segundo gatilho da Y'shtola e um outlet de descarte, que
+alimentava o **Mayhem do Chameleon** ({2}{U} do cemitério se a carta foi
+descartada no turno) e a recompra do Emet-Selch.
+
+**The Wind Crystal** {2}{W}{W} entra com `eixo: [Cost Reducer, Vida -> Dreno]` —
+desconto de {1} em mágicas brancas (**18 cartas do deck**, incluindo a própria
+comandante e Debt to the Deathless), dobra todo ganho de vida (logo dobra o
+dreno de Vito/Sanguine/Enduring) e é mana sink que dá lifelink + flying ao time
+de cópias. Não-criatura MV 4 → liga a comandante. Flavour de Final Fantasy.
+
+**Cost Reducer fecha em 6/6.** Rejeitadas nesta rodada, com motivo:
+Boon Reflection (estritamente pior que The Wind Crystal — 1 mana a mais, duas
+linhas de texto a menos) e o pacote Epicure of Blood / Cliffhaven Vampire /
+Marauding Blight-Priest (drenam **1** fixo em cada oponente, não a quantidade —
+é o South Wind Avatar que acabou de sair).
+
+### Achados do report do eixo Vida -> Dreno (ainda abertos)
+
+1. **Os três multiplicadores são de alvo único.** Vito, Sanguine Bond e Enduring
+   Tenacity dizem os três *"**target opponent** loses that much life"*. A
+   Y'shtola pinga **cada** oponente; eles drenam **um**. Numa mesa de 4, o eixo
+   multiplica um terço do que o deck produz, e concentra o dano num só jogador.
+   O pool WUB não tem substituto direto: as 8 cartas que atingem "cada oponente"
+   ao ganhar vida drenam **1 ponto fixo**. A única exceção é **Vizkopa
+   Guildmage** (habilidade ativada, {1}{W}{B}).
+   Candidata que resolve por outra porta, não escolhida agora: **Bloodletter of
+   Aclazotz** — dobra a perda de vida de cada oponente no seu turno.
+2. **O enabler deste eixo é o outro eixo.** As fontes de ganho de vida são
+   Y'shtola, Kambal e as próprias mágicas de dreno. O insumo escala pelo eixo de
+   cópia: com 6 cópias, um feitiço MV ≥ 3 ganha 12 de vida. **Vida→Dreno nunca
+   melhora sozinho** — melhora quando Multiplicação de Pingue entrega.
+
+### Estado final da sessão
+
+Land 37 · Ramp 10 · CA 12 · TD 9 · MD 9 · Plan Card 30 · double-duty 8/8.
+Multiplicação de Pingue 10/8 · Vida→Dreno 9/8 · **Cost Reducer 6/6 ✅** ·
+Prisão e Taxa 7/8 · Proteção 3/6.
+
+`calibracao` deixada **em aberto por decisão do Felipe** — nenhum alvo declarado
+nesta sessão. Os desvios seguem sendo cobrados pelo validador até ele jogar e
+poder usar o gatilho `empirico` com detalhe real de mesa.

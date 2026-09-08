@@ -17,6 +17,12 @@ e 6–8 de vida para mim**, de uma vez. Dois feitiços grandes no mesmo turno
 fecham a mesa. Os encantamentos de prisão (Propaganda, Ghostly Prison, Norn's
 Annex) seguram o combate enquanto o dreno acumula.
 
+**As três finishers declaradas** (`finisher: true`): **Debt to the Deathless** e
+**Exsanguinate** (X-drenos que convertem a mana acumulada em vida perdida) e
+**Bolas's Citadel** — que fecha por duas vias: encadear a biblioteca do topo
+pagando vida (a Y'shtola devolve 2 de vida por gatilho, refinanciando o encadeamento)
+ou sacrificar dez não-terrenos para 10 de dano em cada oponente.
+
 Não é um plano de combate. É **um motor de dreno simétrico que escala pelo
 número de corpos idênticos**, protegido por uma parede de taxação.
 
@@ -63,11 +69,16 @@ A estratégia subverte isso em três frentes:
 
 *(estrutura-alvo — 5 eixos, dentro do máximo do Princípio 6)*
 
-- id: **MULTIPLICACAO DE PINGUE** | janela: mid | query: `id<=wub f:commander ((o:"isn't legendary" or o:"except his name is") o:copy) or (o:"you cast a noncreature spell" o:"each opponent")` — **10/8 ✅**
-- id: **VIDA -> DRENO** | janela: mid | query: `id<=wub f:commander o:"whenever you gain life" o:"loses"` — **7/8**
-- id: **PRISAO E TAXA** | janela: mid | query: `id<=wub f:commander (o:"whenever an opponent casts" or o:"unless its controller pays")` — **5/8 ⚠️**
-- id: **COST REDUCER** | janela: late | query: `id<=wub f:commander o:"noncreature spells you cast cost"` — **3/6 ⚠️**
-- id: **PROTECAO** | janela: late | query: `id<=wub f:commander (o:"hexproof" or o:"indestructible") cmc<=3` — **3/6 ⚠️**
+- id: **MULTIPLICACAO DE PINGUE** | papel: enhancer | janela: mid — **11/8 ✅**
+  `id<=wub f:commander ((o:"isn't legendary" or o:"except his name is" or o:"except it's not legendary") o:copy) or (o:"you cast a noncreature spell" o:"each opponent")`
+- id: **VIDA -> DRENO** | papel: payoff | janela: mid — **8/8 ✅**
+  `id<=wub f:commander o:"whenever you gain life" o:"loses"`
+- id: **PRISAO E TAXA** | papel: enabler | janela: mid — **7/8** (alvo declarado 7)
+  `id<=wub f:commander (o:"whenever an opponent casts" or o:"unless its controller pays")`
+- id: **COST REDUCER** | papel: enabler | janela: late — **5/6 ⚠️**
+  `id<=wub f:commander (o:"spells you cast cost" or o:"second spell you cast each turn" or o:"untap up to three lands")`
+- id: **PROTECAO** | papel: enabler | janela: late — **3/6 ⚠️**
+  `id<=wub f:commander (o:"hexproof" or o:"indestructible" or o:"protection") cmc<=3`
 
 **Recursão é CRITÉRIO transversal, não eixo.** Não tem orçamento de slots: em
 empate entre duas cartas para um slot de Card Advantage, Mass Disruption ou

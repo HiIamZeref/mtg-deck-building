@@ -16,10 +16,10 @@ Deck
 1 Chameleon, Master of Disguise
 1 Choked Estuary
 1 Cleansing Nova
+1 Collective Restraint
 1 Command Tower
 1 Contaminated Aquifer
 1 Cornered by Black Mages
-1 Council of Reeds
 1 Darkwater Catacombs
 1 Debt to the Deathless
 1 Decanter of Endless Water
@@ -35,26 +35,27 @@ Deck
 1 Fellwar Stone
 1 Fetid Heath
 1 Final Judgment
-1 Forbid
 1 Frantic Search
 1 Ghostly Prison
 1 Glacial Fortress
+1 Glamdring, Foe-hammer // Gleam of Death
 1 Godless Shrine
 1 Hallowed Fountain
 1 Helm of the Ghastlord
 1 Idyllic Beachfront
 1 Imprisoned in the Moon
 1 Into the Story
+1 Irenicus's Vile Duplication
 1 Island
 1 Island
 1 Island
 1 Isolated Chapel
 1 Kambal, Consul of Allocation
+1 Mirror Box
 1 Multiversal Recruitment
 1 Mystic Remora
 1 Norn's Annex
 1 Painful Quandary
-1 Papalymo Totolymo
 1 Path of Ancestry
 1 Plains
 1 Plains
@@ -63,6 +64,7 @@ Deck
 1 Port Town
 1 Prairie Stream
 1 Propaganda
+1 Quantum Misalignment
 1 Queza, Augur of Agonies
 1 Relic of Legends
 1 Reliquary Tower
@@ -75,11 +77,9 @@ Deck
 1 Skycloud Expanse
 1 Snuff Out
 1 Sol Ring
-1 South Wind Avatar
 1 Spark Double
-1 Stormscape Familiar
+1 Sphere of Safety
 1 Stroke of Midnight
-1 Sublime Epiphany
 1 Sunken Hollow
 1 Sunken Ruins
 1 Sunlit Marsh
@@ -93,11 +93,14 @@ Deck
 1 Talisman of Dominance
 1 Talisman of Hierarchy
 1 Talisman of Progress
+1 The Wind Crystal
 1 Thought Vessel
-1 Transpose
 1 Underground River
 1 Valeria Richards, Precocious
 1 Vindicate
 1 Vito, Thorn of the Dusk Rose
 1 Void Rend
 1 Watery Grave
+
+Considering
+1 Bloodletter of Aclazotz
