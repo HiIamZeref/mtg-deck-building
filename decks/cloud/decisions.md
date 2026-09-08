@@ -183,3 +183,106 @@ Bracket 3 confirmado — 0 game changers dos 3 permitidos
 4. **2 wipes reais** — sem margem.
 5. Candidatos de saída já mapeados, todos mv 3 com função coberta: Behemoth
    Sledge, Summoning Materia, Sword of Feast and Famine, Darksteel Plate.
+
+---
+
+## Sessão 2026-09-08 — migração para schema 4 e reescrita dos eixos
+
+### O que a releitura de rótulos encontrou (passo 4.5)
+
+Double-duty que a regra de uma-categoria-só proibia registrar:
+
+| Carta | Era | Virou | Motivo |
+|---|---|---|---|
+| Vandalblast | `Mass Disruption` | `[Mass Disruption, Targeted Disruption]` | é o exemplo citado no `proportions.md` §7 para contagem dupla |
+| Winds of Abandon | `Targeted Disruption` | `[Targeted Disruption, Mass Disruption]` | mesma estrutura, direção oposta |
+| Bugenhagen, Wise Elder | `Ramp` | `[Ramp, Card Advantage]` | dork e compra por upkeep |
+| Kutzil, Malamet Exemplar | `Card Advantage` | `[Card Advantage, Mass Disruption]` | "opponents can't cast spells during your turn" é stax global |
+| Conqueror's Flail | `Plan Card` | `[Plan Card, Mass Disruption]` | mesmo texto; com FERRARIA em 14, anexar é trivial |
+
+Targeted Disruption saiu de 7 (DESVIO SIGNIFICATIVO) para 8 sem trocar carta.
+`wipe: true`: Vanquish the Horde, Nibelheim Aflame, Winds of Abandon, Vandalblast.
+`finisher: true`: Cloud, Tifa, Vincent — e a lista de finishers do `musa.md`
+estava desatualizada, nomeando Genji Glove e Aurelia, cortadas na revisão 2.
+
+**Papel do comandante: payoff.** Cloud é recompensado por ter equipadas atacando
+e por cruzar 7 — logo o deck precisa de enablers, que é onde FERRARIA e ARSENAL
+estão.
+
+### A reescrita dos eixos — conduzida pelo Felipe
+
+A estrutura antiga não sobreviveu ao schema 4, e por dois motivos diferentes.
+
+**1. LIMIAR 7 não aceitava um `papel`** porque continha enablers e payoffs
+juntos — 17 cópias contra régua de 8. Eu propus dividir em dois eixos. **O
+Felipe propôs outra coisa e estava certo:** como a FERRARIA torna trivial
+empilhar dois equipamentos, cruzar 7 não é recurso escasso, é consequência.
+
+Medido antes de aceitar (board típico T6: 5 artefatos, 1 encantamento, 6
+terrenos, 3 cores):
+
+| Atacante | 1 equip | 2 equips | 3 equips |
+|---|---|---|---|
+| Cloud / Tifa (4/4) | 56% | **91%** | 99% |
+| Vincent · Lightning · Akiri · Kutzil (3/3) | 38% | **82%** | 97% |
+
+Todo par que falha no Cloud contém Darksteel Plate ou Lightning Greaves — as
+duas peças com zero de poder. Fora essas, **dois equipamentos quaisquer cruzam 7
+em 100% dos casos**.
+
+**Erro meu, registrado:** eu tinha reintroduzido por baixo, como contagem
+("só 7 cartas cruzam 7 sozinhas"), a premissa que o Felipe já havia derrubado na
+revisão 2 — *"equipamento não precisa cruzar 7 sozinho"*. O alarme de 7/8 era
+artefato da premissa, não achado. Com ela caindo, minha objeção ao eixo ARSENAL
+(que dependia de "16 esconde que só 7 cruzam") caiu junto.
+
+**2. CONECTAR eram duas coisas coladas.** Revisão carta a carta feita pelo
+Felipe, com 8 das 12 leituras dele corretas de primeira. As quatro correções:
+
+- **Conqueror's Flail** — é +1/+1 por **cor entre permanentes** (≈3), não por
+  terreno (isso é o Blackblade Reforged).
+- **Sword of Feast and Famine** — proteção de uma *cor* também significa **não
+  pode ser bloqueada por criaturas daquela cor**: contra mesa verde/preta é
+  evasão, não só proteção.
+- **Red XIII** e **Garruk's Uprising** — o Felipe leu os dois como "buff para
+  equipadas". Nenhum dos dois dá poder: dão **trample**. Não é buff, é evasão —
+  e são as duas únicas fontes de trample para o time inteiro. A própria musa já
+  os nomeava no estado de mesa vitorioso.
+
+Regra verificada nas rulings (Scryfall) a pedido do Felipe: permanente com phase
+out *"can't attack or block"*, e atacante que sai de fase é **removido do
+combate**. **Clever Concealment nunca ajuda a conectar** — é blindagem pura.
+
+Separando CONECTAR: **blindagem** são 6 cartas, e as 6 já eram contadas em
+`categoria` (2 Mass Disruption, 3 ARSENAL, 1 Card Advantage) — um eixo contaria
+o mesmo trabalho duas vezes. O que sobra é **evasão**, e são **5**.
+
+### Estrutura final
+
+```
+FERRARIA (enabler, 14/12) -> ARSENAL (enabler, 16/12) -> EVASAO (enabler, 5/8)
+   -> ATACANTES (payoff, 7/8) -> ATAQUES ADICIONAIS (enhancer, 7/8)
+```
+
+`LIMIAR 7` e `BLINDAGEM` viraram **critérios transversais** — sem orçamento de
+slots, usados como desempate na escolha de uma carta. Mesmo padrão que a
+recursão no deck da Y'shtola.
+
+**ARSENAL ressuscitou.** Tinha sido morto em 05/09 por virar balde genérico sob
+a regra de uma-categoria-só; o schema 4 revogou a regra, e a sobreposição com
+EVASÃO caiu de 6 cartas para 3 quando CONECTAR foi separado.
+
+Consequência registrada: Bugenhagen, Lifestream's Blessing e Nibelheim Aflame
+**ficaram sem eixo**. São payoffs do limiar, não atacantes — a função delas é
+integralmente carregada pela `categoria` (Ramp/CA, CA, Mass Disruption), e o
+critério do limiar é o que explica por que estão neste deck e não em outro.
+
+### Achado que fica aberto
+
+**EVASÃO 5/8 é a maior lacuna do deck**, e estava invisível dentro de um
+CONECTAR inflado de 12. O deck tem 16 equipamentos para transformar o Cloud num
+14/14 e **5 cartas** para impedir que um 1/1 o segure. Ironia estrutural: o
+**Colossus Hammer**, enabler de limiar mais icônico da lista, faz a criatura
+*perder* flying.
+
+`calibracao` não declarada nesta sessão.

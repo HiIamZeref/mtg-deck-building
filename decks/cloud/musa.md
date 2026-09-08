@@ -35,6 +35,12 @@ combate, Vincent (também em 7+) replica o dano em cada oponente.
 Overpowering Attack por freerunning {2}{R} abre o terceiro.
 21 de dano de comandante em dois combates, ou mesa inteira drenada por Vincent.
 
+**As três finishers declaradas** (`finisher: true`): **Cloud, Ex-SOLDIER** (21 de
+dano de comandante em dois combates), **Tifa, Martial Artist** (é ela que abre o
+segundo combate) e **Vincent, Vengeful Atoner** (replica o dano em cada outro
+oponente com poder ≥ 7). A lista anterior nomeava Genji Glove e Aurelia, que
+saíram na revisão 2 — o contrato estava desatualizado.
+
 ## Problema estrutural do comandante
 
 Cloud custa **5** e o precon quer equipá-lo com peças de **equip {8}**
@@ -58,17 +64,57 @@ o poder do alvo, ou seja, **fica mais barato exatamente quando você mais precis
 
 ## Eixos
 
-- id: LIMIAR 7 | janela: mid | query: `id<=rgw (o:"power 7 or greater" or o:"base power and toughness" or o:"+10/+10" or o:"+7/+7") -t:land`
-- id: CADEIA DE COMBATE | janela: mid | query: `id<=rgw o:"additional combat phase" -t:land`
-- id: FERRARIA | janela: early | query: `id<=rgw (o:"Equipment spells you cast cost" or o:"equip abilities you activate cost" or o:"search your library for an Equipment" or o:"equip {0}") -t:land`
-- id: CONECTAR | janela: mid | query: `id<=rgw (o:"hexproof" or o:"indestructible" or o:"trample" or o:"can't be blocked" or o:"phase out") -t:land cmc<=4`
+*(5 eixos, dentro do máximo do Princípio 6 — reescritos em 08/09; a estrutura
+antiga está no histórico, no fim deste arquivo)*
 
-### Sub-rótulos das 30 Plan Cards
+A cadeia causal do deck, e cada elo é um eixo:
 
-- **Enabler do limiar** — Colossus Hammer, Wrecking Ball Arm, Belt of Giant Strength, Nettlecyst, Sephiroth
-- **Ferraria** — Steelshaper's Gift, Stoneforge Mystic, Cloud Midgar Mercenary, Fighter Class, Forge Anew, Cid, Puresteel Paladin, Professor Hojo
-- **Finisher (≥2, obrigatório)** — **Vincent, Vengeful Atoner** (dano replicado em cada oponente), **Tifa + Genji Glove** (combate extra = dano de comandante dobrado), **Aurelia, the Warleader**
-- **Conectar e sobreviver** — Lightning Greaves, Darksteel Plate, Champion's Helm, Clever Concealment, Bastion Protector, Zack Fair, Trailblazer's Boots, Conqueror's Flail, Red XIII, Garruk's Uprising
+```
+FERRARIA (enabler)   ->  equipar e conjurar equipamento fica barato
+      v
+ARSENAL (enabler)    ->  o atacante fica grande e ganha efeitos roubados
+      v
+EVASAO (enabler)     ->  o dano passa pelo bloqueio
+      v
+ATACANTES (payoff)   ->  conectar vira dano, valor, tesouro, combate extra
+      v
+ATAQUES ADICIONAIS (enhancer)  ->  multiplica as conexoes
+```
+
+- id: **FERRARIA** | papel: enabler | janela: early — **14/12 ✅**
+  `id<=rgw (o:"Equipment spells you cast cost" or o:"equip abilities you activate cost" or o:"search your library for an Equipment" or o:"equip {0}" or o:"attach") -t:land`
+- id: **ARSENAL** | papel: enabler | janela: early — **16/12 ✅**
+  `id<=rgw t:equipment`
+- id: **ATACANTES** | papel: payoff | janela: mid — **7/8**
+  `id<=rgw t:creature (o:"whenever this creature attacks" or o:"whenever you attack" or o:"deals combat damage to a player")`
+- id: **ATAQUES ADICIONAIS** | papel: enhancer | janela: mid — **7/8**
+  `id<=rgw (o:"additional combat phase" or o:"double strike") -t:land`
+- id: **EVASAO** | papel: enabler | janela: mid — **5/8 ⚠️**
+  `id<=rgw (o:"creatures you control have trample" or o:"have vigilance and trample" or o:"can't be blocked") -t:land`
+
+### Dois CRITÉRIOS transversais — não são eixos, não têm orçamento de slots
+
+**LIMIAR 7.** Cruzar poder 7 não é recurso escasso: é propriedade emergente de
+equipar duas coisas. Medido em 08/09, num board típico de T6 — **dois
+equipamentos quaisquer cruzam 7 em 91% das combinações no Cloud/Tifa (base 4/4)
+e 82% no Vincent/Lightning/Akiri/Kutzil (base 3/3)**; com três, 99% e 97%. Todo
+par que falha no Cloud contém Darksteel Plate ou Lightning Greaves, as duas
+únicas peças com zero de poder. Quem garante o limiar é a **FERRARIA**, não uma
+contagem própria.
+*Uso como critério:* em empate entre dois equipamentos para um slot, ganha o que
+contribui mais para cruzar 7 **em combinação** — nunca "cruza sozinho".
+
+**BLINDAGEM.** Manter a ameaça viva é função real, mas as 6 cartas que a fazem
+já são contadas em `categoria`: Clever Concealment e Ultimate Magic: Holy são
+`Mass Disruption`; Darksteel Plate, Lightning Greaves e Sword of Wealth and Power
+são ARSENAL; Akiri é `Card Advantage`. Um eixo aqui contaria o mesmo trabalho
+duas vezes.
+*Uso como critério:* entre dois equipamentos de buff equivalente, ganha o que
+também protege.
+
+> ⚠️ **Blindagem não é evasão.** Confirmado nas rulings em 08/09: permanente com
+> phase out *"can't attack or block"*, e criatura que atacava e sai de fase é
+> **removida do combate**. Clever Concealment nunca ajuda a conectar.
 
 ## Teste das 3 Perguntas, ancorado neste deck
 
@@ -96,3 +142,25 @@ o poder do alvo, ou seja, **fica mais barato exatamente quando você mais precis
 - 2026-09-05 (revisão 2) — **CADEIA DE COMBATE reduzida de 8 para 5** por decisão
   do Felipe, para abrir slots. Genji Glove e Aurelia saíram (topo da curva).
   Se o eixo ficar fraco na mesa, o banco é Karlach, Full Throttle e Savage Beating.
+
+- **2026-09-08 — migração para schema 4 e reescrita dos eixos.** A estrutura
+  antiga (LIMIAR 7 / CADEIA DE COMBATE / FERRARIA / CONECTAR) foi substituída
+  pela cadeia causal de 5 elos acima. Duas mortes e um nascimento:
+  - **LIMIAR 7 morreu como eixo** (era 17 cópias, o dobro da régua, e não
+    aceitava um `papel` porque continha enablers *e* payoffs). Virou critério
+    transversal, com a matemática acima. O Felipe já tinha derrubado a premissa
+    "o equipamento precisa cruzar 7 sozinho" na revisão 2; ela voltou disfarçada
+    de contagem e foi derrubada de novo, agora com número.
+  - **CONECTAR morreu como eixo** (12 cópias) porque eram **duas coisas
+    coladas**: blindagem (6 cartas, todas já contadas em `categoria`) e evasão.
+    Revisão carta a carta feita pelo Felipe; o achado veio dela.
+  - **EVASÃO nasceu com 5/8** — Red XIII, Garruk's Uprising, Behemoth Sledge,
+    Sword of Feast and Famine, Wrecking Ball Arm. Só contam as que concedem a
+    **outra** criatura: Vincent (menace), Lightning e Danitha New Benalia's
+    (trample) trazem a sua e não ajudam o comandante a conectar.
+    **É a maior lacuna do deck**, e estava invisível dentro do CONECTAR de 12.
+    Ironia registrada: **Colossus Hammer, o enabler de limiar mais icônico da
+    lista, faz a criatura *perder* flying.**
+  - **ARSENAL ressuscitou.** Foi morto em 05/09 por virar balde genérico sob a
+    regra de uma-categoria-só — regra que o schema 4 revogou. A sobreposição com
+    EVASÃO caiu de 6 cartas para 3 quando CONECTAR foi separado.

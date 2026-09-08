@@ -1,29 +1,40 @@
 deck: cloud
+schema: 4
 commander: Cloud, Ex-SOLDIER
 bracket_alvo: 3
 turno_alvo: 7
 musa: musa.md
-atualizado: '2026-09-05'
+atualizado: '2026-09-08'
 eixos:
-- id: LIMIAR 7
-  janela: mid
-  query: id<=rgw (o:"power 7 or greater" or o:"base power and toughness" or o:"+10/+10" or o:"+7/+7")
-    -t:land
-- id: CADEIA DE COMBATE
-  janela: mid
-  query: id<=rgw o:"additional combat phase" -t:land
 - id: FERRARIA
+  papel: enabler
   janela: early
   query: id<=rgw (o:"Equipment spells you cast cost" or o:"equip abilities you activate cost" or o:"search
-    your library for an Equipment" or o:"equip {0}") -t:land
-- id: CONECTAR
+    your library for an Equipment" or o:"equip {0}" or o:"attach") -t:land
+- id: ARSENAL
+  papel: enabler
+  janela: early
+  query: id<=rgw t:equipment
+- id: ATACANTES
+  papel: payoff
   janela: mid
-  query: id<=rgw (o:"hexproof" or o:"indestructible" or o:"trample" or o:"can't be blocked" or o:"phase
-    out") -t:land cmc<=4
+  query: id<=rgw t:creature (o:"whenever this creature attacks" or o:"whenever you attack" or o:"deals
+    combat damage to a player")
+- id: ATAQUES ADICIONAIS
+  papel: enhancer
+  janela: mid
+  query: id<=rgw (o:"additional combat phase" or o:"double strike") -t:land
+- id: EVASAO
+  papel: enabler
+  janela: mid
+  query: id<=rgw (o:"creatures you control have trample" or o:"have vigilance and trample" or o:"can't
+    be blocked") -t:land
 cards:
 - nome: Cloud, Ex-SOLDIER
-  categoria: Commander
-  eixo: LIMIAR 7
+  categoria:
+  - Commander
+  eixo:
+  - ATACANTES
   mv: 5.0
   custo: '{2}{R}{G}{W}'
   cores:
@@ -44,8 +55,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/fic/2/cloud-ex-soldier?utm_source=api
   fetched: '2026-09-05'
   nota: 'Motor de card advantage: compra 1 por criatura equipada atacando. Com power>=7 vira ramp (2 Treasures).'
+  finisher: true
+  papel: payoff
 - nome: Arcane Signet
-  categoria: Ramp
+  categoria:
+  - Ramp
   eixo: null
   mv: 2.0
   custo: '{2}'
@@ -59,7 +73,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/191/arcane-signet?utm_source=api
   fetched: '2026-09-05'
 - nome: Ash Barrens
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -76,7 +91,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/tmc/60/ash-barrens?utm_source=api
   fetched: '2026-09-05'
 - nome: Battlefield Forge
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -94,7 +110,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/soc/362/battlefield-forge?utm_source=api
   fetched: '2026-09-05'
 - nome: Bonders' Enclave
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -110,7 +127,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/otc/274/bonders-enclave?utm_source=api
   fetched: '2026-09-05'
 - nome: Brushland
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -128,8 +146,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/bro/259/brushland?utm_source=api
   fetched: '2026-09-05'
 - nome: Bugenhagen, Wise Elder
-  categoria: Ramp
-  eixo: LIMIAR 7
+  categoria:
+  - Ramp
+  - Card Advantage
+  eixo: null
   mv: 2.0
   custo: '{1}{G}'
   cores:
@@ -148,7 +168,8 @@ cards:
   fetched: '2026-09-05'
   nota: Dork de 2 que vira draw engine quando o limiar 7 esta ligado.
 - nome: Canopy Vista
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -166,7 +187,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/227/canopy-vista?utm_source=api
   fetched: '2026-09-05'
 - nome: Chaos Warp
-  categoria: Targeted Disruption
+  categoria:
+  - Targeted Disruption
   eixo: null
   mv: 3.0
   custo: '{2}{R}'
@@ -182,8 +204,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/mbc/72/chaos-warp?utm_source=api
   fetched: '2026-09-05'
 - nome: Cid, Freeflier Pilot
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - FERRARIA
   mv: 2.0
   custo: '{1}{W}'
   cores:
@@ -202,7 +226,8 @@ cards:
   fetched: '2026-09-05'
   nota: Equipment custa {1} menos + recupera EQ do cemiterio.
 - nome: Cinder Glade
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -220,8 +245,9 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/230/cinder-glade?utm_source=api
   fetched: '2026-09-05'
 - nome: Clever Concealment
-  categoria: Mass Disruption
-  eixo: CONECTAR
+  categoria:
+  - Mass Disruption
+  eixo: null
   mv: 4.0
   custo: '{2}{W}{W}'
   cores:
@@ -240,7 +266,8 @@ cards:
   fetched: '2026-09-05'
   nota: 'Protecao propria: nao conta em Targeted Disruption (secao 3).'
 - nome: Clifftop Retreat
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -258,8 +285,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/231/clifftop-retreat?utm_source=api
   fetched: '2026-09-05'
 - nome: Colossus Hammer
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
   mv: 1.0
   custo: '{1}'
   cores: []
@@ -275,7 +304,8 @@ cards:
   fetched: '2026-09-05'
   nota: +10/+10 cruza o limiar sozinho. Equip {8} exige a Ferraria.
 - nome: Command Tower
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -289,8 +319,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/233/command-tower?utm_source=api
   fetched: '2026-09-05'
 - nome: Conqueror's Flail
-  categoria: Plan Card
-  eixo: CONECTAR
+  categoria:
+  - Plan Card
+  - Mass Disruption
+  eixo:
+  - ARSENAL
   mv: 2.0
   custo: '{2}'
   cores: []
@@ -309,7 +342,8 @@ cards:
   fetched: '2026-09-05'
   nota: Trava mágicas dos oponentes no seu turno enquanto anexada.
 - nome: Cultivate
-  categoria: Ramp
+  categoria:
+  - Ramp
   eixo: null
   mv: 3.0
   custo: '{2}{G}'
@@ -325,8 +359,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/172/cultivate?utm_source=api
   fetched: '2026-09-05'
 - nome: Darksteel Plate
-  categoria: Plan Card
-  eixo: CONECTAR
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
   mv: 3.0
   custo: '{3}'
   cores: []
@@ -343,7 +379,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/2x2/304/darksteel-plate?utm_source=api
   fetched: '2026-09-05'
 - nome: Dispatch
-  categoria: Targeted Disruption
+  categoria:
+  - Targeted Disruption
   eixo: null
   mv: 1.0
   custo: '{W}'
@@ -361,7 +398,8 @@ cards:
   fetched: '2026-09-05'
   nota: Metalcraft trivial num deck com 18 equipamentos.
 - nome: Evolving Wilds
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -376,7 +414,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/240/evolving-wilds?utm_source=api
   fetched: '2026-09-05'
 - nome: Exotic Orchard
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -390,7 +429,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/mbc/79/exotic-orchard?utm_source=api
   fetched: '2026-09-05'
 - nome: Fire-Lit Thicket
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -408,7 +448,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/2xm/317/fire-lit-thicket?utm_source=api
   fetched: '2026-09-05'
 - nome: Forest
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -423,7 +464,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/trk/325/forest?utm_source=api
   fetched: '2026-09-05'
 - nome: Forest
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -437,7 +479,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/trk/325/forest?utm_source=api
   fetched: '2026-09-05'
 - nome: Forest
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -451,7 +494,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/trk/325/forest?utm_source=api
   fetched: '2026-09-05'
 - nome: Fortified Village
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -470,7 +514,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/245/fortified-village?utm_source=api
   fetched: '2026-09-05'
 - nome: Furycalm Snarl
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -489,7 +534,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/247/furycalm-snarl?utm_source=api
   fetched: '2026-09-05'
 - nome: Game Trail
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -508,7 +554,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/mkc/264/game-trail?utm_source=api
   fetched: '2026-09-05'
 - nome: Harmonize
-  categoria: Card Advantage
+  categoria:
+  - Card Advantage
   eixo: null
   mv: 4.0
   custo: '{2}{G}{G}'
@@ -523,7 +570,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/175/harmonize?utm_source=api
   fetched: '2026-09-05'
 - nome: Jungle Shrine
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -542,8 +590,9 @@ cards:
   scryfall_uri: https://scryfall.com/card/ecc/154/jungle-shrine?utm_source=api
   fetched: '2026-09-05'
 - nome: Lifestream's Blessing
-  categoria: Card Advantage
-  eixo: LIMIAR 7
+  categoria:
+  - Card Advantage
+  eixo: null
   mv: 6.0
   custo: '{4}{G}{G}'
   cores:
@@ -562,8 +611,10 @@ cards:
   fetched: '2026-09-05'
   nota: Draw X = maior poder. Paga o limiar 7 diretamente.
 - nome: Lightning Greaves
-  categoria: Plan Card
-  eixo: CONECTAR
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
   mv: 2.0
   custo: '{2}'
   cores: []
@@ -579,7 +630,8 @@ cards:
   fetched: '2026-09-05'
   nota: Shroud impede equipar depois; hastear e a funcao real.
 - nome: Mossfire Valley
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -595,7 +647,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/tdc/378/mossfire-valley?utm_source=api
   fetched: '2026-09-05'
 - nome: Mountain
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -610,7 +663,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
   fetched: '2026-09-05'
 - nome: Mountain
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -624,7 +678,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
   fetched: '2026-09-05'
 - nome: Mountain
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -638,7 +693,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
   fetched: '2026-09-05'
 - nome: Nature's Lore
-  categoria: Ramp
+  categoria:
+  - Ramp
   eixo: null
   mv: 2.0
   custo: '{1}{G}'
@@ -653,7 +709,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/177/natures-lore?utm_source=api
   fetched: '2026-09-05'
 - nome: Path of Ancestry
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -671,7 +728,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/mbc/80/path-of-ancestry?utm_source=api
   fetched: '2026-09-05'
 - nome: Plains
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -686,7 +744,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/trk/317/plains?utm_source=api
   fetched: '2026-09-05'
 - nome: Plains
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -700,7 +759,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/trk/317/plains?utm_source=api
   fetched: '2026-09-05'
 - nome: Plains
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -714,8 +774,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/trk/317/plains?utm_source=api
   fetched: '2026-09-05'
 - nome: Professor Hojo
-  categoria: Card Advantage
-  eixo: FERRARIA
+  categoria:
+  - Card Advantage
+  eixo:
+  - FERRARIA
   mv: 2.0
   custo: '{1}{G}'
   cores:
@@ -734,8 +796,10 @@ cards:
   fetched: '2026-09-05'
   nota: Reduz a primeira habilidade ativada do turno em {2} = equip mais barato.
 - nome: Puresteel Paladin
-  categoria: Card Advantage
-  eixo: FERRARIA
+  categoria:
+  - Card Advantage
+  eixo:
+  - FERRARIA
   mv: 2.0
   custo: '{W}{W}'
   cores:
@@ -752,7 +816,8 @@ cards:
   fetched: '2026-09-05'
   nota: 'Metalcraft: equip {0}. Peca central da Ferraria.'
 - nome: Radiant Grove
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -770,7 +835,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/tdc/385/radiant-grove?utm_source=api
   fetched: '2026-09-05'
 - nome: Rampant Growth
-  categoria: Ramp
+  categoria:
+  - Ramp
   eixo: null
   mv: 2.0
   custo: '{1}{G}'
@@ -785,8 +851,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/tdc/265/rampant-growth?utm_source=api
   fetched: '2026-09-05'
 - nome: Red XIII, Proud Warrior
-  categoria: Plan Card
-  eixo: CONECTAR
+  categoria:
+  - Plan Card
+  eixo:
+  - EVASAO
+  - FERRARIA
   mv: 3.0
   custo: '{1}{R}{G}'
   cores:
@@ -808,7 +877,8 @@ cards:
   fetched: '2026-09-05'
   nota: Vigilance+trample nas modificadas; recupera EQ/Aura.
 - nome: Rootbound Crag
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -826,7 +896,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/261/rootbound-crag?utm_source=api
   fetched: '2026-09-05'
 - nome: Rugged Prairie
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -844,7 +915,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/soc/401/rugged-prairie?utm_source=api
   fetched: '2026-09-05'
 - nome: Sacred Peaks
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -862,7 +934,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/soc/402/sacred-peaks?utm_source=api
   fetched: '2026-09-05'
 - nome: Scavenger Grounds
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -878,8 +951,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/263/scavenger-grounds?utm_source=api
   fetched: '2026-09-05'
 - nome: Sephiroth, Fallen Hero
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ATACANTES
   mv: 5.0
   custo: '{3}{R}{W}'
   cores:
@@ -900,7 +975,8 @@ cards:
   fetched: '2026-09-05'
   nota: Poe TODAS as modificadas em base 7/5. Enabler em massa do limiar.
 - nome: Slayers' Stronghold
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -918,7 +994,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/mkc/295/slayers-stronghold?utm_source=api
   fetched: '2026-09-05'
 - nome: Sol Ring
-  categoria: Ramp
+  categoria:
+  - Ramp
   eixo: null
   mv: 1.0
   custo: '{1}'
@@ -932,7 +1009,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/211/sol-ring?utm_source=api
   fetched: '2026-09-05'
 - nome: Spire of Industry
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -948,7 +1026,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/eoc/183/spire-of-industry?utm_source=api
   fetched: '2026-09-05'
 - nome: Sungrass Prairie
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -964,7 +1043,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/270/sungrass-prairie?utm_source=api
   fetched: '2026-09-05'
 - nome: Sunpetal Grove
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -982,7 +1062,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/272/sunpetal-grove?utm_source=api
   fetched: '2026-09-05'
 - nome: Sunscorched Divide
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -998,8 +1079,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/soc/410/sunscorched-divide?utm_source=api
   fetched: '2026-09-05'
 - nome: Sword of the Animist
-  categoria: Ramp
-  eixo: null
+  categoria:
+  - Ramp
+  eixo:
+  - ARSENAL
   mv: 2.0
   custo: '{2}'
   cores: []
@@ -1018,8 +1101,11 @@ cards:
   fetched: '2026-09-05'
   nota: Ramp permanente repetivel anexado a um atacante.
 - nome: Tifa, Martial Artist
-  categoria: Plan Card
-  eixo: CADEIA DE COMBATE
+  categoria:
+  - Plan Card
+  eixo:
+  - ATACANTES
+  - ATAQUES ADICIONAIS
   mv: 4.0
   custo: '{1}{R}{G}{W}'
   cores:
@@ -1040,8 +1126,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/fic/6/tifa-martial-artist?utm_source=api
   fetched: '2026-09-05'
   nota: 'O payoff do limiar 7: destrava tudo + combate adicional.'
+  finisher: true
 - nome: Vandalblast
-  categoria: Mass Disruption
+  categoria:
+  - Mass Disruption
+  - Targeted Disruption
   eixo: null
   mv: 1.0
   custo: '{R}'
@@ -1059,8 +1148,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/168/vandalblast?utm_source=api
   fetched: '2026-09-05'
   nota: Overload = wipe assimetrico de artefatos.
+  wipe: true
 - nome: Vanquish the Horde
-  categoria: Mass Disruption
+  categoria:
+  - Mass Disruption
   eixo: null
   mv: 8.0
   custo: '{6}{W}{W}'
@@ -1078,8 +1169,10 @@ cards:
   fetched: '2026-09-05'
   wipe: true
 - nome: Vincent, Vengeful Atoner
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ATACANTES
   mv: 3.0
   custo: '{2}{R}'
   cores:
@@ -1099,8 +1192,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/fic/64/vincent-vengeful-atoner?utm_source=api
   fetched: '2026-09-05'
   nota: Com power>=7 replica o dano em cada outro oponente. Finisher.
+  finisher: true
 - nome: Wooded Ridgeline
-  categoria: Land
+  categoria:
+  - Land
   eixo: null
   mv: 0.0
   custo: ''
@@ -1118,8 +1213,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/dmu/260/wooded-ridgeline?utm_source=api
   fetched: '2026-09-05'
 - nome: Wrecking Ball Arm
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
+  - EVASAO
   mv: 2.0
   custo: '{2}'
   cores: []
@@ -1138,7 +1236,8 @@ cards:
   fetched: '2026-09-05'
   nota: Base 7/7 por {2}. O enabler mais limpo do limiar.
 - nome: Yuffie, Materia Hunter
-  categoria: Targeted Disruption
+  categoria:
+  - Targeted Disruption
   eixo: null
   mv: 3.0
   custo: '{2}{R}'
@@ -1158,8 +1257,10 @@ cards:
   fetched: '2026-09-05'
   nota: Rouba artefato nao-criatura permanentemente.
 - nome: Steelshaper's Gift
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - FERRARIA
   nota: Tutor de EQ por {W}. Busca Colossus Hammer ou Belt conforme o board.
   mv: 1.0
   custo: '{W}'
@@ -1174,8 +1275,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/cmm/59/steelshapers-gift?utm_source=api
   fetched: '2026-09-05'
 - nome: Cloud, Midgar Mercenary
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - FERRARIA
   nota: Tutor de EQ e, equipado, DOBRA os gatilhos do proprio Cloud e dos equipamentos.
   mv: 2.0
   custo: '{W}{W}'
@@ -1194,8 +1297,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/fin/10/cloud-midgar-mercenary?utm_source=api
   fetched: '2026-09-05'
 - nome: Forge Anew
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - FERRARIA
   nota: Primeiro equip do turno de graca + equipar em instant speed + reanima EQ.
   mv: 3.0
   custo: '{2}{W}'
@@ -1215,8 +1320,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/ltr/17/forge-anew?utm_source=api
   fetched: '2026-09-05'
 - nome: Danitha Capashen, Paragon
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - FERRARIA
   nota: EQ e Aura custam {1} menos, num corpo com first strike/vigilance/lifelink.
   mv: 3.0
   custo: '{2}{W}'
@@ -1233,8 +1340,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/cmm/20/danitha-capashen-paragon?utm_source=api
   fetched: '2026-09-05'
 - nome: Waves of Aggression
-  categoria: Plan Card
-  eixo: CADEIA DE COMBATE
+  categoria:
+  - Plan Card
+  eixo:
+  - ATAQUES ADICIONAIS
   nota: 'Retrace: o unico ACP repetivel do deck, transformando terreno morto em combate.'
   mv: 5.0
   custo: '{3}{R/W}{R/W}'
@@ -1254,8 +1363,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/eve/148/waves-of-aggression?utm_source=api
   fetched: '2026-09-05'
 - nome: Overpowering Attack
-  categoria: Plan Card
-  eixo: CADEIA DE COMBATE
+  categoria:
+  - Plan Card
+  eixo:
+  - ATAQUES ADICIONAIS
   nota: Freerunning {2}{R} depois que o comandante conecta; ACP barato de verdade.
   mv: 5.0
   custo: '{3}{R}{R}'
@@ -1274,8 +1385,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/acr/37/overpowering-attack?utm_source=api
   fetched: '2026-09-05'
 - nome: Godo, Bandit Warlord
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - FERRARIA
+  - ATAQUES ADICIONAIS
   nota: 'Double duty: tutora EQ direto para o CAMPO e da combate adicional.'
   mv: 6.0
   custo: '{5}{R}'
@@ -1294,8 +1408,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/cmm/227/godo-bandit-warlord?utm_source=api
   fetched: '2026-09-05'
 - nome: Great Train Heist
-  categoria: Plan Card
-  eixo: CADEIA DE COMBATE
+  categoria:
+  - Plan Card
+  eixo:
+  - ATAQUES ADICIONAIS
   nota: Instant de {R} com spree; ACP mais barato do pool.
   mv: 1.0
   custo: '{R}'
@@ -1318,8 +1434,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/otj/125/great-train-heist?utm_source=api
   fetched: '2026-09-05'
 - nome: Belt of Giant Strength
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
   nota: 'Base 10/10 por {1}{G}. Equip {10} menos o poder do alvo: quanto maior a criatura, mais barato.'
   mv: 2.0
   custo: '{1}{G}'
@@ -1336,8 +1454,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/afc/38/belt-of-giant-strength?utm_source=api
   fetched: '2026-09-05'
 - nome: Nettlecyst
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
   nota: 'Living weapon: entra com corpo proprio e escala com os 18+ artefatos do deck.'
   mv: 3.0
   custo: '{3}'
@@ -1356,8 +1476,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/mkc/233/nettlecyst?utm_source=api
   fetched: '2026-09-05'
 - nome: Buster Sword
-  categoria: Card Advantage
-  eixo: LIMIAR 7
+  categoria:
+  - Card Advantage
+  eixo:
+  - ARSENAL
   nota: +3/+2, compra ao conectar e joga de graca uma magica com mv <= o dano causado.
   mv: 3.0
   custo: '{3}'
@@ -1376,7 +1498,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/fin/255/buster-sword?utm_source=api
   fetched: '2026-09-05'
 - nome: Generous Gift
-  categoria: Targeted Disruption
+  categoria:
+  - Targeted Disruption
   eixo: null
   nota: Destroi QUALQUER permanente por {2}{W}.
   mv: 3.0
@@ -1392,7 +1515,9 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/133/generous-gift?utm_source=api
   fetched: '2026-09-05'
 - nome: Winds of Abandon
-  categoria: Targeted Disruption
+  categoria:
+  - Targeted Disruption
+  - Mass Disruption
   eixo: null
   nota: 'Flexivel (Principio 3): remocao de {1}{W} cedo ou overload = wipe unilateral no late.'
   mv: 2.0
@@ -1412,9 +1537,11 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/mh1/37/winds-of-abandon?utm_source=api
   fetched: '2026-09-05'
+  wipe: true
 - nome: Nibelheim Aflame
-  categoria: Mass Disruption
-  eixo: LIMIAR 7
+  categoria:
+  - Mass Disruption
+  eixo: null
   nota: Com uma criatura de poder 7+, vira wipe UNILATERAL. Flashback ainda compra 4.
   wipe: true
   mv: 4.0
@@ -1434,8 +1561,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/fin/146/nibelheim-aflame?utm_source=api
   fetched: '2026-09-05'
 - nome: Akiri, Fearless Voyager
-  categoria: Card Advantage
-  eixo: CONECTAR
+  categoria:
+  - Card Advantage
+  eixo:
+  - ATACANTES
   nota: Compra sempre que ataca com equipada; {W} desanexa para dar indestrutivel. CA + blindagem no mesmo
     card.
   mv: 3.0
@@ -1455,8 +1584,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/cmm/335/akiri-fearless-voyager?utm_source=api
   fetched: '2026-09-05'
 - nome: Kutzil, Malamet Exemplar
-  categoria: Card Advantage
-  eixo: CONECTAR
+  categoria:
+  - Card Advantage
+  - Mass Disruption
+  eixo:
+  - ATACANTES
   nota: Compra quando modificadas conectam E trava magicas dos oponentes no seu turno, protegendo a cadeia
     de combate.
   mv: 3.0
@@ -1476,8 +1608,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/lci/232/kutzil-malamet-exemplar?utm_source=api
   fetched: '2026-09-05'
 - nome: Sram, Senior Edificer
-  categoria: Card Advantage
-  eixo: FERRARIA
+  categoria:
+  - Card Advantage
+  eixo:
+  - FERRARIA
   nota: Compra a cada Equipment/Aura conjurado. Com 13 EQ + tutores, e draw quase todo turno.
   mv: 2.0
   custo: '{1}{W}'
@@ -1492,8 +1626,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/soc/176/sram-senior-edificer?utm_source=api
   fetched: '2026-09-05'
 - nome: Garruk's Uprising
-  categoria: Card Advantage
-  eixo: CONECTAR
+  categoria:
+  - Card Advantage
+  eixo:
+  - EVASAO
   nota: Trample para todo o time (essencial para o dano de 7+ passar) e compra por criatura de poder 4+.
   mv: 3.0
   custo: '{2}{G}'
@@ -1513,8 +1649,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/ecc/109/garruks-uprising?utm_source=api
   fetched: '2026-09-05'
 - nome: Machinist's Arsenal
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
   nota: +2/+2 por artefato. Com 13+ EQ em jogo e o maior numero do deck. Flavor FF.
   mv: 5.0
   custo: '{4}{W}'
@@ -1535,8 +1673,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/fin/23/machinists-arsenal?utm_source=api
   fetched: '2026-09-05'
 - nome: Summoning Materia
-  categoria: Card Advantage
-  eixo: CONECTAR
+  categoria:
+  - Card Advantage
+  eixo:
+  - ARSENAL
   nota: Castar criaturas do topo + vigilance (ataca de novo no combate extra sem precisar destravar).
   mv: 3.0
   custo: '{2}{G}'
@@ -1558,7 +1698,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/fic/72/summoning-materia?utm_source=api
   fetched: '2026-09-05'
 - nome: A Realm Reborn
-  categoria: Ramp
+  categoria:
+  - Ramp
   eixo: null
   nota: Cada equipamento vira fonte de mana; anexar nao tapa. Gaea's Cradle de artefato.
   mv: 6.0
@@ -1574,8 +1715,9 @@ cards:
   scryfall_uri: https://scryfall.com/card/fin/196/a-realm-reborn?utm_source=api
   fetched: '2026-09-05'
 - nome: 'Ultimate Magic: Holy'
-  categoria: Mass Disruption
-  eixo: CONECTAR
+  categoria:
+  - Mass Disruption
+  eixo: null
   nota: Redundancia de protecao em massa; foretell suaviza o custo.
   mv: 3.0
   custo: '{2}{W}'
@@ -1594,8 +1736,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/fic/32/ultimate-magic:-holy?utm_source=api
   fetched: '2026-09-05'
 - nome: Hero's Blade
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
+  - FERRARIA
   nota: +3/+2 e auto-attach em lendaria que entra — dribla o equip.
   mv: 2.0
   custo: '{2}'
@@ -1613,8 +1758,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/msc/201/heros-blade?utm_source=api
   fetched: '2026-09-05'
 - nome: Behemoth Sledge
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
+  - EVASAO
   nota: +2/+2 empilhavel com lifelink; Felipe preferiu ao Loxodon Warhammer.
   mv: 3.0
   custo: '{1}{G}{W}'
@@ -1632,8 +1780,11 @@ cards:
   scryfall_uri: https://scryfall.com/card/afc/180/behemoth-sledge?utm_source=api
   fetched: '2026-09-05'
 - nome: Sword of Feast and Famine
-  categoria: Plan Card
-  eixo: CONECTAR
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
+  - EVASAO
   nota: Protecao de preto E verde + destrava todos os terrenos ao conectar.
   mv: 3.0
   custo: '{3}'
@@ -1652,7 +1803,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/2xm/296/sword-of-feast-and-famine?utm_source=api
   fetched: '2026-09-05'
 - nome: Return the Favor
-  categoria: Targeted Disruption
+  categoria:
+  - Targeted Disruption
   eixo: null
   nota: 'Spree: copia magia/habilidade E/OU redireciona. Flexivel (Principio 3).'
   mv: 2.0
@@ -1673,8 +1825,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/otj/142/return-the-favor?utm_source=api
   fetched: '2026-09-05'
 - nome: Sword of Wealth and Power
-  categoria: Plan Card
-  eixo: CONECTAR
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
   nota: 'Protecao de instant E sorcery: blanka Swords, Path, Chaos Warp. Resolve o problema n1 do Voltron.'
   mv: 3.0
   custo: '{3}'
@@ -1693,8 +1847,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/big/26/sword-of-wealth-and-power?utm_source=api
   fetched: '2026-09-05'
 - nome: Raph & Leo, Sibling Rivals
-  categoria: Plan Card
-  eixo: CADEIA DE COMBATE
+  categoria:
+  - Plan Card
+  eixo:
+  - ATAQUES ADICIONAIS
   nota: Destrava 1-2 atacantes + combate extra TODO turno, sem exert.
   mv: 3.0
   custo: '{1}{R/W}{R/W}'
@@ -1711,7 +1867,8 @@ cards:
   scryfall_uri: https://scryfall.com/card/tmt/166/raph-&-leo-sibling-rivals?utm_source=api
   fetched: '2026-09-05'
 - nome: Stroke of Midnight
-  categoria: Targeted Disruption
+  categoria:
+  - Targeted Disruption
   eixo: null
   nota: Flavor name 'Memories of Nibelheim' (FCA). Alcanca pillowfort, que trava a cadeia de combate.
   mv: 3.0
@@ -1727,8 +1884,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/tdc/132/stroke-of-midnight?utm_source=api
   fetched: '2026-09-05'
 - nome: Firion, Wild Rose Warrior
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - FERRARIA
   nota: Haste em toda equipada (o EQ tutorado ataca no mesmo turno) + copia-token de cada EQ com equip
     {2} menos.
   mv: 3.0
@@ -1748,8 +1907,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/fin/137/firion-wild-rose-warrior?utm_source=api
   fetched: '2026-09-05'
 - nome: Lightning, Army of One
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ATACANTES
   nota: 'Stagger dura ATE SEU PROXIMO TURNO: dobra o dano nas fases de combate adicionais. Combina com
     o Vincent.'
   mv: 3.0
@@ -1769,8 +1930,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/fin/233/lightning-army-of-one?utm_source=api
   fetched: '2026-09-05'
 - nome: Blackblade Reforged
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
   nota: '+1/+1 por terreno: com ~7 terrenos e +7/+7 no Cloud 4/4 = 11/11. Equip legendary {3} e o deck
     tem 12 lendarias — 5 manas totais para cruzar o limiar, mais barato que o Colossus Hammer.'
   mv: 2.0
@@ -1789,8 +1952,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/dmc/178/blackblade-reforged?utm_source=api
   fetched: '2026-09-05'
 - nome: Super-Soldier Serum
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - FERRARIA
   nota: 'Mass-equip GRATIS toda vez que ataca ou bloqueia, e redispara em cada fase de combate adicional.
     Ainda da vigilancia. Risco: e Aura, remocao na criatura leva as duas.'
   mv: 2.0
@@ -1812,8 +1977,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/msh/38/super-soldier-serum?utm_source=api
   fetched: '2026-09-05'
 - nome: Danitha, New Benalia's Light
-  categoria: Plan Card
-  eixo: FERRARIA
+  categoria:
+  - Plan Card
+  eixo:
+  - FERRARIA
   nota: Conjura Aura/Equipment direto DO CEMITERIO uma vez por turno — Cid e Red XIII so devolvem para
     a mao. Vigilance+trample+lifelink de brinde.
   mv: 3.0
@@ -1832,8 +1999,10 @@ cards:
   scryfall_uri: https://scryfall.com/card/mat/29/danitha-new-benalias-light?utm_source=api
   fetched: '2026-09-05'
 - nome: Reyav, Master Smith
-  categoria: Plan Card
-  eixo: LIMIAR 7
+  categoria:
+  - Plan Card
+  eixo:
+  - ATAQUES ADICIONAIS
   nota: 'Double strike em toda equipada que ataca. DOBRA os gatilhos: Tifa dispara no passo de first strike
     (combate extra mais cedo) e Vincent replica o dano duas vezes.'
   mv: 2.0
