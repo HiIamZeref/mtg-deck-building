@@ -286,3 +286,54 @@ CONECTAR inflado de 12. O deck tem 16 equipamentos para transformar o Cloud num
 *perder* flying.
 
 `calibracao` não declarada nesta sessão.
+
+### Revisão dos eixos abertos — EVASÃO 5 → 7
+
+Duas descartadas foram reabertas porque o **motivo do corte envelheceu**, não
+porque a carta mudou:
+
+- **Trailblazer's Boots** tinha sido cortada como *"evasão real, mas o EQ de
+  menor impacto da lista"*. O veredito foi dado quando evasão não era medida por
+  eixo nenhum. Volta — e o Felipe tem a carta física do precon.
+- **Machinist's Arsenal** tinha sido cortada em 05/09 por *"mv 5 com equip {4}:
+  caro demais para o turno-alvo 7"*, e voltou na revisão 2 pelo critério de valor
+  agregado. Sai de novo pelo motivo original.
+
+| Entra | Sai |
+|---|---|
+| Kodama of the West Tree | Danitha, New Benalia's Light |
+| Trailblazer's Boots | Machinist's Arsenal |
+
+**Kodama of the West Tree** `[Ramp]` + `eixo: [EVASAO]` — trample para todas as
+modificadas **e** busca terreno básico toda vez que uma modificada conecta. Tapa
+os dois desvios abertos no mesmo slot: EVASÃO 5→6 e Ramp 8→9.
+
+**Precisão registrada sobre o corte da Machinist's Arsenal.** A leitura do Felipe
+foi *"o Nettlecyst faz a mesma coisa e bem melhor"*. Certo na **forma** — as duas
+trazem corpo próprio e escalam com artefatos — mas não em poder bruto: Machinist's
+Arsenal dá **+2/+2 por artefato** contra **+1/+1 por artefato e/ou encantamento**
+do Nettlecyst. Com 6 artefatos e 1 encantamento são +12/+12 contra +7/+7. O que
+decide é o preço de **relocar para o Cloud**: 9 manas (mv 5 + equip {4}) contra 5
+(mv 3 + equip {2}). A conclusão não muda; o motivo correto é curva, não potência.
+
+**Full Throttle rejeitada de novo, agora com número.** O Felipe perguntou se
+valia trocá-la pela Overpowering Attack. Não: o **freerunning {2}{R}** dispara
+sempre que o comandante conectou, que é o plano do deck — Overpowering Attack
+custa 3 na prática. A taxa de mana por combate é idêntica (3), mas Full Throttle
+exige **6 de uma vez** num turno em que você também quer anexar peças, com
+turno-alvo 6–7. Se o eixo for reforçado, a carta é a **Karlach, Fury of
+Avernus** — motor que dá combate adicional **todo turno**, não feitiço de uma vez.
+
+Custo medido da Trailblazer's Boots no critério do limiar: ela é o **terceiro
+equipamento com zero de poder** e derruba a taxa de "dois equipamentos cruzam 7"
+de **90,8% para 86,8%** no Cloud/Tifa (77,2% no Vincent-tier). Preço aceito em
+troca de evasão que não perde dano para bloqueador.
+
+### Estado após esta revisão
+
+Land 37 · Ramp 9 · CA 11 · TD 8 · MD 8 · Plan Card 31 · double-duty 5/8.
+FERRARIA 13/12 · ARSENAL 16/12 · **EVASÃO 7/8** · ATACANTES 7/8 ·
+ATAQUES ADICIONAIS 7/8.
+
+Aberto: Targeted Disruption 8/12 é agora o maior desvio da lista, e
+`calibracao` segue sem declaração.

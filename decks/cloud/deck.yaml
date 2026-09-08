@@ -1648,30 +1648,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/ecc/109/garruks-uprising?utm_source=api
   fetched: '2026-09-05'
-- nome: Machinist's Arsenal
-  categoria:
-  - Plan Card
-  eixo:
-  - ARSENAL
-  nota: +2/+2 por artefato. Com 13+ EQ em jogo e o maior numero do deck. Flavor FF.
-  mv: 5.0
-  custo: '{4}{W}'
-  cores:
-  - W
-  tipo: Artifact — Equipment
-  oracle: 'Job select (When this Equipment enters, create a 1/1 colorless Hero creature token, then attach
-    this to it.)
-
-    Equipped creature gets +2/+2 for each artifact you control and is an Artificer in addition to its
-    other types.
-
-    Machina — Equip {4} ({4}: Attach to target creature you control. Equip only as a sorcery.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/23/machinists-arsenal?utm_source=api
-  fetched: '2026-09-05'
 - nome: Summoning Materia
   categoria:
   - Card Advantage
@@ -1976,28 +1952,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/msh/38/super-soldier-serum?utm_source=api
   fetched: '2026-09-05'
-- nome: Danitha, New Benalia's Light
-  categoria:
-  - Plan Card
-  eixo:
-  - FERRARIA
-  nota: Conjura Aura/Equipment direto DO CEMITERIO uma vez por turno — Cid e Red XIII so devolvem para
-    a mao. Vigilance+trample+lifelink de brinde.
-  mv: 3.0
-  custo: '{1}{G}{W}'
-  cores:
-  - G
-  - W
-  tipo: Legendary Creature — Human Knight
-  oracle: 'Vigilance, trample, lifelink
-
-    Once during each of your turns, you may cast an Aura or Equipment spell from your graveyard.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mat/29/danitha-new-benalias-light?utm_source=api
-  fetched: '2026-09-05'
 - nome: Reyav, Master Smith
   categoria:
   - Plan Card
@@ -2019,6 +1973,54 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/cmr/290/reyav-master-smith?utm_source=api
   fetched: '2026-09-05'
+- nome: Kodama of the West Tree
+  categoria:
+  - Ramp
+  eixo:
+  - EVASAO
+  nota: Trample para TODAS as modificadas (equipadas) e busca terreno basico toda vez que uma modificada
+    conecta. Tapa EVASAO e Ramp no mesmo slot. Segunda fonte de trample para o time, ao lado de Garruk's
+    Uprising e Red XIII.
+  mv: 3.0
+  custo: '{2}{G}'
+  cores:
+  - G
+  tipo: Legendary Creature — Spirit
+  oracle: 'Reach
+
+    Modified creatures you control have trample. (Equipment, Auras you control, and counters are modifications.)
+
+    Whenever a modified creature you control deals combat damage to a player, search your library for
+    a basic land card, put it onto the battlefield tapped, then shuffle.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/neo/199/kodama-of-the-west-tree?utm_source=api
+  fetched: '2026-09-08'
+- nome: Trailblazer's Boots
+  categoria:
+  - Plan Card
+  eixo:
+  - ARSENAL
+  - EVASAO
+  nota: 'Nonbasic landwalk = inbloqueavel na pratica em Commander. Mais confiavel que trample, que ainda
+    perde dano no bloqueador. Custo medido: e o 3o equipamento com ZERO de poder, e derruba o criterio
+    do limiar de 90,8% para 86,8% em dois equipamentos no Cloud. Carta fisica do precon.'
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature has nonbasic landwalk. (It can''t be blocked as long as defending player
+    controls a nonbasic land.)
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/269/trailblazers-boots?utm_source=api
+  fetched: '2026-09-08'
 descartadas:
 - nome: Aerith, Last Ancient
   motivo: Reanimacao condicionada a ganhar vida; o deck nao tem ganho de vida confiavel.
@@ -2182,3 +2184,14 @@ descartadas:
   motivo: 'Felipe: o card advantage dele (impulse via sacrificio de Treasure) e condicional demais. Slot
     cedido ao Reyav.'
   data: '2026-09-05'
+- nome: Danitha, New Benalia's Light
+  motivo: recursao de cemiterio nao e nenhuma das quatro coisas que definem FERRARIA (reduzir/zerar/driblar
+    equip, tutorar); Cid, Red XIII e Forge Anew ja cobrem recursao. Slot devolvido a Danitha Capashen,
+    Paragon, que reduz Aura/Equipment em {1} e tem print de Final Fantasy (FCA). O trample dela era proprio,
+    entao EVASAO nao perde nada
+  data: '2026-09-08'
+- nome: Machinist's Arsenal
+  motivo: 'redundante em forma com o Nettlecyst (corpo proprio + escala com artefatos) por 4 manas a mais:
+    mv 5 + equip {4} = 9 para relocar contra 5 do Nettlecyst. Ja tinha sido cortada em 05/09 por este
+    mesmo motivo e voltou pelo criterio de valor agregado, que a Kodama agora cumpre melhor'
+  data: '2026-09-08'

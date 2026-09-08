@@ -26,7 +26,6 @@ Deck
 1 Conqueror's Flail
 1 Cultivate
 1 Danitha Capashen, Paragon
-1 Danitha, New Benalia's Light
 1 Darksteel Plate
 1 Dispatch
 1 Evolving Wilds
@@ -47,11 +46,11 @@ Deck
 1 Harmonize
 1 Hero's Blade
 1 Jungle Shrine
+1 Kodama of the West Tree
 1 Kutzil, Malamet Exemplar
 1 Lifestream's Blessing
 1 Lightning Greaves
 1 Lightning, Army of One
-1 Machinist's Arsenal
 1 Mossfire Valley
 1 Mountain
 1 Mountain
@@ -92,6 +91,7 @@ Deck
 1 Sword of Wealth and Power
 1 Sword of the Animist
 1 Tifa, Martial Artist
+1 Trailblazer's Boots
 1 Ultimate Magic: Holy
 1 Vandalblast
 1 Vanquish the Horde
