@@ -1,0 +1,2088 @@
+deck: vivi
+schema: 4
+commander: Vivi Ornitier
+bracket_alvo: 3
+turno_alvo: 7
+musa: musa.md
+atualizado: '2026-09-11'
+eixos:
+- id: COMBUSTIVEL
+  papel: enabler
+  janela: early
+  query: id<=ur mv<=3 -t:creature -t:land (o:"draw a card" or o:"draw two cards" or o:"scry" or o:"look at the top")
+- id: RECAST
+  papel: enabler
+  janela: mid
+  query: id<=ur -t:land (keyword:flashback or o:"gains flashback" or o:"has flashback" or o:"cast target instant or
+    sorcery card from your graveyard" or o:"you may cast it from your graveyard")
+- id: MULTIPLICADOR
+  papel: enhancer
+  janela: mid
+  query: id<=ur -t:land (o:"copy it" or o:"copy that spell" or o:"copy target instant" or o:"triggers an additional
+    time" or keyword:storm)
+- id: DETONACAO
+  papel: payoff
+  janela: late
+  query: id<=ur -t:land (m:{X} o:"damage" or o:"damage to each opponent" or o:"damage equal to the number of instant")
+- id: BLINDAGEM
+  papel: enabler
+  janela: mid
+  query: id<=ur -t:land (o:"hexproof" or o:"can't be countered" or o:"phases out" or o:"gains indestructible")
+calibracao:
+  Land:
+    alvo: 36
+    gatilho: curva-baixa
+    detalhe: decisao do Felipe em 10/09. Curva concentrada em mv 1-2, cantrips densos que substituem a si mesmos,
+      e o proprio comandante e uma fonte de mana que escala. Contam MDFCs; o piso de terrenos FISICOS a respeitar
+      esta registrado na decisao do bloco.
+  Ramp:
+    alvo: 8
+    gatilho: curva-baixa
+    detalhe: 'decisao do Felipe em 11/09. O deck carrega aceleracao real FORA da cota de Ramp: Goblin Electromancer
+      e Case of the Ransacked Lab reduzem custo, Astrologian''s Planisphere dobra a velocidade do cofre do Vivi, e
+      o proprio comandante adiciona mana igual ao seu poder. Os 2 slots liberados vao para os eixos, que pediam 31
+      encaixes para 28 vagas.'
+  eixos:
+    COMBUSTIVEL:
+      alvo: 10
+      gatilho: empirico
+      detalhe: O eixo conta so as magicas que SE PAGAM (compram ou filtram). Mas o deck tem 42 magicas em mv 1-2 e
+        TODAS disparam o Vivi, entao a funcao que a regua mede - casts baratos - esta muito acima de 12; e o subconjunto
+        'se paga' que fecha em 10. Racional de construcao, ainda nao validado em mesa.
+    RECAST:
+      alvo: 6
+      gatilho: empirico
+      detalhe: As 2 vagas foram para BLINDAGEM, que estava em 4/8 e protege o unico ponto de falha do deck. Alem disso
+        Past in Flames, Mizzix's Mastery e Underworld Breach dao flashback ou escape ao cemiterio INTEIRO - cada uma
+        vale muito mais que uma copia, o que a regua hipergeometrica nao enxerga. Racional de construcao, ainda nao
+        validado em mesa.
+cards:
+- nome: Vivi Ornitier
+  categoria:
+  - Commander
+  eixo: []
+  papel: enabler
+  nota: '0/3. O poder dele e a contagem de storm do turno sao o mesmo numero. Eixo vazio por decisao do Felipe em
+    11/09: o comandante e a PREMISSA do plano, nao membro dele - COMBUSTIVEL e o que o alimenta, IGNICAO e a mana
+    de fora dele.'
+  mv: 3.0
+  custo: '{1}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Creature — Wizard
+  oracle: '{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier''s power. Activate only
+    during your turn and only once each turn.
+
+    Whenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage to each opponent.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/248/vivi-ornitier?utm_source=api
+  fetched: '2026-09-10'
+- nome: Archmage Emeritus
+  categoria:
+  - Card Advantage
+  eixo: []
+  nota: 'magecraft dispara em cast E em copia, entao le o eixo MULTIPLICADOR inteiro. | 11/09 (Felipe): NAO e COMBUSTIVEL
+    - e permanente que recompensa conjurar, nao magica barata que se paga.'
+  mv: 4.0
+  custo: '{2}{U}{U}'
+  cores:
+  - U
+  tipo: Creature — Human Wizard
+  oracle: Magecraft — Whenever you cast or copy an instant or sorcery spell, draw a card.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/188/archmage-emeritus?utm_source=api
+  fetched: '2026-09-10'
+- nome: Niv-Mizzet, Visionary
+  categoria:
+  - Card Advantage
+  eixo: []
+  finisher: true
+  nota: le o ping do Vivi. Tres oponentes = tres cartas por magica. Metade do plano B.
+  mv: 6.0
+  custo: '{4}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Creature — Dragon Wizard
+  oracle: 'Flying
+
+    You have no maximum hand size.
+
+    Whenever a source you control deals noncombat damage to an opponent, you draw that many cards.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/123/niv-mizzet-visionary?utm_source=api
+  fetched: '2026-09-10'
+- nome: Niv-Mizzet, Parun
+  categoria:
+  - Card Advantage
+  eixo: []
+  finisher: true
+  nota: outra metade do plano B. Infinito com o Visionary por 12 manas, late game, legal em B3.
+  mv: 6.0
+  custo: '{U}{U}{U}{R}{R}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Creature — Dragon Wizard
+  oracle: 'This spell can''t be countered.
+
+    Flying
+
+    Whenever you draw a card, Niv-Mizzet deals 1 damage to any target.
+
+    Whenever a player casts an instant or sorcery spell, you draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/235/niv-mizzet-parun?utm_source=api
+  fetched: '2026-09-10'
+- nome: Ophidian Eye
+  categoria:
+  - Card Advantage
+  eixo: []
+  nota: flash. Forma o mesmo infinito com o Parun por 9 manas. Mantida por decisao do Felipe em 10/09.
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Enchantment — Aura
+  oracle: 'Flash (You may cast this spell any time you could cast an instant.)
+
+    Enchant creature
+
+    Whenever enchanted creature deals damage to an opponent, you may draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tsp/70/ophidian-eye?utm_source=api
+  fetched: '2026-09-10'
+- nome: Will of the Jeskai
+  categoria:
+  - Card Advantage
+  eixo:
+  - RECAST
+  nota: com comandante em campo escolhe os DOIS modos - wheel de 5 e flashback do cemiterio inteiro.
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Choose one. If you control a commander as you cast this spell, you may choose both instead.
+
+    • Each player may discard their hand and draw five cards.
+
+    • Each instant and sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal
+    to its mana cost.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/40/will-of-the-jeskai?utm_source=api
+  fetched: '2026-09-10'
+- nome: Mystic Remora
+  categoria:
+  - Card Advantage
+  eixo: []
+  nota: REPETICAO - ja esta em sauron e yshtola. Principio 7 a resolver.
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Enchantment
+  oracle: 'Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice
+    it unless you pay its upkeep cost for each age counter on it.)
+
+    Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api
+  fetched: '2026-09-10'
+- nome: Firemind's Research
+  categoria:
+  - Card Advantage
+  eixo:
+  - DETONACAO
+  nota: acumula contador por instantanea/feitico; gasta em compra ou em 5 de dano em qualquer alvo.
+  mv: 2.0
+  custo: '{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Enchantment
+  oracle: 'Whenever you cast an instant or sorcery spell, put a charge counter on this enchantment.
+
+    {1}{U}, Remove two charge counters from this enchantment: Draw a card.
+
+    {1}{R}, Remove five charge counters from this enchantment: It deals 5 damage to any target.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/grn/171/fireminds-research?utm_source=api
+  fetched: '2026-09-10'
+- nome: Case of the Ransacked Lab
+  categoria:
+  - Card Advantage
+  eixo: []
+  nota: 'reduz toda instantanea/feitico em {1}; resolvida (4 magias num turno) compra em cada uma. | 11/09 (Felipe):
+    NAO e COMBUSTIVEL - e permanente que recompensa conjurar, nao magica barata que se paga.'
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Enchantment — Case
+  oracle: 'Instant and sorcery spells you cast cost {1} less to cast.
+
+    To solve — You''ve cast four or more instant and sorcery spells this turn. (If unsolved, solve at the beginning
+    of your end step.)
+
+    Solved — Whenever you cast an instant or sorcery spell, draw a card.'
+  layout: case
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mkm/45/case-of-the-ransacked-lab?utm_source=api
+  fetched: '2026-09-10'
+- nome: Sea Gate Restoration // Sea Gate, Reborn
+  categoria:
+  - Land
+  - Card Advantage
+  eixo: []
+  nota: MDFC. Conta nas duas faces. Felipe marcou como corte provavel pelo custo de mv 7.
+  mv: 7.0
+  custo: '{4}{U}{U}{U}'
+  cores:
+  - U
+  tipo: Sorcery // Land
+  oracle: 'Draw cards equal to the number of cards in your hand plus one. You have no maximum hand size for the rest
+    of the game.
+
+    //
+
+    As this land enters, you may pay 3 life. If you don''t, it enters tapped.
+
+    {T}: Add {U}.'
+  layout: modal_dfc
+  terreno: true
+  mdfc: true
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/znr/76/sea-gate-restoration-sea-gate-reborn?utm_source=api
+  fetched: '2026-09-10'
+- nome: Sol Ring
+  categoria:
+  - Ramp
+  eixo: []
+  nota: REPETICAO ja aceita em repeticoes-ok.md - sem substituto funcional em nenhum Bracket.
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add {C}{C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/211/sol-ring?utm_source=api
+  fetched: '2026-09-10'
+- nome: Arcane Signet
+  categoria:
+  - Ramp
+  eixo: []
+  nota: REPETICAO ja aceita em repeticoes-ok.md.
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/191/arcane-signet?utm_source=api
+  fetched: '2026-09-10'
+- nome: Izzet Signet
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 2.0
+  custo: '{2}'
+  cores:
+  - R
+  - U
+  tipo: Artifact
+  oracle: '{1}, {T}: Add {U}{R}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/320/izzet-signet?utm_source=api
+  fetched: '2026-09-10'
+- nome: Thought Vessel
+  categoria:
+  - Ramp
+  eixo: []
+  nota: repeticao com tannuk e yshtola; sem mao maxima importa em turno de wheel/Will of the Jeskai.
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: 'You have no maximum hand size.
+
+    {T}: Add {C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/78/thought-vessel?utm_source=api
+  fetched: '2026-09-10'
+- nome: The Emperor of Palamecia // The Lord Master of Hell
+  categoria:
+  - Ramp
+  eixo: []
+  nota: dork restrito a magicas nao-criatura, que e o que este deck conjura. Verso Starfall da X dano a cada oponente
+    ao atacar, onde X e o numero de cartas nao-criatura nao-terreno no cemiterio.
+  mv: 2.0
+  custo: '{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Creature — Human Noble Wizard // Legendary Creature — Demon Noble Wizard
+  oracle: '{T}: Add {U} or {R}. Spend this mana only to cast a noncreature spell.
+
+    Whenever you cast a noncreature spell, if at least four mana was spent to cast it, put a +1/+1 counter on The
+    Emperor of Palamecia. Then if it has three or more +1/+1 counters on it, transform it.
+
+    //
+
+    Starfall — Whenever The Lord Master of Hell attacks, it deals X damage to each opponent, where X is the number
+    of noncreature, nonland cards in your graveyard.'
+  layout: transform
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/219/the-emperor-of-palamecia-the-lord-master-of-hell?utm_source=api
+  fetched: '2026-09-10'
+- nome: Sorcerer Class
+  categoria:
+  - Ramp
+  eixo:
+  - DETONACAO
+  nota: 'nivel 2 = criaturas viram dorks restritos a instantanea/feitico (a Ramp propriamente dita); nivel 3 = cada
+    instantanea/feitico da dano a cada oponente igual a contagem de storm do turno. 9 manas somados ate o nivel 3.
+    PENDENTE: decidir se leva finisher: true.'
+  mv: 2.0
+  custo: '{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Enchantment — Class
+  oracle: '(Gain the next level as a sorcery to add its ability.)
+
+    When this Class enters, draw two cards, then discard two cards.
+
+    {U}{R}: Level 2
+
+    Creatures you control have "{T}: Add {U} or {R}. Spend this mana only to cast an instant or sorcery spell or to
+    gain a Class level."
+
+    {3}{U}{R}: Level 3
+
+    Whenever you cast an instant or sorcery spell, that spell deals damage to each opponent equal to the number of
+    instant and sorcery spells you''ve cast this turn.'
+  layout: class
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/afr/233/sorcerer-class?utm_source=api
+  fetched: '2026-09-10'
+- nome: Talisman of Creativity
+  categoria:
+  - Ramp
+  eixo: []
+  nota: entra desvirada e fixa as duas cores; 1 de dano por ativacao colorida.
+  mv: 2.0
+  custo: '{2}'
+  cores:
+  - R
+  - U
+  tipo: Artifact
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {U} or {R}. This artifact deals 1 damage to you.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/218/talisman-of-creativity?utm_source=api
+  fetched: '2026-09-10'
+- nome: Command Tower
+  categoria:
+  - Land
+  eixo: []
+  nota: REPETICAO ja aceita em repeticoes-ok.md - obrigatoria em decks de 2+ cores.
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/233/command-tower?utm_source=api
+  fetched: '2026-09-11'
+- nome: Steam Vents
+  categoria:
+  - Land
+  eixo: []
+  nota: dual real, entra desvirada por 2 de vida. A melhor fixacao para o {U}{U}{U}{R}{R}{R} do Parun.
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land — Island Mountain
+  oracle: '({T}: Add {U} or {R}.)
+
+    As this land enters, you may pay 2 life. If you don''t, it enters tapped.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/298/steam-vents?utm_source=api
+  fetched: '2026-09-11'
+- nome: Training Center
+  categoria:
+  - Land
+  eixo: []
+  nota: entra desvirada com 2+ oponentes, ou seja, sempre em Commander.
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you have two or more opponents.
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/434/training-center?utm_source=api
+  fetched: '2026-09-11'
+- nome: Cascade Bluffs
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {U/R}, {T}: Add {U}{U}, {U}{R}, or {R}{R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/364/cascade-bluffs?utm_source=api
+  fetched: '2026-09-11'
+- nome: Shivan Reef
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {T}: Add {U} or {R}. This land deals 1 damage to you.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/404/shivan-reef?utm_source=api
+  fetched: '2026-09-11'
+- nome: Sulfur Falls
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control an Island or a Mountain.
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/269/sulfur-falls?utm_source=api
+  fetched: '2026-09-11'
+- nome: Spirebluff Canal
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control two or fewer other lands.
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otj/270/spirebluff-canal?utm_source=api
+  fetched: '2026-09-11'
+- nome: Stormcarved Coast
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control two or more other lands.
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/sos/263/stormcarved-coast?utm_source=api
+  fetched: '2026-09-11'
+- nome: Frostboil Snarl
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'As this land enters, you may reveal an Island or Mountain card from your hand. If you don''t, this land
+    enters tapped.
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/246/frostboil-snarl?utm_source=api
+  fetched: '2026-09-11'
+- nome: Temple of Epiphany
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    When this land enters, scry 1. (Look at the top card of your library. You may put that card on the bottom.)
+
+    {T}: Add {U} or {R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/412/temple-of-epiphany?utm_source=api
+  fetched: '2026-09-11'
+- nome: Ferrous Lake
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - R
+  - U
+  tipo: Land
+  oracle: '{1}, {T}: Add {U}{R}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/370/ferrous-lake?utm_source=api
+  fetched: '2026-09-11'
+- nome: Exotic Orchard
+  categoria:
+  - Land
+  eixo: []
+  nota: repeticao em aranhaverso, cloud e yshtola. Depende dos terrenos dos oponentes.
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add one mana of any color that a land an opponent controls could produce.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/79/exotic-orchard?utm_source=api
+  fetched: '2026-09-11'
+- nome: Starting Town
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land — Town
+  oracle: 'This land enters tapped unless it''s your first, second, or third turn of the game.
+
+    {T}: Add {C}.
+
+    {T}, Pay 1 life: Add one mana of any color.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/289/starting-town?utm_source=api
+  fetched: '2026-09-11'
+- nome: Riptide Laboratory
+  categoria:
+  - Land
+  eixo:
+  - BLINDAGEM
+  nota: '{1}{U}, {T}: devolve um Wizard seu para a mao. Vivi e Wizard: salva ele de remocao direcionada por 2 manas,
+    repetidamente. Tambem rebuya os ETB de Archmage Emeritus, Dualcaster Mage e Goblin Electromancer.'
+  mv: 0.0
+  custo: ''
+  cores:
+  - U
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {1}{U}, {T}: Return target Wizard you control to its owner''s hand.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mh2/303/riptide-laboratory?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mistrise Village
+  categoria:
+  - Land
+  eixo:
+  - BLINDAGEM
+  nota: '{U}, {T}: a proxima magica do turno nao pode ser contraespelada.'
+  mv: 0.0
+  custo: ''
+  cores:
+  - U
+  tipo: Land
+  oracle: 'This land enters tapped unless you control a Mountain or a Forest.
+
+    {T}: Add {U}.
+
+    {U}, {T}: The next spell you cast this turn can''t be countered.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdm/261/mistrise-village?utm_source=api
+  fetched: '2026-09-11'
+- nome: Lindblum, Industrial Regency // Mage Siege
+  categoria:
+  - Land
+  eixo:
+  - DETONACAO
+  nota: 'Adventure Mage Siege {2}{R} cria um Wizard 0/1 com "sempre que voce conjura uma magica nao-criatura, da 1
+    de dano a cada oponente" - um segundo Vivi. Categoria fica so [Land]: o eixo registra o servico ao plano sem gastar
+    orcamento de double-duty.'
+  mv: 0.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Land — Town // Instant — Adventure
+  oracle: 'This land enters tapped.
+
+    {T}: Add {R}.
+
+    //
+
+    Create a 0/1 black Wizard creature token with "Whenever you cast a noncreature spell, this token deals 1 damage
+    to each opponent."'
+  layout: adventure
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/285/lindblum-industrial-regency-mage-siege?utm_source=api
+  fetched: '2026-09-11'
+- nome: Otawara, Soaring City
+  categoria:
+  - Land
+  - Targeted Disruption
+  eixo: []
+  nota: channel {3}{U} menos {1} por criatura lendaria; com o Vivi em campo sai por {2}{U}.
+  mv: 0.0
+  custo: ''
+  cores:
+  - U
+  tipo: Legendary Land
+  oracle: '{T}: Add {U}.
+
+    Channel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner''s
+    hand. This ability costs {1} less to activate for each legendary creature you control.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/neo/271/otawara-soaring-city?utm_source=api
+  fetched: '2026-09-11'
+- nome: Shatterskull Smashing // Shatterskull, the Hammer Pass
+  categoria:
+  - Land
+  - Targeted Disruption
+  eixo:
+  - DETONACAO
+  nota: MDFC. Feitico de X de verdade, mas so acerta criatura e planeswalker, nunca jogador - por isso NAO conta no
+    piso de 5 feiticos de X da wincon.
+  mv: 2.0
+  custo: '{X}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery // Land
+  oracle: 'Shatterskull Smashing deals X damage divided as you choose among up to two target creatures and/or planeswalkers.
+    If X is 6 or more, Shatterskull Smashing deals twice X damage divided as you choose among them instead.
+
+    //
+
+    As this land enters, you may pay 3 life. If you don''t, it enters tapped.
+
+    {T}: Add {R}.'
+  layout: modal_dfc
+  terreno: true
+  mdfc: true
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/znr/161/shatterskull-smashing-shatterskull-the-hammer-pass?utm_source=api
+  fetched: '2026-09-11'
+- nome: Valakut Awakening // Valakut Stoneforge
+  categoria:
+  - Land
+  - Card Advantage
+  eixo: []
+  nota: MDFC. Fecha a 12a vaga de Card Advantage. Troca a mao morta por cartas novas +1.
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Instant // Land
+  oracle: 'Put any number of cards from your hand on the bottom of your library, then draw that many cards plus one.
+
+    //
+
+    This land enters tapped.
+
+    {T}: Add {R}.'
+  layout: modal_dfc
+  terreno: true
+  mdfc: true
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/znr/174/valakut-awakening-valakut-stoneforge?utm_source=api
+  fetched: '2026-09-11'
+- nome: Blasphemous Act
+  categoria:
+  - Mass Disruption
+  eixo: []
+  wipe: true
+  nota: REPETICAO ja aceita em repeticoes-ok.md (sauron, tannuk). Botao de panico real, mas 13 de dano mata o Vivi
+    junto.
+  mv: 9.0
+  custo: '{8}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'This spell costs {1} less to cast for each creature on the battlefield.
+
+    Blasphemous Act deals 13 damage to each creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/163/blasphemous-act?utm_source=api
+  fetched: '2026-09-11'
+- nome: Chandra's Ignition
+  categoria:
+  - Mass Disruption
+  eixo:
+  - DETONACAO
+  wipe: true
+  finisher: true
+  nota: 'diz ''cada OUTRA criatura'': poupa o Vivi e converte o poder dele em dano em cada oponente. Varredura e fecho
+    no mesmo card. Repeticao com sauron e tannuk.'
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: Target creature you control deals damage equal to its power to each other creature and each opponent.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/lcc/220/chandras-ignition?utm_source=api
+  fetched: '2026-09-11'
+- nome: Cyclonic Rift
+  categoria:
+  - Mass Disruption
+  - Targeted Disruption
+  eixo: []
+  nota: 'GAME CHANGER (1o do deck; teto 3 no Bracket 3). Print Secret Lair com flavor name Hope''s Aero Magic. Overload
+    nao e wipe: e bounce global.'
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Return target nonland permanent you don''t control to its owner''s hand.
+
+    Overload {6}{U} (You may cast this spell for its overload cost. If you do, change "target" in its text to "each.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/rvr/40/cyclonic-rift?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mizzium Mortars
+  categoria:
+  - Mass Disruption
+  - Targeted Disruption
+  eixo: []
+  wipe: true
+  nota: 'overload da 4 em cada criatura que voce NAO controla: poupa o Vivi. Modo normal e remocao pontual de mv 2,
+    que dispara o Vivi.'
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Mizzium Mortars deals 4 damage to target creature you don''t control.
+
+    Overload {3}{R}{R}{R} (You may cast this spell for its overload cost. If you do, change "target" in its text to
+    "each.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/clb/803/mizzium-mortars?utm_source=api
+  fetched: '2026-09-11'
+- nome: Aetherize
+  categoria:
+  - Mass Disruption
+  eixo: []
+  nota: 'instantanea: devolve todos os atacantes para a mao. Antipanico contra alfa strike num deck sem bloqueador.
+    Nao e wipe.'
+  mv: 4.0
+  custo: '{3}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Return all attacking creatures to their owner's hand.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/151/aetherize?utm_source=api
+  fetched: '2026-09-11'
+- nome: Comet Storm
+  categoria:
+  - Plan Card
+  eixo:
+  - DETONACAO
+  finisher: true
+  nota: 'X em cada alvo escolhido, multikicker {1} por alvo extra. INSTANTANEA e ''choose any target'', entao acerta
+    jogador: conta no piso de 5 feiticos de X. Adiantada do bloco de Plan Cards a pedido do Felipe em 11/09.'
+  mv: 2.0
+  custo: '{X}{R}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'Multikicker {1} (You may pay an additional {1} any number of times as you cast this spell.)
+
+    Choose any target, then choose another target for each time this spell was kicked. Comet Storm deals X damage
+    to each of them.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmr/411/comet-storm?utm_source=api
+  fetched: '2026-09-11'
+- nome: Pongify
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  nota: 'mv 1: remocao incondicional que tambem dispara o Vivi. O 3/3 que o oponente ganha e o preco.'
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Destroy target creature. It can't be regenerated. Its controller creates a 3/3 green Ape creature token.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/160/pongify?utm_source=api
+  fetched: '2026-09-11'
+- nome: An Offer You Can't Refuse
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  nota: counter duro de nao-criatura por {U}. Repeticao com sauron.
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Counter target noncreature spell. Its controller creates two Treasure tokens. (They''re artifacts with
+    "{T}, Sacrifice this token: Add one mana of any color.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/160/an-offer-you-cant-refuse?utm_source=api
+  fetched: '2026-09-11'
+- nome: Flusterstorm
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  nota: 'storm faz as copias escalarem numa guerra de pilha. Eixo vazio de proposito: as copias nao multiplicam nem
+    o gatilho do Vivi nem o finisher, que e o que MULTIPLICADOR existe para fazer.'
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Counter target instant or sorcery spell unless its controller pays {1}.
+
+    Storm (When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets for
+    the copies.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ima/55/flusterstorm?utm_source=api
+  fetched: '2026-09-11'
+- nome: Spider-Sense
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  nota: a unica do pool que contra HABILIDADE DISPARADA. Web-slinging {U} devolvendo criatura tapada.
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Web-slinging {U} (You may cast this spell for {U} if you also return a tapped creature you control to its
+    owner''s hand.)
+
+    Counter target instant spell, sorcery spell, or triggered ability.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/46/spider-sense?utm_source=api
+  fetched: '2026-09-11'
+- nome: Arcane Denial
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  nota: contra qualquer coisa por {1}{U}; o oponente compra 2 e voce compra 1.
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Counter target spell. Its controller may draw up to two cards at the beginning of the next turn''s upkeep.
+
+    You draw a card at the beginning of the next turn''s upkeep.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/147/arcane-denial?utm_source=api
+  fetched: '2026-09-11'
+- nome: Bolt Bend
+  categoria:
+  - Targeted Disruption
+  eixo:
+  - BLINDAGEM
+  nota: 'custa {R} com criatura de poder 4+. Escolhida pelo Felipe em 11/09 no lugar do Deflecting Swat, para manter
+    o deck em 1 game changer. Risco conhecido: custa {3}{R} enquanto o Vivi ainda e pequeno, que e justamente quando
+    levam remocao nele.'
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'This spell costs {3} less to cast if you control a creature with power 4 or greater.
+
+    Change the target of target spell or ability with a single target.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/163/bolt-bend?utm_source=api
+  fetched: '2026-09-11'
+- nome: Return the Favor
+  categoria:
+  - Targeted Disruption
+  eixo:
+  - MULTIPLICADOR
+  - BLINDAGEM
+  nota: 'Spree: copia instantanea/feitico/habilidade E/OU redireciona alvo unico. Copia de feitico de X mantem o X.
+    Repeticao com cloud e tannuk.'
+  mv: 2.0
+  custo: '{R}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'Spree (Choose one or more additional costs.)
+
+    + {1} — Copy target instant spell, sorcery spell, activated ability, or triggered ability. You may choose new
+    targets for the copy.
+
+    + {1} — Change the target of target spell or ability with a single target.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otj/142/return-the-favor?utm_source=api
+  fetched: '2026-09-11'
+- nome: Imprisoned in the Moon
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  nota: a unica resposta PERMANENTE a comandante e planeswalker do pool; vira terreno, entao nao vai para a zona de
+    comando.
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Enchantment — Aura
+  oracle: 'Enchant creature, land, or planeswalker
+
+    Enchanted permanent is a colorless land with "{T}: Add {C}" and loses all other card types and abilities.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/inr/69/imprisoned-in-the-moon?utm_source=api
+  fetched: '2026-09-11'
+- nome: Lightning Bolt
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  nota: 3 em qualquer alvo, inclusive jogador. Print FCA com flavor name Thrum of the Vestige; existe tambem SLD Vivi's
+    Thunder Magic.
+  mv: 1.0
+  custo: '{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: Lightning Bolt deals 3 damage to any target.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/806/lightning-bolt?utm_source=api
+  fetched: '2026-09-11'
+- nome: Snap
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  nota: 'bounce que destrava 2 terrenos: magica de custo liquido zero que dispara o Vivi de graca.'
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Return target creature to its owner's hand. Untap up to two lands.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dmr/66/snap?utm_source=api
+  fetched: '2026-09-11'
+- nome: Gitaxian Probe
+  categoria:
+  - Plan Card
+  eixo:
+  - COMBUSTIVEL
+  nota: custo liquido ZERO mana (2 de vida). O cast mais barato do deck e ainda ve a mao do oponente.
+  mv: 1.0
+  custo: '{U/P}'
+  cores:
+  - U
+  tipo: Sorcery
+  oracle: '({U/P} can be paid with either {U} or 2 life.)
+
+    Look at target player''s hand.
+
+    Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/nph/35/gitaxian-probe?utm_source=api
+  fetched: '2026-09-11'
+- nome: Frantic Search
+  categoria:
+  - Plan Card
+  eixo:
+  - COMBUSTIVEL
+  nota: 'destrava 3 terrenos: custo liquido zero. Descarta 2, o que abastece o cemiterio para o RECAST. REPETICAO
+    ja aceita em repeticoes-ok.md.'
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Draw two cards, then discard two cards. Untap up to three lands.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/159/frantic-search?utm_source=api
+  fetched: '2026-09-11'
+- nome: Brainstorm
+  categoria:
+  - Plan Card
+  eixo:
+  - COMBUSTIVEL
+  nota: tres cartas de uma vez. O deck nao tem fetch/shuffle, entao o fundo da biblioteca fica travado por um turno.
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Draw three cards, then put two cards from your hand on top of your library in any order.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/155/brainstorm?utm_source=api
+  fetched: '2026-09-11'
+- nome: Ponder
+  categoria:
+  - Plan Card
+  eixo:
+  - COMBUSTIVEL
+  nota: o shuffle opcional cobre exatamente o ponto fraco do Brainstorm.
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Sorcery
+  oracle: 'Look at the top three cards of your library, then put them back in any order. You may shuffle.
+
+    Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/159/ponder?utm_source=api
+  fetched: '2026-09-11'
+- nome: Consider
+  categoria:
+  - Plan Card
+  eixo:
+  - COMBUSTIVEL
+  nota: instantanea. Surveil 1 escolhe o que vai para o cemiterio - abastece o RECAST sem ser RECAST.
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
+
+    Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/157/consider?utm_source=api
+  fetched: '2026-09-11'
+- nome: Flow State
+  categoria:
+  - Plan Card
+  eixo:
+  - COMBUSTIVEL
+  nota: pega DUAS cartas se houver instantanea e feitico no cemiterio, condicao que este deck garante cedo.
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Sorcery
+  oracle: Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom of
+    your library in any order. If there is an instant card and a sorcery card in your graveyard, instead put two of
+    them into your hand and the rest on the bottom of your library in any order.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/sos/49/flow-state?utm_source=api
+  fetched: '2026-09-11'
+- nome: Past in Flames
+  categoria:
+  - Plan Card
+  eixo:
+  - RECAST
+  nota: flashback no cemiterio INTEIRO por um turno, e flashback proprio {4}{R}. E a carta que transforma o turno
+    normal em turno de storm.
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Each instant and sorcery card in your graveyard gains flashback until end of turn. The flashback cost is
+    equal to its mana cost.
+
+    Flashback {4}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mm3/105/past-in-flames?utm_source=api
+  fetched: '2026-09-11'
+- nome: Snapcaster Mage
+  categoria:
+  - Plan Card
+  eixo:
+  - RECAST
+  nota: 'flash, mv 2, e WIZARD: Harmonic Prodigy dobra o gatilho dele e Riptide Laboratory o recompra por {1}{U}.'
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Creature — Human Wizard
+  oracle: 'Flash
+
+    When this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn.
+    The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback cost.
+    Then exile it.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/inr/478/snapcaster-mage?utm_source=api
+  fetched: '2026-09-11'
+- nome: Recoup
+  categoria:
+  - Plan Card
+  eixo:
+  - RECAST
+  nota: 'da flashback a um feitico E tem flashback proprio: duas conjuracoes por duas manas.'
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Target sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to
+    its mana cost. (Mana cost includes color.)
+
+    Flashback {3}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ddk/63/recoup?utm_source=api
+  fetched: '2026-09-11'
+- nome: Underworld Breach
+  categoria:
+  - Plan Card
+  eixo:
+  - RECAST
+  nota: 'GAME CHANGER (2o de 3 no Bracket 3). Escape custa o MANA COST da carta, entao ao contrario do Mizzix''s Mastery
+    ela RECUPERA feitico de X com X escolhido. Preco: exilar 3 outras cartas do cemiterio por conjuracao, e ela se
+    sacrifica no end step.'
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: 'Each nonland card in your graveyard has escape. The escape cost is equal to the card''s mana cost plus
+    exile three other cards from your graveyard. (You may cast cards from your graveyard for their escape cost.)
+
+    At the beginning of the end step, sacrifice this enchantment.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/thb/161/underworld-breach?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mizzix's Mastery
+  categoria:
+  - Plan Card
+  eixo:
+  - RECAST
+  nota: 'overload {5}{R}{R}{R} conjura o cemiterio inteiro. Cada copia E conjurada (ruling oficial), entao cada uma
+    da contador + ping + storm count no Vivi. Sequencia obrigatoria: resolver ANTES de ativar o {0} do Vivi. Nao recupera
+    feitico de X (X=0).'
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Exile target card that''s an instant or sorcery from your graveyard. For each card exiled this way, copy
+    it, and you may cast the copy without paying its mana cost. Exile Mizzix''s Mastery.
+
+    Overload {5}{R}{R}{R} (You may cast this spell for its overload cost. If you do, change "target" in its text to
+    "each.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/175/mizzixs-mastery?utm_source=api
+  fetched: '2026-09-11'
+- nome: Crackle with Power
+  categoria:
+  - Plan Card
+  eixo:
+  - DETONACAO
+  finisher: true
+  nota: 5X de dano a cada um de ate X alvos, e o numero de alvos E o X. X=3 por 11 manas mata tres oponentes em 15.
+    E a wincon primaria.
+  mv: 2.0
+  custo: '{X}{X}{X}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: Crackle with Power deals five times X damage to each of up to X targets.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/stx/95/crackle-with-power?utm_source=api
+  fetched: '2026-09-11'
+- nome: Jaya's Immolating Inferno
+  categoria:
+  - Plan Card
+  eixo:
+  - DETONACAO
+  finisher: true
+  nota: 'redundancia funcional do Crackle. LEGENDARY SORCERY: exige criatura lendaria em campo, e a lendaria do deck
+    e o proprio Vivi - se ele morre, ela fica inconjuravel.'
+  mv: 2.0
+  custo: '{X}{R}{R}'
+  cores:
+  - R
+  tipo: Legendary Sorcery
+  oracle: '(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)
+
+    Jaya''s Immolating Inferno deals X damage to each of up to three targets.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmr/415/jayas-immolating-inferno?utm_source=api
+  fetched: '2026-09-11'
+- nome: Electrodominance
+  categoria:
+  - Plan Card
+  eixo:
+  - DETONACAO
+  - COMBUSTIVEL
+  nota: 'INSTANTANEA. X num alvo e ainda conjura de graca uma magica de mv <= X da mao: dois casts, dois gatilhos
+    do Vivi.'
+  mv: 2.0
+  custo: '{X}{R}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: Electrodominance deals X damage to any target. You may cast a spell with mana value X or less from your
+    hand without paying its mana cost.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/212/electrodominance?utm_source=api
+  fetched: '2026-09-11'
+- nome: Banefire
+  categoria:
+  - Plan Card
+  eixo:
+  - DETONACAO
+  finisher: true
+  nota: com X>=5 nao pode ser contraespelada nem prevenida. E o seguro do deck, cuja vitoria inteira depende de UMA
+    magica resolver.
+  mv: 1.0
+  custo: '{X}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Banefire deals X damage to any target.
+
+    If X is 5 or more, this spell can''t be countered and the damage can''t be prevented.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/m19/130/banefire?utm_source=api
+  fetched: '2026-09-11'
+- nome: Electro, Assaulting Battery
+  categoria:
+  - Ramp
+  eixo: []
+  nota: permanente que adiciona {R} a CADA instantanea/feitico conjurado, mesma forma do Birgi. E a mana vermelha
+    nao esvazia entre fases, o que casa com o saque unico do Vivi.
+  mv: 3.0
+  custo: '{1}{R}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Human Villain
+  oracle: 'Flying
+
+    You don''t lose unspent red mana as steps and phases end.
+
+    Whenever you cast an instant or sorcery spell, add {R}.
+
+    When Electro leaves the battlefield, you may pay {X}. When you do, he deals X damage to target player.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/76/electro-assaulting-battery?utm_source=api
+  fetched: '2026-09-11'
+- nome: Storm-Kiln Artist
+  categoria:
+  - Ramp
+  eixo: []
+  nota: Treasure por cast OU COPIA - le o pacote MULTIPLICADOR inteiro. Treasure e mana de uso unico, mas o permanente
+    e que gera, entao conta como Ramp pela mesma regra do Electro.
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Creature — Dwarf Shaman
+  oracle: 'This creature gets +1/+0 for each artifact you control.
+
+    Magecraft — Whenever you cast or copy an instant or sorcery spell, create a Treasure token. (It''s an artifact
+    with "{T}, Sacrifice this token: Add one mana of any color.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/255/storm-kiln-artist?utm_source=api
+  fetched: '2026-09-11'
+- nome: Ashling, Flame Dancer
+  categoria:
+  - Plan Card
+  eixo:
+  - DETONACAO
+  nota: 2o magecraft do turno = 2 de dano em cada oponente e nas criaturas deles; 3o = {R}{R}{R}{R}. Mana vermelha
+    nao esvazia entre fases. A mana e condicional, por isso nao e Ramp.
+  mv: 4.0
+  custo: '{2}{R}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Elemental Shaman
+  oracle: 'You don''t lose unspent red mana as steps and phases end.
+
+    Magecraft — Whenever you cast or copy an instant or sorcery spell, discard a card, then draw a card. If this is
+    the second time this ability has resolved this turn, Ashling deals 2 damage to each opponent and each creature
+    they control. If it''s the third time, add {R}{R}{R}{R}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mh3/115/ashling-flame-dancer?utm_source=api
+  fetched: '2026-09-11'
+- nome: Harmonic Prodigy
+  categoria:
+  - Plan Card
+  eixo:
+  - MULTIPLICADOR
+  nota: 'Vivi e Wizard: dobra o gatilho dele em TODA magica nao-criatura, inclusive artefato e encantamento. Dois
+    contadores e dois pings por cast. A carta mais forte do eixo.'
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Creature — Human Wizard
+  oracle: 'Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+
+    If a triggered ability of a Shaman or another Wizard you control triggers, that ability triggers an additional
+    time.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/123/harmonic-prodigy?utm_source=api
+  fetched: '2026-09-11'
+- nome: Wizard's Staff
+  categoria:
+  - Plan Card
+  eixo:
+  - MULTIPLICADOR
+  nota: mesmo alcance do Harmonic Prodigy via equip Wizard {1}, e por ser artefato sobrevive a wipe de criatura.
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature has prowess. (Whenever its controller casts a noncreature spell, that creature gets +1/+1
+    until end of turn.)
+
+    If a triggered ability of equipped creature triggers, that ability triggers an additional time.
+
+    Equip Wizard {1}
+
+    Equip {3}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/59/wizards-staff?utm_source=api
+  fetched: '2026-09-11'
+- nome: Veyran, Voice of Duality
+  categoria:
+  - Plan Card
+  eixo:
+  - MULTIPLICADOR
+  nota: dobra o gatilho do Vivi SO quando a magica e instantanea ou feitico - nao pega artefato nem encantamento.
+    Confirmado no oracle em 10/09.
+  mv: 3.0
+  custo: '{1}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Creature — Efreet Wizard
+  oracle: 'Magecraft — Whenever you cast or copy an instant or sorcery spell, Veyran gets +1/+1 until end of turn.
+
+    If you casting or copying an instant or sorcery spell causes a triggered ability of a permanent you control to
+    trigger, that ability triggers an additional time.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/337/veyran-voice-of-duality?utm_source=api
+  fetched: '2026-09-11'
+- nome: Repeated Reverberation
+  categoria:
+  - Plan Card
+  eixo:
+  - MULTIPLICADOR
+  nota: 'copia DUAS vezes: original + 2 copias = 3 instancias, uma por oponente. Copia de feitico de X mantem o X,
+    entao transforma Banefire em wincon de mesa. Achado do Felipe em 11/09.'
+  mv: 4.0
+  custo: '{2}{R}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: When you next cast an instant spell, cast a sorcery spell, or activate a loyalty ability this turn, copy
+    that spell or ability twice. You may choose new targets for the copies.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/879/repeated-reverberation?utm_source=api
+  fetched: '2026-09-11'
+- nome: Narset's Reversal
+  categoria:
+  - Plan Card
+  eixo:
+  - MULTIPLICADOR
+  nota: 'copia E devolve a original para a mao: usada no proprio Crackle, voce joga ele em dois turnos. Tambem serve
+    de remocao roubando a magica do oponente, mas nao reivindico Targeted Disruption para poupar orcamento de double-duty.'
+  mv: 2.0
+  custo: '{U}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Copy target instant or sorcery spell, then return it to its owner's hand. You may choose new targets for
+    the copy.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/92/narsets-reversal?utm_source=api
+  fetched: '2026-09-11'
+- nome: Thousand-Year Storm
+  categoria:
+  - Plan Card
+  eixo:
+  - MULTIPLICADOR
+  nota: 'a musa que o Felipe trouxe. Copia por contagem de storm, mas as copias NAO sao conjuradas: nao alimentam
+    o Vivi nem sobem o storm count. Multiplica o finisher, nao o motor.'
+  mv: 6.0
+  custo: '{4}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Enchantment
+  oracle: Whenever you cast an instant or sorcery spell, copy it for each other instant and sorcery spell you've cast
+    before it this turn. You may choose new targets for the copies.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/248/thousand-year-storm?utm_source=api
+  fetched: '2026-09-11'
+- nome: Prismari, the Inspiration
+  categoria:
+  - Plan Card
+  eixo:
+  - MULTIPLICADOR
+  nota: storm em toda instantanea e feitico. mv 7 contra turno-alvo 7 - o topo de curva do deck.
+  mv: 7.0
+  custo: '{5}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Creature — Elder Dragon
+  oracle: 'Flying
+
+    Ward—Pay 5 life.
+
+    Instant and sorcery spells you cast have storm. (Whenever you cast an instant or sorcery spell, copy it for each
+    spell cast before it this turn. You may choose new targets for the copies.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/sos/212/prismari-the-inspiration?utm_source=api
+  fetched: '2026-09-11'
+- nome: Slip Out the Back
+  categoria:
+  - Plan Card
+  eixo:
+  - BLINDAGEM
+  nota: phase out por {U} E poe um contador +1/+1 PERMANENTE no Vivi - protecao que tambem e mana para sempre.
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Put a +1/+1 counter on target creature. It phases out. (Treat it and anything attached to it as though they
+    don't exist until its controller's next turn.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/clu/99/slip-out-the-back?utm_source=api
+  fetched: '2026-09-11'
+- nome: Hexing Squelcher
+  categoria:
+  - Plan Card
+  eixo:
+  - BLINDAGEM
+  nota: '''suas magicas nao podem ser contraespeladas'' E da Ward-pague 2 vidas ao Vivi. Duas camadas num card so.'
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Creature — Goblin Sorcerer
+  oracle: 'This spell can''t be countered.
+
+    Ward—Pay 2 life.
+
+    Spells you control can''t be countered.
+
+    Other creatures you control have "Ward—Pay 2 life."'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ecl/145/hexing-squelcher?utm_source=api
+  fetched: '2026-09-11'
+- nome: Magic Damper
+  categoria:
+  - Plan Card
+  eixo:
+  - BLINDAGEM
+  nota: +1/+1 ate o fim do turno, hexproof e destrava. Print de Final Fantasy.
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: Target creature you control gets +1/+1 and gains hexproof until end of turn. Untap it.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/61/magic-damper?utm_source=api
+  fetched: '2026-09-11'
+- nome: Swiftfoot Boots
+  categoria:
+  - Plan Card
+  eixo:
+  - BLINDAGEM
+  nota: hexproof permanente com equip {1}; por ser artefato sobrevive a wipe de criatura. Repeticao com splinter e
+    yshtola.
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature has hexproof and haste. (It can''t be the target of spells or abilities your opponents
+    control. It can attack and {T} no matter when it came under your control.)
+
+    Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/77/swiftfoot-boots?utm_source=api
+  fetched: '2026-09-11'
+- nome: Expressive Iteration
+  categoria:
+  - Card Advantage
+  eixo:
+  - COMBUSTIVEL
+  nota: duas cartas por duas manas. A carta exilada some se voce nao jogar no turno.
+  mv: 2.0
+  custo: '{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Sorcery
+  oracle: Look at the top three cards of your library. Put one of them into your hand, put one of them on the bottom
+    of your library, and exile one of them. You may play the exiled card this turn.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/183/expressive-iteration?utm_source=api
+  fetched: '2026-09-11'
+- nome: Preordain
+  categoria:
+  - Plan Card
+  eixo:
+  - COMBUSTIVEL
+  nota: 'scry 2 e compra: a selecao mais funda por {U}.'
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Sorcery
+  oracle: Scry 2, then draw a card. (To scry 2, look at the top two cards of your library, then put any number of
+    them on the bottom and the rest on top in any order.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/161/preordain?utm_source=api
+  fetched: '2026-09-11'
+- nome: Opt
+  categoria:
+  - Plan Card
+  eixo:
+  - COMBUSTIVEL
+  nota: instantanea, entao cabe no turno do oponente sem perder o gatilho do Vivi.
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Scry 1. (Look at the top card of your library. You may put that card on the bottom.)
+
+    Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/158/opt?utm_source=api
+  fetched: '2026-09-11'
+- nome: Island
+  categoria: &id001
+  - Land
+  eixo: &id002 []
+  mv: 0.0
+  custo: ''
+  cores: &id003
+  - U
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-09-11'
+- nome: Island
+  categoria: *id001
+  eixo: *id002
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-09-11'
+- nome: Island
+  categoria: *id001
+  eixo: *id002
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-09-11'
+- nome: Island
+  categoria: *id001
+  eixo: *id002
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-09-11'
+- nome: Island
+  categoria: *id001
+  eixo: *id002
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-09-11'
+- nome: Island
+  categoria: *id001
+  eixo: *id002
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-09-11'
+- nome: Island
+  categoria: *id001
+  eixo: *id002
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-09-11'
+- nome: Island
+  categoria: *id001
+  eixo: *id002
+  mv: 0.0
+  custo: ''
+  cores: *id003
+  tipo: Basic Land — Island
+  oracle: '({T}: Add {U}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mountain
+  categoria: &id004
+  - Land
+  eixo: &id005 []
+  mv: 0.0
+  custo: ''
+  cores: &id006
+  - R
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mountain
+  categoria: *id004
+  eixo: *id005
+  mv: 0.0
+  custo: ''
+  cores: *id006
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mountain
+  categoria: *id004
+  eixo: *id005
+  mv: 0.0
+  custo: ''
+  cores: *id006
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mountain
+  categoria: *id004
+  eixo: *id005
+  mv: 0.0
+  custo: ''
+  cores: *id006
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mountain
+  categoria: *id004
+  eixo: *id005
+  mv: 0.0
+  custo: ''
+  cores: *id006
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mountain
+  categoria: *id004
+  eixo: *id005
+  mv: 0.0
+  custo: ''
+  cores: *id006
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mountain
+  categoria: *id004
+  eixo: *id005
+  mv: 0.0
+  custo: ''
+  cores: *id006
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mountain
+  categoria: *id004
+  eixo: *id005
+  mv: 0.0
+  custo: ''
+  cores: *id006
+  tipo: Basic Land — Mountain
+  oracle: '({T}: Add {R}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
+  fetched: '2026-09-11'
+descartadas:
+- nome: Sleight of Hand
+  motivo: nao compra liquido, nao enche cemiterio e nao e instantanea. Cortada pelo proprio Felipe apesar da copia
+    fisica.
+  data: '2026-09-11'
+- nome: Chemister's Insight
+  motivo: comprar 2 por 4 manas, mesmo com jump-start, era o pior card advantage da lista.
+  data: '2026-09-11'
+- nome: Finale of Promise
+  motivo: recupera so duas magicas e com X=0. RECAST estava em 8/8, entao era a mais dispensavel do eixo.
+  data: '2026-09-11'
+- nome: Combat Tutorial
+  motivo: comprar 2 por 3 manas em velocidade de feitico e abaixo da taxa; era a peca mais fraca do COMBUSTIVEL.
+  data: '2026-09-11'
+- nome: Goblin Electromancer
+  motivo: orfa da morte do eixo IGNICAO, e Case of the Ransacked Lab faz o mesmo desconto num encantamento, que nao
+    morre para wipe de criatura.
+  data: '2026-09-11'
+- nome: Astrologian's Planisphere
+  motivo: 'orfa da morte do eixo IGNICAO. Custa {1}{U} para entrar e mais {2} de equip para sair do token Hero e ir
+    ao Vivi: quatro manas antes de fazer qualquer coisa.'
+  data: '2026-09-11'
+- nome: Reliquary Tower
+  motivo: Terceira carta de "sem mao maxima" do deck, junto com Thought Vessel e Sea Gate Restoration, e incolor num
+    deck que precisa de {U}{U}{U}{R}{R}{R} para o Parun. Slot devolvido a fixacao.
+  data: '2026-09-11'
+- nome: Curiosity
+  motivo: Combo com Niv-Mizzet, Parun por 7 manas (mv 1 + mv 6), o mais barato dos tres. Cortada pelo Felipe para
+    manter o combo do deck no late game.
+  data: '2026-09-10'
+- nome: Tandem Lookout
+  motivo: 'Cortada pelo Felipe em 10/09 por leitura de Bracket. Registro do fato: Tandem Lookout e Ophidian Eye sao
+    ambas mv 3 e formam o mesmo combo com o Parun por 9 manas; a unica assimetria e que Ophidian Eye tem flash. A
+    decisao foi mantida mesmo apos o esclarecimento.'
+  data: '2026-09-10'
+- nome: Uncover the Moon-Letters
+  motivo: Compra X onde X e a mana gasta, e descarta 2. Com 40 cartas em mv 1-2 o caso normal e comprar 1 e descartar
+    2. Carta de deck de mana grande; este deck gasta mana grande uma vez por turno.
+  data: '2026-09-10'
