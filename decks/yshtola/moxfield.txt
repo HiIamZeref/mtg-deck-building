@@ -2,9 +2,9 @@ Commander
 1 Y'shtola, Night's Blessed
 
 Deck
+1 Absorb
 1 Alisaie Leveilleur
 1 Alphinaud Leveilleur
-1 Amazing Acrobatics
 1 Arcane Sanctum
 1 Arcane Signet
 1 Archmage Emeritus
@@ -12,6 +12,7 @@ Deck
 1 Avatar's Wrath
 1 Baleful Strix
 1 Bender's Waterskin
+1 Bloodletter of Aclazotz
 1 Bolas's Citadel
 1 Chameleon, Master of Disguise
 1 Choked Estuary
@@ -19,15 +20,14 @@ Deck
 1 Collective Restraint
 1 Command Tower
 1 Contaminated Aquifer
-1 Cornered by Black Mages
+1 Cryptic Command
+1 Curiosity
 1 Darkwater Catacombs
 1 Debt to the Deathless
 1 Decanter of Endless Water
 1 Desolate Mire
-1 Dig Through Time
 1 Disallow
 1 Drowned Catacomb
-1 Eel Umbra
 1 Emet-Selch of the Third Seat
 1 Enduring Tenacity
 1 Exotic Orchard
@@ -35,7 +35,6 @@ Deck
 1 Fellwar Stone
 1 Fetid Heath
 1 Final Judgment
-1 Frantic Search
 1 Ghostly Prison
 1 Glacial Fortress
 1 Glamdring, Foe-hammer // Gleam of Death
@@ -55,6 +54,7 @@ Deck
 1 Multiversal Recruitment
 1 Mystic Remora
 1 Norn's Annex
+1 Notion Thief
 1 Painful Quandary
 1 Path of Ancestry
 1 Plains
@@ -68,11 +68,11 @@ Deck
 1 Queza, Augur of Agonies
 1 Relic of Legends
 1 Reliquary Tower
+1 Render Silent
 1 Rite of Replication
 1 Sakashima of a Thousand Faces
 1 Sanguine Bond
 1 Scavenger Grounds
-1 Selfless Savior
 1 Shineshadow Snarl
 1 Skycloud Expanse
 1 Snuff Out
@@ -87,7 +87,6 @@ Deck
 1 Swamp
 1 Swamp
 1 Swamp
-1 Swiftfoot Boots
 1 Swords to Plowshares
 1 Syphon Mind
 1 Talisman of Dominance
@@ -96,11 +95,9 @@ Deck
 1 The Wind Crystal
 1 Thought Vessel
 1 Underground River
+1 Utter End
 1 Valeria Richards, Precocious
 1 Vindicate
 1 Vito, Thorn of the Dusk Rose
 1 Void Rend
 1 Watery Grave
-
-Considering
-1 Bloodletter of Aclazotz

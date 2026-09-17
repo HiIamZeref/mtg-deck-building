@@ -4,7 +4,7 @@ commander: Y'shtola, Night's Blessed
 bracket_alvo: 3
 turno_alvo: 8
 musa: musa.md
-atualizado: '2026-09-08'
+atualizado: '2026-09-17'
 eixos:
 - id: Multiplicacao de Pingue
   papel: enhancer
@@ -22,12 +22,7 @@ eixos:
 - id: Cost Reducer
   papel: enabler
   janela: late
-  query: id<=wub f:commander (o:"spells you cast cost" or o:"second spell you cast each turn" or o:"untap
-    up to three lands")
-- id: Protecao
-  papel: enabler
-  janela: late
-  query: id<=wub f:commander (o:"hexproof" or o:"indestructible" or o:"protection") cmc<=3
+  query: id<=wub f:commander (o:"spells you cast cost" or o:"second spell you cast each turn")
 cards:
 - nome: Y'shtola, Night's Blessed
   categoria:
@@ -97,26 +92,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/fic/33/alphinaud-leveilleur?utm_source=api
-  fetched: '2026-08-11'
-- nome: Amazing Acrobatics
-  eixo: null
-  categoria:
-  - Targeted Disruption
-  mv: 3.0
-  custo: '{1}{U}{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: 'Choose one or both —
-
-    • Counter target spell.
-
-    • Tap one or two target creatures.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/spm/25/amazing-acrobatics?utm_source=api
   fetched: '2026-08-11'
 - nome: Arcane Sanctum
   eixo: null
@@ -285,27 +260,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/tdc/353/contaminated-aquifer?utm_source=api
   fetched: '2026-08-11'
-- nome: Cornered by Black Mages
-  eixo:
-  - Multiplicacao de Pingue
-  categoria:
-  - Plan Card
-  - Targeted Disruption
-  mv: 3.0
-  custo: '{1}{B}{B}'
-  cores:
-  - B
-  tipo: Sorcery
-  oracle: 'Target opponent sacrifices a creature of their choice.
-
-    Create a 0/1 black Wizard creature token with "Whenever you cast a noncreature spell, this token deals
-    1 damage to each opponent."'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/93/cornered-by-black-mages?utm_source=api
-  fetched: '2026-08-11'
 - nome: Darkwater Catacombs
   eixo: null
   categoria:
@@ -376,25 +330,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/soc/367/desolate-mire?utm_source=api
   fetched: '2026-08-11'
-- nome: Dig Through Time
-  eixo: null
-  categoria:
-  - Card Advantage
-  mv: 8.0
-  custo: '{6}{U}{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: 'Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)
-
-    Look at the top seven cards of your library. Put two of them into your hand and the rest on the bottom
-    of your library in any order.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/195/dig-through-time?utm_source=api
-  fetched: '2026-08-11'
 - nome: Disallow
   eixo: null
   categoria:
@@ -429,30 +364,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/msc/239/drowned-catacomb?utm_source=api
-  fetched: '2026-08-11'
-- nome: Eel Umbra
-  eixo:
-  - Protecao
-  categoria:
-  - Plan Card
-  mv: 2.0
-  custo: '{1}{U}'
-  cores:
-  - U
-  tipo: Enchantment — Aura
-  oracle: 'Flash (You may cast this spell any time you could cast an instant.)
-
-    Enchant creature
-
-    Enchanted creature gets +1/+1.
-
-    Umbra armor (If enchanted creature would be destroyed, instead remove all damage from it and destroy
-    this Aura.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/2x2/48/eel-umbra?utm_source=api
   fetched: '2026-08-11'
 - nome: Enduring Tenacity
   eixo:
@@ -543,23 +454,6 @@ cards:
   scryfall_uri: https://scryfall.com/card/bok/4/final-judgment?utm_source=api
   fetched: '2026-08-11'
   wipe: true
-- nome: Frantic Search
-  eixo:
-  - Cost Reducer
-  categoria:
-  - Plan Card
-  mv: 3.0
-  custo: '{2}{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Draw two cards, then discard two cards. Untap up to three lands.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tle/159/frantic-search?utm_source=api
-  fetched: '2026-08-11'
 - nome: Ghostly Prison
   eixo:
   - Prisao e Taxa
@@ -1047,24 +941,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/soc/398/reliquary-tower?utm_source=api
   fetched: '2026-08-11'
-- nome: Selfless Savior
-  eixo:
-  - Protecao
-  categoria:
-  - Plan Card
-  mv: 1.0
-  custo: '{W}'
-  cores:
-  - W
-  tipo: Creature — Dog
-  oracle: 'Sacrifice this creature: Another target creature you control gains indestructible until end
-    of turn. (Damage and effects that say "destroy" don''t destroy it.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/m21/36/selfless-savior?utm_source=api
-  fetched: '2026-08-11'
 - nome: Shineshadow Snarl
   eixo: null
   categoria:
@@ -1252,25 +1128,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/trk/321/swamp?utm_source=api
-  fetched: '2026-08-11'
-- nome: Swiftfoot Boots
-  eixo:
-  - Protecao
-  categoria:
-  - Plan Card
-  mv: 2.0
-  custo: '{2}'
-  cores: []
-  tipo: Artifact — Equipment
-  oracle: 'Equipped creature has hexproof and haste. (It can''t be the target of spells or abilities your
-    opponents control. It can attack and {T} no matter when it came under your control.)
-
-    Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mbc/77/swiftfoot-boots?utm_source=api
   fetched: '2026-08-11'
 - nome: Swords to Plowshares
   eixo: null
@@ -1898,6 +1755,139 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/fin/43/the-wind-crystal?utm_source=api
   fetched: '2026-09-08'
+- nome: Bloodletter of Aclazotz
+  eixo:
+  - Vida -> Dreno
+  categoria:
+  - Plan Card
+  mv: 4.0
+  custo: '{1}{B}{B}{B}'
+  cores:
+  - B
+  tipo: Creature — Vampire Demon
+  oracle: 'Flying
+
+    If an opponent would lose life during your turn, they lose twice that much life instead. (Damage causes
+    loss of life.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/lci/92/bloodletter-of-aclazotz?utm_source=api
+  fetched: '2026-09-16'
+- nome: Curiosity
+  eixo: null
+  categoria:
+  - Card Advantage
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Enchantment — Aura
+  oracle: 'Enchant creature
+
+    Whenever enchanted creature deals damage to an opponent, you may draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/jmp/147/curiosity?utm_source=api
+  fetched: '2026-09-16'
+- nome: Notion Thief
+  eixo: null
+  categoria:
+  - Card Advantage
+  mv: 4.0
+  custo: '{2}{U}{B}'
+  cores:
+  - B
+  - U
+  tipo: Creature — Human Rogue
+  oracle: 'Flash
+
+    If an opponent would draw a card except the first one they draw in each of their draw steps, instead
+    that player skips that draw and you draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/znc/96/notion-thief?utm_source=api
+  fetched: '2026-09-16'
+- nome: Absorb
+  eixo: null
+  categoria:
+  - Targeted Disruption
+  mv: 3.0
+  custo: '{W}{U}{U}'
+  cores:
+  - U
+  - W
+  tipo: Instant
+  oracle: Counter target spell. You gain 3 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dmr/186/absorb?utm_source=api
+  fetched: '2026-09-17'
+- nome: Utter End
+  eixo: null
+  categoria:
+  - Targeted Disruption
+  mv: 4.0
+  custo: '{2}{W}{B}'
+  cores:
+  - B
+  - W
+  tipo: Instant
+  oracle: Exile target nonland permanent.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/91/utter-end?utm_source=api
+  fetched: '2026-09-17'
+- nome: Cryptic Command
+  eixo: null
+  categoria:
+  - Targeted Disruption
+  mv: 4.0
+  custo: '{1}{U}{U}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Choose two —
+
+    • Counter target spell.
+
+    • Return target permanent to its owner''s hand.
+
+    • Tap all creatures your opponents control.
+
+    • Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ima/48/cryptic-command?utm_source=api
+  fetched: '2026-09-17'
+- nome: Render Silent
+  eixo: null
+  categoria:
+  - Targeted Disruption
+  mv: 3.0
+  custo: '{W}{U}{U}'
+  cores:
+  - U
+  - W
+  tipo: Instant
+  oracle: Counter target spell. Its controller can't cast spells this turn.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dgm/96/render-silent?utm_source=api
+  fetched: '2026-09-17'
 descartadas:
 - nome: Authority of the Consuls
   motivo: MV 1 nao liga a comandante; o mais fraco do pacote de prisao
@@ -1925,9 +1915,6 @@ descartadas:
   data: '2026-08-12'
 - nome: Torment of Hailfire
   motivo: terceiro X-finisher redundante com Debt to the Deathless e Exsanguinate
-  data: '2026-08-12'
-- nome: Curiosity
-  motivo: ja usada no deck do Vivi (Principio 7); funcao preservada por Helm of the Ghastlord
   data: '2026-08-12'
 - nome: Ophidian Eye
   motivo: ja usada no deck do Vivi (Principio 7); mesma funcao de Curiosity
@@ -1964,20 +1951,34 @@ descartadas:
   motivo: o token e condicionado a 'cast from your hand' — o Rebound conjura do exilio e NAO cria o segundo
     token (correcao de leitura minha); e cortar a alternativa (Cornered by Black Mages) levaria Targeted
     Disruption de 9 para 8/12
-considerando:
-- nome: Bloodletter of Aclazotz
-  custo: '{1}{B}{B}{B}'
-  mv: 4.0
-  oracle: 'Flying
-
-    If an opponent would lose life during your turn, they lose twice that much life instead. (Damage causes
-    loss of life.)'
-  eixo_alvo:
-  - Vida -> Dreno
-  motivo: 'resolve o furo do alvo unico de Vito/Sanguine/Enduring por outra via: dobra a perda de vida
-    de CADA oponente no seu turno. Y''shtola passa a pingar 4; com 6 copias, 24 por feitico. Custos: so
-    no seu turno, e criatura (conjura-la nao liga a comandante) com {B}{B}{B} numa base tricolor.'
-  data: '2026-09-08'
+- nome: Eel Umbra
+  motivo: eixo Protecao extinto (3/6, Armadilha das 4 copias); resiliencia do deck passa a ser a redundancia
+    de copias da Y'shtola
+  data: '2026-09-16'
+- nome: Selfless Savior
+  motivo: eixo Protecao extinto (3/6, Armadilha das 4 copias); resiliencia do deck passa a ser a redundancia
+    de copias da Y'shtola
+  data: '2026-09-16'
+- nome: Swiftfoot Boots
+  motivo: eixo Protecao extinto (3/6, Armadilha das 4 copias); tambem repetia em 3 decks (splinter, vivi,
+    yshtola)
+  data: '2026-09-16'
+- nome: Frantic Search
+  motivo: rotulada Cost Reducer so pela query ('untap up to three lands'); e looting, nao reduz custo
+    nem da CA; repetia com Vivi e Sauron. Slot virou counter (Absorb) — deck tinha so 2
+  data: '2026-09-17'
+- nome: Cornered by Black Mages
+  motivo: 'edict de escolha do oponente raramente tira a ameaca real; slot virou remocao flexivel (Utter
+    End). Custo: -1 token pinger (Multiplicacao de Pingue 10 -> 9)'
+  data: '2026-09-17'
+- nome: Amazing Acrobatics
+  motivo: 'upgrade direto para Cryptic Command: mesmo counter duro, e o modo de virar criaturas vira "todas
+    as dos oponentes" + opcao de comprar ou bouncear. Carta fisica do Felipe; troca pedida por ele'
+  data: '2026-09-17'
+- nome: Dig Through Time
+  motivo: Delve disputa o cemiterio com Emet-Selch (que reconjura instants/sorceries de la) e o deck perdeu
+    o Frantic Search; CA estava em 13/12 — slot virou o 4o counter (Render Silent)
+  data: '2026-09-17'
 color_identity:
 - W
 - U

@@ -428,3 +428,129 @@ Prisão e Taxa 7/8 · Proteção 3/6.
 `calibracao` deixada **em aberto por decisão do Felipe** — nenhum alvo declarado
 nesta sessão. Os desvios seguem sendo cobrados pelo validador até ele jogar e
 poder usar o gatilho `empirico` com detalhe real de mesa.
+
+---
+
+## Sessão 2026-09-16 — três entradas do Felipe e fim do eixo de Proteção
+
+**Contexto.** O Felipe trouxe três cartas para entrar (Bloodletter of Aclazotz,
+Curiosity, Notion Thief) e uma lista de seis para revisar (Amazing Acrobatics,
+Cornered by Black Mages, Eel Umbra, Frantic Search, Selfless Savior, Swiftfoot
+Boots).
+
+### Entradas (escolha do Felipe, oracle e rulings verificados)
+
+- **Bloodletter of Aclazotz** {1}{B}{B}{B} → `Plan Card`, eixo `Vida -> Dreno`.
+  Sai de `considerando`. Resolve o furo registrado em 09-08 (os três
+  multiplicadores do eixo drenam **um** oponente): dobra a perda de vida de
+  **cada** oponente no seu turno. Y'shtola passa a tirar 4; Debt to the Deathless
+  tira 4X. Ruling: não altera o dano causado, só a vida perdida. Custos: só no
+  seu turno; criatura (não liga a comandante); {B}{B}{B}.
+- **Curiosity** {U} → `Card Advantage`. Sai de `descartadas`: o motivo
+  (Princípio 7, repetia com o Vivi) deixou de existir — o Felipe a tirou do
+  Vivi. Ruling: compra uma carta **cada vez** que a criatura causa dano a um
+  oponente → o gatilho da Y'shtola compra 3 por feitiço MV ≥ 3 numa mesa de 4.
+- **Notion Thief** {2}{U}{B} → `Card Advantage`. **Game changer** — o deck passa
+  a 2 de 3 (Bolas's Citadel + Notion Thief), segue Bracket 3. A restrição antiga
+  "sem game changers absurdos" foi relaxada pelo Felipe para esta carta. Repete
+  com o Sauron (Princípio 7) — aceito, sem substituto equivalente.
+
+### Eixo PROTECAO morto (opção A, escolhida pelo Felipe)
+
+3/6 desde a revisão 1, nunca reforçado: Armadilha das 4 cópias. Saem **Eel
+Umbra, Selfless Savior e Swiftfoot Boots** (esta também repetia em 3 decks).
+A resiliência passa a ser a redundância de cópias. Custo assumido: Curiosity e
+Helm of the Ghastlord ficam expostas a remoção pontual na Y'shtola.
+
+Alternativas rejeitadas: manter só Swiftfoot Boots fora de eixo (B); manter o
+eixo e cortar Frantic Search + Cornered + Amazing Acrobatics (C — derrubaria
+Targeted Disruption de 9 para 7/12).
+
+### Frantic Search — diagnóstico do rótulo
+
+Entrou no eixo `Cost Reducer` porque a query do eixo inclui literalmente
+*"untap up to three lands"*: MV 3 que devolve 3 terrenos = gatilho **grátis** da
+Y'shtola + segunda mágica para Alphinaud/Alisaie. O Felipe discorda dos dois
+rótulos, com razão: não reduz custo de nada e é looting (Velocity), não CA.
+Também repete com Vivi e Sauron. **Corte acordado**; o substituto é a próxima
+decisão, e a prioridade é Targeted Disruption (9/12).
+
+### Estado após as trocas
+
+Land 37 · Ramp 10 · CA 13 · TD 9 (principal 8) · MD 9 (principal 3) ·
+Plan Card 28 · double-duty 8/8. Eixos: Multiplicação de Pingue 10/8 ·
+Vida→Dreno 10/8 · Cost Reducer 6/6 · Prisão e Taxa 7/8. 2 game changers.
+
+### Revisão das Targeted Disruption (2026-09-17)
+
+Retrato antes da troca: **9 TD = 2 counters + 7 remoções** (uma delas, Cornered
+by Black Mages, só como categoria secundária).
+
+- Counters: Disallow, Amazing Acrobatics.
+- Remoção: Swords to Plowshares, Snuff Out, Void Rend, Stroke of Midnight,
+  Vindicate, Imprisoned in the Moon, Cornered by Black Mages.
+
+Leitura: a remoção está sólida (4 instantâneas, 3 respondem a artefato ou
+encantamento, 8 das 9 cartas ligam a comandante). **Cornered é a remoção mais
+fraca**: é sacrifício e o oponente escolhe, então raramente tira a ameaça real.
+O lado fraco são os counters. Sem o eixo de Proteção, segurar um counter virou
+a única forma de proteger a Y'shtola quando ela carrega Curiosity ou Helm.
+
+### Frantic Search → Absorb (escolha do Felipe)
+
+**Absorb** {W}{U}{U} → `Targeted Disruption`. Counter duro, MV 3 (liga a
+comandante), e os 3 de vida ganhos alimentam Vito, Sanguine Bond, Enduring
+Tenacity e The Wind Crystal. O deck passa a **3 counters + 7 remoções**.
+
+Consequência registrada: **Cost Reducer cai de 6 para 5/6**. Frantic Search
+contava no eixo só por causa da query; na leitura do Felipe (que é a correta)
+o eixo sempre teve 5 cartas de redução de verdade.
+
+Estado: Land 37 · Ramp 10 · CA 13 · TD 10 (principal 9) · MD 9 (principal 3) ·
+Plan Card 27 · double-duty 8/8.
+
+### Cornered by Black Mages → Utter End (escolha do Felipe)
+
+**Utter End** {2}{W}{B} → `Targeted Disruption`. Instantânea que exila qualquer
+permanente não-terreno; MV 4 liga a comandante. Troca um sacrifício de escolha do
+oponente por remoção real.
+
+Custo registrado: Cornered também era um token de Wizard que pinga. Multiplicação
+de Pingue cai de 10 para **9/8**, Plan Card para **26** e o saldo de double-duty
+para 7/8.
+
+Estado: 3 counters (Disallow, Amazing Acrobatics, Absorb) + 7 remoções reais
+(Swords, Snuff Out, Void Rend, Stroke of Midnight, Vindicate, Imprisoned in the
+Moon, Utter End). Land 37 · Ramp 10 · CA 13 · TD 10 · MD 9 (principal 3) ·
+Plan Card 26.
+
+### Amazing Acrobatics → Cryptic Command (proposta do Felipe)
+
+O Felipe propôs um plano melhor que o meu. Eu havia sugerido abrir um 4º counter
+cortando Card Advantage. Ele dividiu em duas trocas: (1) **melhorar** o counter
+fraco no mesmo slot e (2) abrir o 4º counter (Render Silent) no excedente de CA.
+
+**Cryptic Command** {1}{U}{U}{U} → `Targeted Disruption`. Mantém o counter duro
+da Acrobatics, e o modo de virar 1–2 criaturas passa a virar **todas** as dos
+oponentes. Soma compra e bounce como opções. MV 4 liga a comandante.
+Carta física do Felipe sai por pedido dele (a proteção de 08-12 não vale mais).
+
+Custo registrado: pede {U}{U}{U}, com 18 fontes azuis nos terrenos. O deck já
+tem 8 mágicas com {U}{U} ou mais.
+
+### Dig Through Time → Render Silent (escolha do Felipe)
+
+**Render Silent** {W}{U}{U} → `Targeted Disruption`. 4º counter; além de anular,
+o oponente não conjura mais nada no turno, o que serve de freio contra combo.
+MV 3 liga a comandante.
+
+**Dig Through Time** sai porque o Delve exila do cemitério as mesmas
+instantâneas e feitiços que o Emet-Selch quer reconjurar, e o Frantic Search, que
+enchia o cemitério, já tinha saído. Into the Story fica: compra 4 e depende do
+cemitério dos oponentes, não do seu.
+
+### Estado final das Targeted Disruption
+
+**4 counters** (Disallow, Absorb, Cryptic Command, Render Silent) +
+**7 remoções** (Swords to Plowshares, Snuff Out, Void Rend, Stroke of Midnight,
+Vindicate, Imprisoned in the Moon, Utter End) = 11/12. CA 12/12.
