@@ -4,7 +4,7 @@ commander: Vivi Ornitier
 bracket_alvo: 3
 turno_alvo: 7
 musa: musa.md
-atualizado: '2026-09-11'
+atualizado: '2026-10-02'
 eixos:
 - id: COMBUSTIVEL
   papel: enabler
@@ -24,10 +24,10 @@ eixos:
   papel: payoff
   janela: late
   query: id<=ur -t:land (m:{X} o:"damage" or o:"damage to each opponent" or o:"damage equal to the number of instant")
-- id: BLINDAGEM
+- id: ENXAME
   papel: enabler
   janela: mid
-  query: id<=ur -t:land (o:"hexproof" or o:"can't be countered" or o:"phases out" or o:"gains indestructible")
+  query: id<=ur -t:land o:"whenever you cast" (o:"noncreature" or o:"instant or sorcery") o:"create" o:"token"
 calibracao:
   Land:
     alvo: 36
@@ -52,10 +52,15 @@ calibracao:
     RECAST:
       alvo: 6
       gatilho: empirico
-      detalhe: As 2 vagas foram para BLINDAGEM, que estava em 4/8 e protege o unico ponto de falha do deck. Alem disso
-        Past in Flames, Mizzix's Mastery e Underworld Breach dao flashback ou escape ao cemiterio INTEIRO - cada uma
-        vale muito mais que uma copia, o que a regua hipergeometrica nao enxerga. Racional de construcao, ainda nao
-        validado em mesa.
+      detalhe: As 2 vagas foram para BLINDAGEM (eixo morto em 02/10), que estava em 4/8. Alem disso Past in Flames,
+        Mizzix's Mastery e Underworld Breach dao flashback ou escape ao cemiterio INTEIRO - cada uma vale muito mais
+        que uma copia, o que a regua hipergeometrica nao enxerga. Racional de construcao, ainda nao validado em mesa.
+  Targeted Disruption:
+    alvo: 14
+    gatilho: empirico
+    detalhe: 'decisao do Felipe em 02/10. O deck nao conseguia se defender em mesa, e a BLINDAGEM morreu como eixo:
+      a protecao do Vivi passa a vir de RESPOSTAS (redirects e counters), que contam em TD por neutralizarem a magica
+      do oponente. Toda TD e magica nao-criatura, entao cada resposta tambem engorda o Vivi e dispara o ping.'
 cards:
 - nome: Vivi Ornitier
   categoria:
@@ -191,49 +196,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/tdc/40/will-of-the-jeskai?utm_source=api
   fetched: '2026-09-10'
-- nome: Mystic Remora
-  categoria:
-  - Card Advantage
-  eixo: []
-  nota: REPETICAO - ja esta em sauron e yshtola. Principio 7 a resolver.
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Enchantment
-  oracle: 'Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent, then sacrifice
-    it unless you pay its upkeep cost for each age counter on it.)
-
-    Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api
-  fetched: '2026-09-10'
-- nome: Firemind's Research
-  categoria:
-  - Card Advantage
-  eixo:
-  - DETONACAO
-  nota: acumula contador por instantanea/feitico; gasta em compra ou em 5 de dano em qualquer alvo.
-  mv: 2.0
-  custo: '{U}{R}'
-  cores:
-  - R
-  - U
-  tipo: Enchantment
-  oracle: 'Whenever you cast an instant or sorcery spell, put a charge counter on this enchantment.
-
-    {1}{U}, Remove two charge counters from this enchantment: Draw a card.
-
-    {1}{R}, Remove five charge counters from this enchantment: It deals 5 damage to any target.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/grn/171/fireminds-research?utm_source=api
-  fetched: '2026-09-10'
 - nome: Case of the Ransacked Lab
   categoria:
   - Card Advantage
@@ -330,24 +292,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/tdc/320/izzet-signet?utm_source=api
-  fetched: '2026-09-10'
-- nome: Thought Vessel
-  categoria:
-  - Ramp
-  eixo: []
-  nota: repeticao com tannuk e yshtola; sem mao maxima importa em turno de wheel/Will of the Jeskai.
-  mv: 2.0
-  custo: '{2}'
-  cores: []
-  tipo: Artifact
-  oracle: 'You have no maximum hand size.
-
-    {T}: Add {C}.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mbc/78/thought-vessel?utm_source=api
   fetched: '2026-09-10'
 - nome: The Emperor of Palamecia // The Lord Master of Hell
   categoria:
@@ -676,10 +620,11 @@ cards:
 - nome: Riptide Laboratory
   categoria:
   - Land
-  eixo:
-  - BLINDAGEM
+  eixo: []
   nota: '{1}{U}, {T}: devolve um Wizard seu para a mao. Vivi e Wizard: salva ele de remocao direcionada por 2 manas,
-    repetidamente. Tambem rebuya os ETB de Archmage Emeritus, Dualcaster Mage e Goblin Electromancer.'
+    repetidamente. Tambem rebuya os ETB de Archmage Emeritus, Dualcaster Mage e Goblin Electromancer. | 02/10: saiu
+    do eixo BLINDAGEM, que morreu. Rotulo estava errado: nao mantem o Vivi em campo (Riptide devolve para a mao e
+    zera contadores; Mistrise protege magica de counter).'
   mv: 0.0
   custo: ''
   cores:
@@ -697,9 +642,10 @@ cards:
 - nome: Mistrise Village
   categoria:
   - Land
-  eixo:
-  - BLINDAGEM
-  nota: '{U}, {T}: a proxima magica do turno nao pode ser contraespelada.'
+  eixo: []
+  nota: '{U}, {T}: a proxima magica do turno nao pode ser contraespelada. | 02/10: saiu do eixo BLINDAGEM, que morreu.
+    Rotulo estava errado: nao mantem o Vivi em campo (Riptide devolve para a mao e zera contadores; Mistrise protege
+    magica de counter).'
   mv: 0.0
   custo: ''
   cores:
@@ -1040,11 +986,10 @@ cards:
 - nome: Bolt Bend
   categoria:
   - Targeted Disruption
-  eixo:
-  - BLINDAGEM
+  eixo: []
   nota: 'custa {R} com criatura de poder 4+. Escolhida pelo Felipe em 11/09 no lugar do Deflecting Swat, para manter
     o deck em 1 game changer. Risco conhecido: custa {3}{R} enquanto o Vivi ainda e pequeno, que e justamente quando
-    levam remocao nele.'
+    levam remocao nele. | 02/10: saiu do eixo BLINDAGEM, que morreu.'
   mv: 4.0
   custo: '{3}{R}'
   cores:
@@ -1064,9 +1009,8 @@ cards:
   - Targeted Disruption
   eixo:
   - MULTIPLICADOR
-  - BLINDAGEM
   nota: 'Spree: copia instantanea/feitico/habilidade E/OU redireciona alvo unico. Copia de feitico de X mantem o X.
-    Repeticao com cloud e tannuk.'
+    Repeticao com cloud e tannuk. | 02/10: saiu do eixo BLINDAGEM, que morreu.'
   mv: 2.0
   custo: '{R}{R}'
   cores:
@@ -1138,28 +1082,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/dmr/66/snap?utm_source=api
-  fetched: '2026-09-11'
-- nome: Gitaxian Probe
-  categoria:
-  - Plan Card
-  eixo:
-  - COMBUSTIVEL
-  nota: custo liquido ZERO mana (2 de vida). O cast mais barato do deck e ainda ve a mao do oponente.
-  mv: 1.0
-  custo: '{U/P}'
-  cores:
-  - U
-  tipo: Sorcery
-  oracle: '({U/P} can be paid with either {U} or 2 life.)
-
-    Look at target player''s hand.
-
-    Draw a card.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/nph/35/gitaxian-probe?utm_source=api
   fetched: '2026-09-11'
 - nome: Frantic Search
   categoria:
@@ -1301,27 +1223,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/inr/478/snapcaster-mage?utm_source=api
-  fetched: '2026-09-11'
-- nome: Recoup
-  categoria:
-  - Plan Card
-  eixo:
-  - RECAST
-  nota: 'da flashback a um feitico E tem flashback proprio: duas conjuracoes por duas manas.'
-  mv: 2.0
-  custo: '{1}{R}'
-  cores:
-  - R
-  tipo: Sorcery
-  oracle: 'Target sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to
-    its mana cost. (Mana cost includes color.)
-
-    Flashback {3}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/ddk/63/recoup?utm_source=api
   fetched: '2026-09-11'
 - nome: Underworld Breach
   categoria:
@@ -1500,29 +1401,6 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/soc/255/storm-kiln-artist?utm_source=api
   fetched: '2026-09-11'
-- nome: Ashling, Flame Dancer
-  categoria:
-  - Plan Card
-  eixo:
-  - DETONACAO
-  nota: 2o magecraft do turno = 2 de dano em cada oponente e nas criaturas deles; 3o = {R}{R}{R}{R}. Mana vermelha
-    nao esvazia entre fases. A mana e condicional, por isso nao e Ramp.
-  mv: 4.0
-  custo: '{2}{R}{R}'
-  cores:
-  - R
-  tipo: Legendary Creature — Elemental Shaman
-  oracle: 'You don''t lose unspent red mana as steps and phases end.
-
-    Magecraft — Whenever you cast or copy an instant or sorcery spell, discard a card, then draw a card. If this is
-    the second time this ability has resolved this turn, Ashling deals 2 damage to each opponent and each creature
-    they control. If it''s the third time, add {R}{R}{R}{R}.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mh3/115/ashling-flame-dancer?utm_source=api
-  fetched: '2026-09-11'
 - nome: Harmonic Prodigy
   categoria:
   - Plan Card
@@ -1544,31 +1422,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/soc/123/harmonic-prodigy?utm_source=api
-  fetched: '2026-09-11'
-- nome: Wizard's Staff
-  categoria:
-  - Plan Card
-  eixo:
-  - MULTIPLICADOR
-  nota: mesmo alcance do Harmonic Prodigy via equip Wizard {1}, e por ser artefato sobrevive a wipe de criatura.
-  mv: 2.0
-  custo: '{1}{U}'
-  cores:
-  - U
-  tipo: Artifact — Equipment
-  oracle: 'Equipped creature has prowess. (Whenever its controller casts a noncreature spell, that creature gets +1/+1
-    until end of turn.)
-
-    If a triggered ability of equipped creature triggers, that ability triggers an additional time.
-
-    Equip Wizard {1}
-
-    Equip {3}'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/hob/59/wizards-staff?utm_source=api
   fetched: '2026-09-11'
 - nome: Veyran, Voice of Duality
   categoria:
@@ -1678,31 +1531,13 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/sos/212/prismari-the-inspiration?utm_source=api
   fetched: '2026-09-11'
-- nome: Slip Out the Back
-  categoria:
-  - Plan Card
-  eixo:
-  - BLINDAGEM
-  nota: phase out por {U} E poe um contador +1/+1 PERMANENTE no Vivi - protecao que tambem e mana para sempre.
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Put a +1/+1 counter on target creature. It phases out. (Treat it and anything attached to it as though they
-    don't exist until its controller's next turn.)
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/clu/99/slip-out-the-back?utm_source=api
-  fetched: '2026-09-11'
 - nome: Hexing Squelcher
   categoria:
   - Plan Card
-  eixo:
-  - BLINDAGEM
-  nota: '''suas magicas nao podem ser contraespeladas'' E da Ward-pague 2 vidas ao Vivi. Duas camadas num card so.'
+  eixo: []
+  nota: '''suas magicas nao podem ser contraespeladas'' E da Ward-pague 2 vidas ao Vivi. Duas camadas num card so.
+    | 02/10: saiu do eixo BLINDAGEM, que morreu. Protecao pura: nao conta em TD (proportions.md secao 3). Fica (Felipe,
+    02/10): protecao contra counter sem anti-sinergia com a pilha; venceu a Samut.'
   mv: 2.0
   custo: '{1}{R}'
   cores:
@@ -1720,45 +1555,6 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/ecl/145/hexing-squelcher?utm_source=api
-  fetched: '2026-09-11'
-- nome: Magic Damper
-  categoria:
-  - Plan Card
-  eixo:
-  - BLINDAGEM
-  nota: +1/+1 ate o fim do turno, hexproof e destrava. Print de Final Fantasy.
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Target creature you control gets +1/+1 and gains hexproof until end of turn. Untap it.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/61/magic-damper?utm_source=api
-  fetched: '2026-09-11'
-- nome: Swiftfoot Boots
-  categoria:
-  - Plan Card
-  eixo:
-  - BLINDAGEM
-  nota: hexproof permanente com equip {1}; por ser artefato sobrevive a wipe de criatura. Repeticao com splinter e
-    yshtola.
-  mv: 2.0
-  custo: '{2}'
-  cores: []
-  tipo: Artifact — Equipment
-  oracle: 'Equipped creature has hexproof and haste. (It can''t be the target of spells or abilities your opponents
-    control. It can attack and {T} no matter when it came under your control.)
-
-    Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mbc/77/swiftfoot-boots?utm_source=api
   fetched: '2026-09-11'
 - nome: Expressive Iteration
   categoria:
@@ -2047,6 +1843,212 @@ cards:
   game_changer: false
   scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
   fetched: '2026-09-11'
+- nome: Rhystic Study
+  categoria:
+  - Card Advantage
+  eixo: []
+  nota: '02/10: substitui Mystic Remora (pedido do Felipe). GAME CHANGER - terceiro do deck, teto do Bracket 3.'
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Enchantment
+  oracle: Whenever an opponent casts a spell, you may draw a card unless that player pays {1}.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/j22/114/rhystic-study?utm_source=api
+  fetched: '2026-10-02'
+- nome: Third Path Iconoclast
+  categoria:
+  - Plan Card
+  eixo:
+  - ENXAME
+  nota: '02/10: bloco ENXAME (escolha do Felipe). gatilho nao-criatura; entra no T2, quando a defesa mais importa.'
+  mv: 2.0
+  custo: '{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Creature — Human Monk
+  oracle: Whenever you cast a noncreature spell, create a 1/1 colorless Soldier artifact creature token.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/307/third-path-iconoclast?utm_source=api
+  fetched: '2026-10-02'
+- nome: Young Pyromancer
+  categoria:
+  - Plan Card
+  eixo:
+  - ENXAME
+  nota: '02/10: bloco ENXAME (escolha do Felipe). gatilho instantanea/feitico; ficha 1/1 terrestre.'
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Creature — Human Shaman
+  oracle: Whenever you cast an instant or sorcery spell, create a 1/1 red Elemental creature token.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/95/young-pyromancer?utm_source=api
+  fetched: '2026-10-02'
+- nome: Saheeli, Jewel of Avishkar
+  categoria:
+  - Plan Card
+  eixo:
+  - ENXAME
+  nota: '02/10: bloco ENXAME (escolha do Felipe). gatilho nao-criatura; Thopter voador com haste. Melhor peca do eixo.'
+  mv: 4.0
+  custo: '{2}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Creature — Human Artificer
+  oracle: 'Thopters you control have haste.
+
+    Whenever you cast a noncreature spell, create a 1/1 colorless Thopter artifact creature token with flying.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fra/275/saheeli-jewel-of-avishkar?utm_source=api
+  fetched: '2026-10-02'
+- nome: Hermes, Overseer of Elpis
+  categoria:
+  - Plan Card
+  eixo:
+  - ENXAME
+  nota: '02/10: bloco ENXAME (escolha do Felipe). gatilho nao-criatura; passaro voador com vigilancia: bloqueia e
+    ataca.'
+  mv: 4.0
+  custo: '{3}{U}'
+  cores:
+  - U
+  tipo: Legendary Creature — Elder Wizard
+  oracle: 'Whenever you cast a noncreature spell, create a 1/1 blue Bird creature token with flying and vigilance.
+
+    Whenever you attack with one or more Birds, scry 2.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/36/hermes-overseer-of-elpis?utm_source=api
+  fetched: '2026-10-02'
+- nome: Talrand, Sky Summoner
+  categoria:
+  - Plan Card
+  eixo:
+  - ENXAME
+  nota: '02/10: bloco ENXAME (escolha do Felipe). gatilho instantanea/feitico; Drake 2/2 voador, melhor ficha por
+    gatilho.'
+  mv: 4.0
+  custo: '{2}{U}{U}'
+  cores:
+  - U
+  tipo: Legendary Creature — Merfolk Wizard
+  oracle: Whenever you cast an instant or sorcery spell, create a 2/2 blue Drake creature token with flying.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/116/talrand-sky-summoner?utm_source=api
+  fetched: '2026-10-02'
+- nome: Ral, Crackling Wit
+  categoria:
+  - Plan Card
+  eixo:
+  - ENXAME
+  - MULTIPLICADOR
+  nota: '02/10: bloco ENXAME (escolha do Felipe). planeswalker: conjurar dispara o Vivi. Ganha lealdade por magica
+    nao-criatura; o -10 da storm a todas as instantaneas/feiticos (MULTIPLICADOR). Defende pouco: 1 ficha por turno.'
+  mv: 4.0
+  custo: '{2}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Planeswalker — Ral
+  oracle: 'Whenever you cast a noncreature spell, put a loyalty counter on Ral.
+
+    +1: Create a 1/1 blue and red Otter creature token with prowess.
+
+    −3: Draw three cards, then discard two cards.
+
+    −10: Draw three cards. You get an emblem with "Instant and sorcery spells you cast have storm." (Whenever you
+    cast an instant or sorcery spell, copy it for each spell cast before it this turn.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/blb/230/ral-crackling-wit?utm_source=api
+  fetched: '2026-10-02'
+- nome: Shark Typhoon
+  categoria:
+  - Plan Card
+  eixo:
+  - ENXAME
+  nota: '02/10: bloco ENXAME (escolha do Felipe). encantamento: dispara o Vivi. Cycling INSTANTANEO cria tubarao X/X
+    voador - bloqueador surpresa no ataque do oponente.'
+  mv: 6.0
+  custo: '{5}{U}'
+  cores:
+  - U
+  tipo: Enchantment
+  oracle: 'Whenever you cast a noncreature spell, create an X/X blue Shark creature token with flying, where X is
+    that spell''s mana value.
+
+    Cycling {X}{1}{U} ({X}{1}{U}, Discard this card: Draw a card.)
+
+    When you cycle this card, create an X/X blue Shark creature token with flying.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/frc/44/shark-typhoon?utm_source=api
+  fetched: '2026-10-02'
+- nome: Rite of the Dragoncaller
+  categoria:
+  - Plan Card
+  eixo:
+  - ENXAME
+  nota: '02/10: bloco ENXAME (escolha do Felipe). encantamento: dispara o Vivi. Dragao 5/5 voador por instantanea/feitico;
+    teto de defesa, mas chega tarde (mv 6).'
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: Whenever you cast an instant or sorcery spell, create a 5/5 red Dragon creature token with flying.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/92/rite-of-the-dragoncaller?utm_source=api
+  fetched: '2026-10-02'
+- nome: Deflecting Swat
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  nota: '02/10: entra no lugar do Magic Damper. Redirect: neutraliza a magica/habilidade do oponente (TD) e protege
+    o Vivi como efeito colateral. De graca com o Vivi em campo.'
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'If you control a commander, you may cast this spell without paying its mana cost.
+
+    You may choose new targets for target spell or ability.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/214/deflecting-swat?utm_source=api
+  fetched: '2026-10-02'
 descartadas:
 - nome: Sleight of Hand
   motivo: nao compra liquido, nao enche cemiterio e nao e instantanea. Cortada pelo proprio Felipe apesar da copia
@@ -2086,3 +2088,36 @@ descartadas:
   motivo: Compra X onde X e a mana gasta, e descarta 2. Com 40 cartas em mv 1-2 o caso normal e comprar 1 e descartar
     2. Carta de deck de mana grande; este deck gasta mana grande uma vez por turno.
   data: '2026-09-10'
+- nome: Mystic Remora
+  motivo: 'trocada por Rhystic Study (pedido do Felipe). Principio 7: Remora estava em 3 decks; Rhystic fica em 2
+    (splinter, vivi).'
+  data: '2026-10-02'
+- nome: Swiftfoot Boots
+  motivo: '02/10: protecao pura, sem eixo depois da morte da BLINDAGEM; a protecao do Vivi passou para TD.'
+  data: '2026-10-02'
+- nome: Ashling, Flame Dancer
+  motivo: '02/10: sobra de DETONACAO (11 contra regua 6) e mv 4 congestionado pela chegada do ENXAME.'
+  data: '2026-10-02'
+- nome: Gitaxian Probe
+  motivo: '02/10: cantrip mais fraco do COMBUSTIVEL; abre vaga para o ENXAME.'
+  data: '2026-10-02'
+- nome: Firemind's Research
+  motivo: '02/10: sobra de DETONACAO. Custo aceito: Card Advantage principal cai para 8.'
+  data: '2026-10-02'
+- nome: Slip Out the Back
+  motivo: '02/10: protecao pura, sem eixo depois da morte da BLINDAGEM.'
+  data: '2026-10-02'
+- nome: Wizard's Staff
+  motivo: '02/10: MULTIPLICADOR tinha 9 contra regua 8; Harmonic Prodigy e Veyran seguem como dobradores do gatilho
+    do Vivi.'
+  data: '2026-10-02'
+- nome: Thought Vessel
+  motivo: '02/10: Ramp 9 contra alvo 8, rocha sem sinergia. Mao maxima tambem pesa pouco: descartar instantanea/feitico
+    enche o cemiterio que o RECAST reconjura.'
+  data: '2026-10-02'
+- nome: Magic Damper
+  motivo: '02/10: protecao pura, sem eixo; Deflecting Swat assume a protecao do Vivi como TD.'
+  data: '2026-10-02'
+- nome: Recoup
+  motivo: '02/10: so recupera FEITICO; abre vaga para Deflecting Swat. RECAST cai para 5.'
+  data: '2026-10-02'

@@ -1,5 +1,5 @@
 pool: vivi
-atualizado: '2026-09-10'
+atualizado: '2026-10-02'
 cards:
 - nome: Vivi Ornitier
   palpite: Commander
@@ -1543,3 +1543,57 @@ cards:
   game_changer: true
   scryfall_uri: https://scryfall.com/card/rvr/40/cyclonic-rift?utm_source=api
   fetched: '2026-09-10'
+- nome: Murmuring Mystic
+  palpite: ENXAME
+  nota: '02/10: boa, mas nao coube - mais redundante com o Talrand (mesmo gatilho, mesmo custo, ficha
+    pior). Primeira reserva do ENXAME.'
+  mv: 4.0
+  custo: '{3}{U}'
+  cores:
+  - U
+  tipo: Creature — Human Wizard
+  oracle: Whenever you cast an instant or sorcery spell, create a 1/1 blue Bird Illusion creature token
+    with flying.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/102/murmuring-mystic?utm_source=api
+  fetched: '2026-10-02'
+- nome: Samut, Tyrant of Naktamun
+  palpite: protecao
+  nota: '02/10: recusada em favor do Hexing Squelcher. Split second nas suas instantaneas/feiticos trava
+    as respostas a sua PROPRIA magica: Narset''s Reversal e o modo copia do Return the Favor. Repeated
+    Reverberation NAO e afetada (gatilho atrasado, conjurada antes).'
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Legendary Creature — Human Wizard
+  oracle: Instant and sorcery spells you control have split second. (As long as a spell with split second
+    is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fra/220/samut-tyrant-of-naktamun?utm_source=api
+  fetched: '2026-10-02'
+- nome: Tomik, Izzet Sparkmage
+  palpite: MULTIPLICADOR
+  nota: '02/10: recusada pelo Felipe - so agrega ao ping do Vivi, e o plano de ping foi para o Kuja. Ping
+    aqui e amaciador, nao eixo.'
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Legendary Creature — Human Wizard
+  oracle: 'Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
+
+    If a source you control would deal noncombat damage to an opponent or a permanent an opponent controls,
+    it deals that much damage plus 1 instead.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fra/253/tomik-izzet-sparkmage?utm_source=api
+  fetched: '2026-10-02'

@@ -12,18 +12,13 @@ razoavel, repita sem culpa e registre em `repeticoes-ok.md`.
 | Exotic Orchard | 4 | aranhaverso, cloud, vivi, yshtola |
 | Chandra's Ignition | 3 | sauron, tannuk, vivi |
 | Fellwar Stone | 3 | aranhaverso, splinter, yshtola |
-| Mystic Remora | 3 | sauron, vivi, yshtola |
 | Return the Favor | 3 | cloud, tannuk, vivi |
-| Swiftfoot Boots | 3 | splinter, vivi, yshtola |
-| Thought Vessel | 3 | tannuk, vivi, yshtola |
 | Vandalblast | 3 | cloud, sauron, tannuk |
-| Amazing Acrobatics | 2 | aranhaverso, yshtola |
 | An Offer You Can't Refuse | 2 | sauron, vivi |
 | Arcane Denial | 2 | sauron, vivi |
 | Archmage Emeritus | 2 | vivi, yshtola |
 | Bender's Waterskin | 2 | sauron, yshtola |
 | Black Market Connections | 2 | aranhaverso, sauron |
-| Bolas's Citadel | 2 | doom, yshtola |
 | Chaos Warp | 2 | cloud, tannuk |
 | Choked Estuary | 2 | sauron, yshtola |
 | Clever Concealment | 2 | aranhaverso, cloud |
@@ -31,7 +26,6 @@ razoavel, repita sem culpa e registre em `repeticoes-ok.md`.
 | Crumbling Necropolis | 2 | aranhaverso, sauron |
 | Cyclonic Rift | 2 | splinter, vivi |
 | Dimir Signet | 2 | sauron, splinter |
-| Exsanguinate | 2 | doom, yshtola |
 | Feed the Swarm | 2 | aranhaverso, sauron |
 | Go for the Throat | 2 | aranhaverso, splinter |
 | Helm of the Host | 2 | aranhaverso, tannuk |
@@ -39,12 +33,15 @@ razoavel, repita sem culpa e registre em `repeticoes-ok.md`.
 | Lightning Bolt | 2 | tannuk, vivi |
 | Lightning Greaves | 2 | aranhaverso, cloud |
 | Mizzium Mortars | 2 | tannuk, vivi |
+| Mystic Remora | 2 | sauron, yshtola |
+| Notion Thief | 2 | sauron, yshtola |
 | Otawara, Soaring City | 2 | splinter, vivi |
 | Path to Exile | 2 | aranhaverso, splinter |
 | Phyrexian Arena | 2 | sauron, splinter |
 | Propaganda | 2 | splinter, yshtola |
 | Reconnaissance Mission | 2 | aranhaverso, splinter |
 | Relic of Legends | 2 | aranhaverso, yshtola |
+| Rhystic Study | 2 | splinter, vivi |
 | Rite of Replication | 2 | aranhaverso, yshtola |
 | Rogue's Passage | 2 | splinter, tannuk |
 | Scavenger Grounds | 2 | cloud, yshtola |
@@ -57,6 +54,7 @@ razoavel, repita sem culpa e registre em `repeticoes-ok.md`.
 | Talisman of Dominance | 2 | sauron, yshtola |
 | Talisman of Hierarchy | 2 | splinter, yshtola |
 | Talisman of Progress | 2 | splinter, yshtola |
+| Thought Vessel | 2 | tannuk, yshtola |
 | Toxic Deluge | 2 | sauron, splinter |
 | Valakut Awakening // Valakut Stoneforge | 2 | tannuk, vivi |
 | Vindicate | 2 | splinter, yshtola |

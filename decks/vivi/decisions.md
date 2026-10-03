@@ -186,3 +186,100 @@ Sea Gate Restoration e Valakut Awakening, MDFCs cuja face de mágica compra. O
 validador sinaliza porque a matemática hipergeométrica pressupõe cartas que você
 lançaria como compra, e essas duas competem com o land drop. É desvio consciente,
 não lacuna, mas é a primeira coisa a revisitar depois do playtest.
+
+
+## 2026-10-02 — revisão 1: inspiração no Quick Draw (Stella Lee) e Reality Fracture
+
+### Ponto de partida
+
+O Felipe comprou o precon **Quick Draw** (Stella Lee, Wild Card) e trouxe a lista
+completa. Mesma ideia de spellslinger, com uma diferença: o precon **gera fichas
+ao conjurar** (Young Pyromancer, Talrand, Murmuring Mystic, Third Path Iconoclast,
+Shark Typhoon, Eris) e tem defesa que não é criatura (Propaganda, Electrostatic
+Field). Sintoma relatado: o Vivi foca tanto em conjurar que não tem como se
+defender de ataques.
+
+### Decisões
+
+1. **Wincon intocada.** Feitiço de X com storm segue plano A. Fichas como
+   wincon alternativa foram consideradas e **recusadas pelo Felipe** — seriam um
+   plano C (Clown Car), choque com Blasphemous Act e Chandra's Ignition, e ficha
+   que bloqueia não ataca.
+2. **BLINDAGEM morreu; ENXAME nasceu** (enabler, janela mid, régua 8, viabilidade
+   43). Ver histórico do `musa.md`.
+3. **Correção de rótulo:** Riptide Laboratory e Mistrise Village saíram da
+   BLINDAGEM. Apontado pelo Felipe — nenhum dos dois mantém o Vivi em campo.
+4. **Targeted Disruption: alvo 14** (`empirico`). A proteção do Vivi vem de
+   respostas que contam em TD (redirects, counters). Bônus apontado pelo Felipe:
+   toda TD é mágica não-criatura, então também alimenta o Vivi.
+5. **Mystic Remora → Rhystic Study.** Pedido do Felipe. Rhystic é **game changer**:
+   o deck fica com 3 (Cyclonic Rift, Underworld Breach, Rhystic Study), no teto do
+   Bracket 3. Princípio 7 melhora pouco: Remora estava em 3 decks, Rhystic fica em 2
+   (splinter e vivi — eu tinha dito "em nenhum" sem contar o splinter, ainda não versionado).
+
+### Achados registrados para não serem redescobertos
+
+- **Samut, Tyrant of Naktamun** (Reality Fracture) dá split second às suas
+  instantâneas e feitiços: finisher e Mizzix's Mastery ficam irrespondíveis, e numa
+  cadeia só de instantâneas/feitiços o oponente não tem janela para remover o Vivi.
+  **Custo:** split second trava você também — Narset's Reversal e o modo de cópia
+  do Return the Favor, que miram a sua própria mágica na pilha, deixam de funcionar.
+  **Correção de 02/10:** eu tinha incluído Repeated Reverberation nessa lista, e
+  estava errado. O oracle dela é um gatilho atrasado ("When you next cast...") —
+  ela é conjurada ANTES do finisher e não depende de responder na pilha.
+  Repeated Reverberation + Banefire funciona com a Samut em campo.
+- **Tomik, Izzet Sparkmage** (Reality Fracture): +1 em todo dano não-combate a
+  oponente — o ping do Vivi vira 2 por mágica. Candidata forte.
+- **Saheeli, Jewel of Avishkar** (Reality Fracture): Thopter voador com haste por
+  mágica não-criatura. Candidata principal do ENXAME.
+- Outras do set a avaliar: Stingcaster Mage (flashback pelo custo de mana —
+  recupera X), Twinned Vision (COMBUSTIVEL + RECAST), Geist of Saint Thalia.
+- **Deflecting Swat** é candidata de TD: de graça com o Vivi em campo.
+
+### Pendente
+
+Bloco de cortes (as 4 proteções puras + ~6 em outras categorias) → bloco ENXAME →
+bloco TD → Tomik / Samut / Squelcher → validação → export.
+
+### Proteção: só o Hexing Squelcher (decisão do Felipe)
+
+- **Samut recusada.** Verificado no `deck.yaml` o que ela quebraria: só Narset's
+  Reversal e o modo de cópia do Return the Favor quando usados na **própria**
+  mágica. Nenhum combo do deck depende disso (o infinito dos Niv-Mizzet é de
+  gatilhos, não de pilha). O Squelcher cobre counter sem anti-sinergia nenhuma, e
+  ainda dá ward de 2 vidas às outras criaturas — Vivi e geradores do ENXAME.
+- **Tomik recusado.** Só agrega ao ping do Vivi; o plano de ping foi para o Kuja.
+- Os dois foram para o `pool.yaml` com motivo.
+- **Achado:** Harmonic Prodigy dobra os gatilhos de Young Pyromancer (Shaman),
+  Talrand e Hermes (Wizards). O ENXAME ganhou um multiplicador que já estava no deck.
+
+### Cortes e entradas — fechamento em 100
+
+| Sai | Motivo |
+|---|---|
+| Mystic Remora | trocada por Rhystic Study |
+| Swiftfoot Boots, Slip Out the Back, Magic Damper | proteção pura, sem eixo depois da morte da BLINDAGEM |
+| Ashling, Flame Dancer | sobra de DETONACAO; mv 4 congestionado |
+| Firemind's Research | sobra de DETONACAO (custo: Card Advantage principal cai para 8) |
+| Gitaxian Probe | cantrip mais fraco do COMBUSTIVEL |
+| Wizard's Staff | MULTIPLICADOR com um a mais |
+| Thought Vessel | Ramp com um a mais; mão máxima pesa pouco num deck que reconjura do cemitério |
+| Recoup | só recupera feitiço; vaga da Deflecting Swat |
+
+**Entram (10):** Rhystic Study, Deflecting Swat e o ENXAME — Third Path Iconoclast,
+Young Pyromancer, Saheeli (Jewel of Avishkar), Hermes, Talrand, Ral (Crackling Wit),
+Shark Typhoon, Rite of the Dragoncaller.
+
+**O Felipe manteve, contra sugestão de corte:** Prismari, Thousand-Year Storm,
+Narset's Reversal, Archmage Emeritus, Electro, Pongify, Imprisoned in the Moon.
+
+**Estado ao fim:** 100 cartas · Ramp 8 (alvo) · TD 11/15 (alvo 14) · Card Advantage
+8/10 · Plan Card 31 · game changers 3/3 · ENXAME 8 · MULTIPLICADOR 8 · DETONACAO 9 ·
+COMBUSTIVEL 9 (alvo 10) · RECAST 5 (alvo 6).
+
+### Calibração: COMBUSTIVEL 9/10 e RECAST 5/6 ficam como estão
+
+Os dois eixos fecharam 1 abaixo dos alvos declarados em 11/09. O Felipe aceitou a
+diferença por enquanto, sem mudar os alvos: o validador continua sinalizando, de
+propósito. **Primeira coisa a revisar depois do playtest**, junto com Card
+Advantage (8 principais / 10 efetivas).

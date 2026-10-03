@@ -139,7 +139,7 @@ que este deck é de **velocity**, não de card advantage clássico
 
 ## Eixos
 
-*(5 eixos — depois da morte do IGNICAO em 11/09. A cadeia causal do deck, e cada elo é um eixo.)*
+*(5 eixos — depois da morte do IGNICAO em 11/09 e da troca BLINDAGEM → ENXAME em 02/10. A cadeia causal do deck, e cada elo é um eixo.)*
 
 ```
 COMBUSTIVEL (enabler)     -> cada cast barato = contador + ping + storm count + mana
@@ -149,23 +149,34 @@ RECAST (enabler)          -> o cemiterio devolve magias para serem CONJURADAS de
 DETONACAO (payoff)        -> o feitico de X converte a mana acumulada em dano letal
       ^
 MULTIPLICADOR (enhancer)  -> copia o feitico de X e dobra o gatilho do Vivi
-BLINDAGEM (enabler)       -> o Vivi de 0/3 chega vivo ao turno 7
+ENXAME (enabler)          -> cada cast gera um bloqueador: voce chega vivo ao turno 7
 ```
 
 - id: COMBUSTIVEL | papel: enabler | janela: early | query: id<=ur mv<=2 -t:creature -t:land (o:"draw a card" or o:"draw two cards" or o:"scry" or o:"look at the top")
 - id: RECAST | papel: enabler | janela: mid | query: id<=ur -t:land (keyword:flashback or o:"gains flashback" or o:"has flashback" or o:"cast target instant or sorcery card from your graveyard" or o:"you may cast it from your graveyard")
 - id: MULTIPLICADOR | papel: enhancer | janela: mid | query: id<=ur -t:land (o:"copy it" or o:"copy that spell" or o:"copy target instant" or o:"triggers an additional time" or keyword:storm)
 - id: DETONACAO | papel: payoff | janela: late | query: id<=ur -t:land (m:{X} o:"damage" or o:"damage to each opponent" or o:"damage equal to the number of instant")
-- id: BLINDAGEM | papel: enabler | janela: mid | query: id<=ur -t:land (o:"hexproof" or o:"can't be countered" or o:"phases out" or o:"gains indestructible")
+- id: ENXAME | papel: enabler | janela: mid | query: id<=ur -t:land o:"whenever you cast" (o:"noncreature" or o:"instant or sorcery") o:"create" o:"token"
 
 ### Fronteiras declaradas entre os eixos
 
 - **COMBUSTIVEL exige que a mágica se pague.** Uma mágica de mv 1 que não
   compra nem filtra é combustível de storm mas custa uma carta da mão; ela entra
   pelo eixo a que serve (DETONACAO, BLINDAGEM), não por este.
-- **BLINDAGEM não inclui counterspell.** Counter é Targeted Disruption por
-  categoria; BLINDAGEM é hexproof, indestructible, phase out e "não pode ser
-  contraespelado". A linha existe para a matriz de sobreposição não inflar.
+- **ENXAME é defesa, nunca wincon.** As fichas existem para segurar ataque
+  enquanto o motor anda e para o deck seguir produzindo algo quando o Vivi cai.
+  Nenhuma carta do eixo ganha `finisher: true`, e amplificador de fichas (anthem)
+  não entra por ele. Decisão do Felipe em 02/10.
+- **ENXAME só conta ficha de criatura.** Storm-Kiln Artist aparece na query mas
+  faz Treasure: é Ramp. *Critério de desempate:* gatilho de **não-criatura**
+  (Saheeli, Third Path Iconoclast) antes de **instantânea ou feitiço** (Young
+  Pyromancer, Talrand), porque é o mesmo gatilho do Vivi — Signets e encantamentos
+  também viram bloqueador.
+- **A proteção do Vivi mora em Targeted Disruption, não em eixo.** Redirects e
+  counters (Bolt Bend, Return the Favor, Deflecting Swat, Flusterstorm) neutralizam
+  a mágica do oponente e por isso são TD; o Vivi protegido é efeito colateral.
+  Proteção pura (hexproof, phase out) não conta em TD (`proportions.md` §3). Alvo
+  de TD subiu para 14 em 02/10 por isso.
 - **DETONACAO é "converter o motor em dano letal simultâneo", e sozinho.** Redefinido
   em 11/09: a definição antiga era "feitiço de X", mas o eixo vinha sendo preenchido
   por conversores que não são X. Entram as cartas que, por si só, transformam a
@@ -194,8 +205,8 @@ BLINDAGEM (enabler)       -> o Vivi de 0/3 chega vivo ao turno 7
    engorda o Vivi, é mana para pagar o X, ou é o próprio finisher.
 2. **Cava para achar a condição?** → substitui a si mesma enquanto engorda o
    Vivi (cantrip), ou devolve mágicas do cemitério para serem reconjuradas.
-3. **Impede os oponentes de vencerem antes?** → remoção pontual, counter, ou
-   proteção do Vivi, que é o recurso mais frágil e mais insubstituível do deck.
+3. **Impede os oponentes de vencerem antes?** → remoção pontual, counter ou
+   redirect (que também protegem o Vivi), ou ficha que bloqueia o ataque.
 
 ## Histórico da musa
 
@@ -220,6 +231,16 @@ BLINDAGEM (enabler)       -> o Vivi de 0/3 chega vivo ao turno 7
   Storm-Kiln Artist e Electro entraram como **Ramp**, Ashling como Plan Card de
   DETONACAO, e nenhuma carta saiu do deck por causa da morte do eixo. Órfãs:
   Astrologian's Planisphere e Goblin Electromancer.
+- **2026-10-02 — BLINDAGEM morreu como eixo; nasceu o ENXAME.** Inspiração: o
+  precon Quick Draw (Stella Lee), que gera fichas ao conjurar. O Felipe notou que
+  o deck não se defendia de ataques e que boa parte da "proteção" era resposta,
+  que já mora em TD. Dois rótulos estavam errados: Riptide Laboratory devolve o
+  Vivi para a mão (zera contadores) e Mistrise Village protege mágica de counter;
+  nenhum mantinha o Vivi em campo. A proteção do Vivi passou a ser TD (alvo 14);
+  as quatro proteções puras (Slip Out the Back, Magic Damper, Swiftfoot Boots,
+  Hexing Squelcher) ficaram sem eixo e em disputa no bloco de cortes. A musa não
+  mudou: wincon segue feitiço de X com storm, e as fichas são defesa, não plano C.
+  Viabilidade do ENXAME: 43 no Scryfall contra régua 8.
 - **2026-09-10 — wincon primária decidida pelo Felipe: feitiço de X.** O ping
   fica como amaciador, não como fecho. Turno-alvo T7. Os dois Niv-Mizzet ficam
   como plano B.
