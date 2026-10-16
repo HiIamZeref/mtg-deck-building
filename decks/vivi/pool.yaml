@@ -1,134 +1,191 @@
 pool: vivi
-atualizado: '2026-10-02'
+atualizado: '2026-10-15'
 cards:
-- nome: Vivi Ornitier
-  palpite: Commander
-  nota: null
-  mv: 3.0
-  custo: '{1}{U}{R}'
+- nome: Will of the Jeskai
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Card Advantage; eixo v1 RECAST (eixo morto na rev. 2)'
+  mv: 4.0
+  custo: '{3}{R}'
   cores:
   - R
-  - U
-  tipo: Legendary Creature — Wizard
-  oracle: '{0}: Add X mana in any combination of {U} and/or {R}, where X is Vivi Ornitier''s power. Activate
-    only during your turn and only once each turn.
+  tipo: Sorcery
+  oracle: 'Choose one. If you control a commander as you cast this spell, you may choose both instead.
 
-    Whenever you cast a noncreature spell, put a +1/+1 counter on Vivi Ornitier and it deals 1 damage
-    to each opponent.'
+    • Each player may discard their hand and draw five cards.
+
+    • Each instant and sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal
+    to its mana cost.'
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/248/vivi-ornitier?utm_source=api
+  scryfall_uri: https://scryfall.com/card/tdc/40/will-of-the-jeskai?utm_source=api
   fetched: '2026-09-10'
-- nome: Amphibian Downpour
-  palpite: TD stormavel via carta
-  nota: null
+- nome: Case of the Ransacked Lab
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Card Advantage'
   mv: 3.0
   custo: '{2}{U}'
   cores:
   - U
-  tipo: Enchantment — Aura
-  oracle: 'Flash
+  tipo: Enchantment — Case
+  oracle: 'Instant and sorcery spells you cast cost {1} less to cast.
 
-    Storm (When you cast this spell, copy it for each spell cast before it this turn. You may choose new
-    targets for the copies. Copies become tokens.)
+    To solve — You''ve cast four or more instant and sorcery spells this turn. (If unsolved, solve at the beginning
+    of your end step.)
 
-    Enchant creature
-
-    Enchanted creature loses all abilities and is a blue Frog creature with base power and toughness 1/1.'
-  layout: normal
+    Solved — Whenever you cast an instant or sorcery spell, draw a card.'
+  layout: case
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/mh3/51/amphibian-downpour?utm_source=api
+  scryfall_uri: https://scryfall.com/card/mkm/45/case-of-the-ransacked-lab?utm_source=api
   fetched: '2026-09-10'
-- nome: Arcane Bombardment
-  palpite: Reaproveitamento das spells do cemiterio
-  nota: null
-  mv: 6.0
-  custo: '{4}{R}{R}'
+- nome: The Emperor of Palamecia // The Lord Master of Hell
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Ramp'
+  mv: 2.0
+  custo: '{U}{R}'
   cores:
   - R
-  tipo: Enchantment
-  oracle: Whenever you cast your first instant or sorcery spell each turn, exile an instant or sorcery
-    card at random from your graveyard. Then copy each card exiled with this enchantment. You may cast
-    any number of the copies without paying their mana costs.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/otc/154/arcane-bombardment?utm_source=api
-  fetched: '2026-09-10'
-- nome: Arcane Denial
-  palpite: TD counterspell
-  nota: null
-  mv: 2.0
-  custo: '{1}{U}'
-  cores:
   - U
-  tipo: Instant
-  oracle: 'Counter target spell. Its controller may draw up to two cards at the beginning of the next
-    turn''s upkeep.
+  tipo: Legendary Creature — Human Noble Wizard // Legendary Creature — Demon Noble Wizard
+  oracle: '{T}: Add {U} or {R}. Spend this mana only to cast a noncreature spell.
 
-    You draw a card at the beginning of the next turn''s upkeep.'
-  layout: normal
+    Whenever you cast a noncreature spell, if at least four mana was spent to cast it, put a +1/+1 counter on The
+    Emperor of Palamecia. Then if it has three or more +1/+1 counters on it, transform it.
+
+    //
+
+    Starfall — Whenever The Lord Master of Hell attacks, it deals X damage to each opponent, where X is the number
+    of noncreature, nonland cards in your graveyard.'
+  layout: transform
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/msc/147/arcane-denial?utm_source=api
+  scryfall_uri: https://scryfall.com/card/fin/219/the-emperor-of-palamecia-the-lord-master-of-hell?utm_source=api
   fetched: '2026-09-10'
-- nome: Arcane Signet
-  palpite: Ramp
-  nota: null
+- nome: Sorcerer Class
+  palpite: DETONACAO
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Ramp; eixo v1 DETONACAO'
   mv: 2.0
-  custo: '{2}'
+  custo: '{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Enchantment — Class
+  oracle: '(Gain the next level as a sorcery to add its ability.)
+
+    When this Class enters, draw two cards, then discard two cards.
+
+    {U}{R}: Level 2
+
+    Creatures you control have "{T}: Add {U} or {R}. Spend this mana only to cast an instant or sorcery spell or
+    to gain a Class level."
+
+    {3}{U}{R}: Level 3
+
+    Whenever you cast an instant or sorcery spell, that spell deals damage to each opponent equal to the number
+    of instant and sorcery spells you''ve cast this turn.'
+  layout: class
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/afr/233/sorcerer-class?utm_source=api
+  fetched: '2026-09-10'
+- nome: Starting Town
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Land'
+  mv: 0.0
+  custo: ''
   cores: []
-  tipo: Artifact
-  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  tipo: Land — Town
+  oracle: 'This land enters tapped unless it''s your first, second, or third turn of the game.
+
+    {T}: Add {C}.
+
+    {T}, Pay 1 life: Add one mana of any color.'
   layout: normal
-  terreno: false
+  terreno: true
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/msc/191/arcane-signet?utm_source=api
-  fetched: '2026-09-10'
-- nome: Archmage Emeritus
-  palpite: CA
-  nota: null
-  mv: 4.0
-  custo: '{2}{U}{U}'
+  scryfall_uri: https://scryfall.com/card/fin/289/starting-town?utm_source=api
+  fetched: '2026-09-11'
+- nome: Riptide Laboratory
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Land'
+  mv: 0.0
+  custo: ''
   cores:
   - U
-  tipo: Creature — Human Wizard
-  oracle: Magecraft — Whenever you cast or copy an instant or sorcery spell, draw a card.
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {1}{U}, {T}: Return target Wizard you control to its owner''s hand.'
   layout: normal
-  terreno: false
+  terreno: true
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/188/archmage-emeritus?utm_source=api
-  fetched: '2026-09-10'
-- nome: Ashling, Flame Dancer
-  palpite: CA + mana ritual que nao some na endstep + ping
-  nota: null
-  mv: 4.0
-  custo: '{2}{R}{R}'
+  scryfall_uri: https://scryfall.com/card/mh2/303/riptide-laboratory?utm_source=api
+  fetched: '2026-09-11'
+- nome: Lindblum, Industrial Regency // Mage Siege
+  palpite: DETONACAO
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Land; eixo v1 DETONACAO'
+  mv: 0.0
+  custo: '{2}{R}'
   cores:
   - R
-  tipo: Legendary Creature — Elemental Shaman
-  oracle: 'You don''t lose unspent red mana as steps and phases end.
+  tipo: Land — Town // Instant — Adventure
+  oracle: 'This land enters tapped.
 
-    Magecraft — Whenever you cast or copy an instant or sorcery spell, discard a card, then draw a card.
-    If this is the second time this ability has resolved this turn, Ashling deals 2 damage to each opponent
-    and each creature they control. If it''s the third time, add {R}{R}{R}{R}.'
-  layout: normal
-  terreno: false
+    {T}: Add {R}.
+
+    //
+
+    Create a 0/1 black Wizard creature token with "Whenever you cast a noncreature spell, this token deals 1 damage
+    to each opponent."'
+  layout: adventure
+  terreno: true
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/mh3/115/ashling-flame-dancer?utm_source=api
-  fetched: '2026-09-10'
+  scryfall_uri: https://scryfall.com/card/fin/285/lindblum-industrial-regency-mage-siege?utm_source=api
+  fetched: '2026-09-11'
+- nome: Otawara, Soaring City
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Land,Targeted Disruption'
+  mv: 0.0
+  custo: ''
+  cores:
+  - U
+  tipo: Legendary Land
+  oracle: '{T}: Add {U}.
+
+    Channel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner''s
+    hand. This ability costs {1} less to activate for each legendary creature you control.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/neo/271/otawara-soaring-city?utm_source=api
+  fetched: '2026-09-11'
+- nome: Shatterskull Smashing // Shatterskull, the Hammer Pass
+  palpite: DETONACAO
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Land,Targeted Disruption; eixo v1 DETONACAO'
+  mv: 2.0
+  custo: '{X}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery // Land
+  oracle: 'Shatterskull Smashing deals X damage divided as you choose among up to two target creatures and/or planeswalkers.
+    If X is 6 or more, Shatterskull Smashing deals twice X damage divided as you choose among them instead.
+
+    //
+
+    As this land enters, you may pay 3 life. If you don''t, it enters tapped.
+
+    {T}: Add {R}.'
+  layout: modal_dfc
+  terreno: true
+  mdfc: true
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/znr/161/shatterskull-smashing-shatterskull-the-hammer-pass?utm_source=api
+  fetched: '2026-09-11'
 - nome: Blasphemous Act
-  palpite: Wipe de criatura
-  nota: null
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Mass Disruption'
   mv: 9.0
   custo: '{8}{R}'
   cores:
@@ -142,334 +199,69 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/msc/163/blasphemous-act?utm_source=api
-  fetched: '2026-09-10'
-- nome: Blazing Firesinger // Seething Song
-  palpite: Mana ritual
-  nota: null
-  mv: 3.0
-  custo: '{2}{R} // {2}{R}'
-  cores:
-  - R
-  tipo: Creature — Dwarf Bard // Instant
-  oracle: 'This creature enters prepared. (While it''s prepared, you may cast a copy of its spell. Doing
-    so unprepares it.)
-
-    //
-
-    Add {R}{R}{R}{R}{R}.'
-  layout: prepare
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/sos/109/blazing-firesinger-seething-song?utm_source=api
-  fetched: '2026-09-10'
-- nome: Boltwave
-  palpite: Damage em magia, possivel alvo de storm
-  nota: null
-  mv: 1.0
-  custo: '{R}'
-  cores:
-  - R
-  tipo: Sorcery
-  oracle: Boltwave deals 3 damage to each opponent.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fdn/79/boltwave?utm_source=api
-  fetched: '2026-09-10'
-- nome: Bonus Round
-  palpite: Copia magias ate o final do turno
-  nota: null
-  mv: 3.0
-  custo: '{1}{R}{R}'
-  cores:
-  - R
-  tipo: Sorcery
-  oracle: Until end of turn, whenever a player casts an instant or sorcery spell, that player copies it
-    and may choose new targets for the copy.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/bbd/56/bonus-round?utm_source=api
-  fetched: '2026-09-10'
-- nome: Cascade Bluffs
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - R
-  - U
-  tipo: Land
-  oracle: '{T}: Add {C}.
-
-    {U/R}, {T}: Add {U}{U}, {U}{R}, or {R}{R}.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/364/cascade-bluffs?utm_source=api
-  fetched: '2026-09-10'
+  fetched: '2026-09-11'
 - nome: Chandra's Ignition
-  palpite: Wincon com Vivi grande
-  nota: null
+  palpite: DETONACAO
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Mass Disruption; eixo v1 DETONACAO; era finisher'
   mv: 5.0
   custo: '{3}{R}{R}'
   cores:
   - R
   tipo: Sorcery
-  oracle: Target creature you control deals damage equal to its power to each other creature and each
-    opponent.
+  oracle: Target creature you control deals damage equal to its power to each other creature and each opponent.
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/lcc/220/chandras-ignition?utm_source=api
-  fetched: '2026-09-10'
-- nome: Combat Tutorial
-  palpite: CA + aumenta o Vivi
-  nota: null
-  mv: 3.0
-  custo: '{2}{U}'
-  cores:
-  - U
-  tipo: Sorcery
-  oracle: Target player draws two cards. Put a +1/+1 counter on up to one target creature you control.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/48/combat-tutorial?utm_source=api
-  fetched: '2026-09-10'
-- nome: Command Tower
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores: []
-  tipo: Land
-  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/msc/233/command-tower?utm_source=api
-  fetched: '2026-09-10'
-- nome: Crackle with Power
-  palpite: Big X spell, wincon
-  nota: null
-  mv: 2.0
-  custo: '{X}{X}{X}{R}{R}'
-  cores:
-  - R
-  tipo: Sorcery
-  oracle: Crackle with Power deals five times X damage to each of up to X targets.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/stx/95/crackle-with-power?utm_source=api
-  fetched: '2026-09-10'
-- nome: Curiosity
-  palpite: CA
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Enchantment — Aura
-  oracle: 'Enchant creature
-
-    Whenever enchanted creature deals damage to an opponent, you may draw a card.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/jmp/147/curiosity?utm_source=api
-  fetched: '2026-09-10'
-- nome: Dramatic Reversal
-  palpite: Mana ritual
-  nota: null
+  fetched: '2026-09-11'
+- nome: Cyclonic Rift
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Mass Disruption,Targeted Disruption'
   mv: 2.0
   custo: '{1}{U}'
   cores:
   - U
   tipo: Instant
-  oracle: Untap all nonland permanents you control.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tle/158/dramatic-reversal?utm_source=api
-  fetched: '2026-09-10'
-- nome: Dualcaster Mage
-  palpite: Copy spell
-  nota: null
-  mv: 3.0
-  custo: '{1}{R}{R}'
-  cores:
-  - R
-  tipo: Creature — Human Wizard
-  oracle: 'Flash
+  oracle: 'Return target nonland permanent you don''t control to its owner''s hand.
 
-    When this creature enters, copy target instant or sorcery spell. You may choose new targets for the
-    copy.'
+    Overload {6}{U} (You may cast this spell for its overload cost. If you do, change "target" in its text to "each.")'
   layout: normal
   terreno: false
   mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/c21/165/dualcaster-mage?utm_source=api
-  fetched: '2026-09-10'
-- nome: Eject
-  palpite: TD bounce + CA
-  nota: null
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/rvr/40/cyclonic-rift?utm_source=api
+  fetched: '2026-09-11'
+- nome: Aetherize
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Mass Disruption'
   mv: 4.0
   custo: '{3}{U}'
   cores:
   - U
   tipo: Instant
-  oracle: 'This spell can''t be countered.
-
-    Return target nonland permanent to its owner''s hand.
-
-    Draw a card.'
+  oracle: Return all attacking creatures to their owner's hand.
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/52/eject?utm_source=api
-  fetched: '2026-09-10'
-- nome: Electro, Assaulting Battery
-  palpite: Mana + dano direto
-  nota: null
-  mv: 3.0
-  custo: '{1}{R}{R}'
-  cores:
-  - R
-  tipo: Legendary Creature — Human Villain
-  oracle: 'Flying
-
-    You don''t lose unspent red mana as steps and phases end.
-
-    Whenever you cast an instant or sorcery spell, add {R}.
-
-    When Electro leaves the battlefield, you may pay {X}. When you do, he deals X damage to target player.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/spm/76/electro-assaulting-battery?utm_source=api
-  fetched: '2026-09-10'
-- nome: Emeritus of Conflict // Lightning Bolt
-  palpite: Lightning bolt reutilizavel
-  nota: null
-  mv: 2.0
-  custo: '{1}{R} // {R}'
-  cores:
-  - R
-  tipo: Creature — Human Wizard // Instant
-  oracle: 'First strike
-
-    Whenever you cast your third spell each turn, this creature becomes prepared. (While it''s prepared,
-    you may cast a copy of its spell. Doing so unprepares it.)
-
-    //
-
-    Lightning Bolt deals 3 damage to any target.'
-  layout: prepare
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/sos/113/emeritus-of-conflict-lightning-bolt?utm_source=api
-  fetched: '2026-09-10'
-- nome: Brainstorm
-  palpite: Velocity
-  nota: null
+  scryfall_uri: https://scryfall.com/card/fdn/151/aetherize?utm_source=api
+  fetched: '2026-09-11'
+- nome: An Offer You Can't Refuse
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Targeted Disruption'
   mv: 1.0
   custo: '{U}'
   cores:
   - U
   tipo: Instant
-  oracle: Draw three cards, then put two cards from your hand on top of your library in any order.
+  oracle: 'Counter target noncreature spell. Its controller creates two Treasure tokens. (They''re artifacts with
+    "{T}, Sacrifice this token: Add one mana of any color.")'
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/tle/155/brainstorm?utm_source=api
-  fetched: '2026-09-10'
-- nome: Exotic Orchard
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores: []
-  tipo: Land
-  oracle: '{T}: Add one mana of any color that a land an opponent controls could produce.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mbc/79/exotic-orchard?utm_source=api
-  fetched: '2026-09-10'
-- nome: Fated Firepower
-  palpite: Aumenta o poder do ping
-  nota: null
-  mv: 3.0
-  custo: '{X}{R}{R}{R}'
-  cores:
-  - R
-  tipo: Enchantment
-  oracle: 'Flash
-
-    This enchantment enters with X fire counters on it.
-
-    If a source you control would deal damage to an opponent or a permanent an opponent controls, it deals
-    that much damage plus an amount of damage equal to the number of fire counters on this enchantment
-    instead.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tla/132/fated-firepower?utm_source=api
-  fetched: '2026-09-10'
-- nome: Ferrous Lake
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - R
-  - U
-  tipo: Land
-  oracle: '{1}, {T}: Add {U}{R}.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/370/ferrous-lake?utm_source=api
-  fetched: '2026-09-10'
-- nome: Flow State
-  palpite: CA/velocity
-  nota: null
-  mv: 2.0
-  custo: '{1}{U}'
-  cores:
-  - U
-  tipo: Sorcery
-  oracle: Look at the top three cards of your library. Put one of them into your hand and the rest on
-    the bottom of your library in any order. If there is an instant card and a sorcery card in your graveyard,
-    instead put two of them into your hand and the rest on the bottom of your library in any order.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/sos/49/flow-state?utm_source=api
-  fetched: '2026-09-10'
+  scryfall_uri: https://scryfall.com/card/fdn/160/an-offer-you-cant-refuse?utm_source=api
+  fetched: '2026-09-11'
 - nome: Flusterstorm
-  palpite: TD stormavel
-  nota: null
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Targeted Disruption'
   mv: 1.0
   custo: '{U}'
   cores:
@@ -477,70 +269,173 @@ cards:
   tipo: Instant
   oracle: 'Counter target instant or sorcery spell unless its controller pays {1}.
 
-    Storm (When you cast this spell, copy it for each spell cast before it this turn. You may choose new
-    targets for the copies.)'
+    Storm (When you cast this spell, copy it for each spell cast before it this turn. You may choose new targets
+    for the copies.)'
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/ima/55/flusterstorm?utm_source=api
-  fetched: '2026-09-10'
-- nome: Frantic Search
-  palpite: Velocity
-  nota: null
-  mv: 3.0
-  custo: '{2}{U}'
+  fetched: '2026-09-11'
+- nome: Spider-Sense
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Targeted Disruption'
+  mv: 2.0
+  custo: '{1}{U}'
   cores:
   - U
   tipo: Instant
-  oracle: Draw two cards, then discard two cards. Untap up to three lands.
+  oracle: 'Web-slinging {U} (You may cast this spell for {U} if you also return a tapped creature you control to
+    its owner''s hand.)
+
+    Counter target instant spell, sorcery spell, or triggered ability.'
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/tle/159/frantic-search?utm_source=api
-  fetched: '2026-09-10'
-- nome: Frostboil Snarl
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
+  scryfall_uri: https://scryfall.com/card/spm/46/spider-sense?utm_source=api
+  fetched: '2026-09-11'
+- nome: Arcane Denial
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Targeted Disruption'
+  mv: 2.0
+  custo: '{1}{U}'
   cores:
-  - R
   - U
-  tipo: Land
-  oracle: 'As this land enters, you may reveal an Island or Mountain card from your hand. If you don''t,
-    this land enters tapped.
+  tipo: Instant
+  oracle: 'Counter target spell. Its controller may draw up to two cards at the beginning of the next turn''s upkeep.
 
-    {T}: Add {U} or {R}.'
+    You draw a card at the beginning of the next turn''s upkeep.'
   layout: normal
-  terreno: true
+  terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/msc/246/frostboil-snarl?utm_source=api
-  fetched: '2026-09-10'
-- nome: Gitaxian Probe
-  palpite: CA
-  nota: null
-  mv: 1.0
-  custo: '{U/P}'
+  scryfall_uri: https://scryfall.com/card/msc/147/arcane-denial?utm_source=api
+  fetched: '2026-09-11'
+- nome: Return the Favor
+  palpite: MULTIPLICADOR
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Targeted Disruption; eixo v1 MULTIPLICADOR'
+  mv: 2.0
+  custo: '{R}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'Spree (Choose one or more additional costs.)
+
+    + {1} — Copy target instant spell, sorcery spell, activated ability, or triggered ability. You may choose new
+    targets for the copy.
+
+    + {1} — Change the target of target spell or ability with a single target.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otj/142/return-the-favor?utm_source=api
+  fetched: '2026-09-11'
+- nome: Imprisoned in the Moon
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Targeted Disruption'
+  mv: 3.0
+  custo: '{2}{U}'
   cores:
   - U
-  tipo: Sorcery
-  oracle: '({U/P} can be paid with either {U} or 2 life.)
+  tipo: Enchantment — Aura
+  oracle: 'Enchant creature, land, or planeswalker
 
-    Look at target player''s hand.
+    Enchanted permanent is a colorless land with "{T}: Add {C}" and loses all other card types and abilities.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/inr/69/imprisoned-in-the-moon?utm_source=api
+  fetched: '2026-09-11'
+- nome: Consider
+  palpite: COMBUSTIVEL
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 COMBUSTIVEL'
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Surveil 1. (Look at the top card of your library. You may put it into your graveyard.)
 
     Draw a card.'
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/nph/35/gitaxian-probe?utm_source=api
-  fetched: '2026-09-10'
+  scryfall_uri: https://scryfall.com/card/tle/157/consider?utm_source=api
+  fetched: '2026-09-11'
+- nome: Flow State
+  palpite: COMBUSTIVEL
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 COMBUSTIVEL'
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Sorcery
+  oracle: Look at the top three cards of your library. Put one of them into your hand and the rest on the bottom
+    of your library in any order. If there is an instant card and a sorcery card in your graveyard, instead put
+    two of them into your hand and the rest on the bottom of your library in any order.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/sos/49/flow-state?utm_source=api
+  fetched: '2026-09-11'
+- nome: Past in Flames
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 RECAST (eixo morto na rev. 2)'
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Each instant and sorcery card in your graveyard gains flashback until end of turn. The flashback cost
+    is equal to its mana cost.
+
+    Flashback {4}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mm3/105/past-in-flames?utm_source=api
+  fetched: '2026-09-11'
+- nome: Snapcaster Mage
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 RECAST (eixo morto na rev. 2)'
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Creature — Human Wizard
+  oracle: 'Flash
+
+    When this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn.
+    The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback
+    cost. Then exile it.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/inr/478/snapcaster-mage?utm_source=api
+  fetched: '2026-09-11'
+- nome: Mizzix's Mastery
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 RECAST (eixo morto na rev. 2)'
+  mv: 4.0
+  custo: '{3}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Exile target card that''s an instant or sorcery from your graveyard. For each card exiled this way, copy
+    it, and you may cast the copy without paying its mana cost. Exile Mizzix''s Mastery.
+
+    Overload {5}{R}{R}{R} (You may cast this spell for its overload cost. If you do, change "target" in its text
+    to "each.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/175/mizzixs-mastery?utm_source=api
+  fetched: '2026-09-11'
 - nome: Harmonic Prodigy
-  palpite: Trigger doubler
-  nota: null
+  palpite: MULTIPLICADOR
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 MULTIPLICADOR'
   mv: 2.0
   custo: '{1}{R}'
   cores:
@@ -548,17 +443,16 @@ cards:
   tipo: Creature — Human Wizard
   oracle: 'Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
 
-    If a triggered ability of a Shaman or another Wizard you control triggers, that ability triggers an
-    additional time.'
+    If a triggered ability of a Shaman or another Wizard you control triggers, that ability triggers an additional
+    time.'
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/soc/123/harmonic-prodigy?utm_source=api
-  fetched: '2026-09-10'
+  fetched: '2026-09-11'
 - nome: Hexing Squelcher
-  palpite: Protecao para as spells
-  nota: null
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card'
   mv: 2.0
   custo: '{1}{R}'
   cores:
@@ -576,1024 +470,463 @@ cards:
   mdfc: false
   game_changer: false
   scryfall_uri: https://scryfall.com/card/ecl/145/hexing-squelcher?utm_source=api
-  fetched: '2026-09-10'
-- nome: Imprisoned in the Moon
-  palpite: TD
-  nota: null
-  mv: 3.0
-  custo: '{2}{U}'
-  cores:
-  - U
-  tipo: Enchantment — Aura
-  oracle: 'Enchant creature, land, or planeswalker
-
-    Enchanted permanent is a colorless land with "{T}: Add {C}" and loses all other card types and abilities.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/inr/69/imprisoned-in-the-moon?utm_source=api
-  fetched: '2026-09-10'
-- nome: Island
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - U
-  tipo: Basic Land — Island
-  oracle: '({T}: Add {U}.)'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/trk/319/island?utm_source=api
-  fetched: '2026-09-10'
-- nome: Izzet Signet
-  palpite: Ramp
-  nota: null
-  mv: 2.0
-  custo: '{2}'
-  cores:
-  - R
-  - U
-  tipo: Artifact
-  oracle: '{1}, {T}: Add {U}{R}.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tdc/320/izzet-signet?utm_source=api
-  fetched: '2026-09-10'
-- nome: Jaya's Immolating Inferno
-  palpite: Big X spell
-  nota: null
-  mv: 2.0
-  custo: '{X}{R}{R}'
-  cores:
-  - R
-  tipo: Legendary Sorcery
-  oracle: '(You may cast a legendary sorcery only if you control a legendary creature or planeswalker.)
-
-    Jaya''s Immolating Inferno deals X damage to each of up to three targets.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/cmr/415/jayas-immolating-inferno?utm_source=api
-  fetched: '2026-09-10'
-- nome: Snap
-  palpite: TD bounce
-  nota: null
-  mv: 2.0
-  custo: '{1}{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Return target creature to its owner's hand. Untap up to two lands.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/dmr/66/snap?utm_source=api
-  fetched: '2026-09-10'
-- nome: Lier, Disciple of the Drowned
-  palpite: Protecao + flashback de cemiterio
-  nota: null
-  mv: 5.0
-  custo: '{3}{U}{U}'
-  cores:
-  - U
-  tipo: Legendary Creature — Human Wizard
-  oracle: 'Spells can''t be countered.
-
-    Each instant and sorcery card in your graveyard has flashback. The flashback cost is equal to that
-    card''s mana cost.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tdc/157/lier-disciple-of-the-drowned?utm_source=api
-  fetched: '2026-09-10'
-- nome: Lightning Strike
-  palpite: TD
-  nota: null
-  mv: 2.0
-  custo: '{1}{R}'
-  cores:
-  - R
-  tipo: Instant
-  oracle: Lightning Strike deals 3 damage to any target.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/msh/142/lightning-strike?utm_source=api
-  fetched: '2026-09-10'
-- nome: Lindblum, Industrial Regency // Mage Siege
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: '{2}{R}'
-  cores:
-  - R
-  tipo: Land — Town // Instant — Adventure
-  oracle: 'This land enters tapped.
-
-    {T}: Add {R}.
-
-    //
-
-    Create a 0/1 black Wizard creature token with "Whenever you cast a noncreature spell, this token deals
-    1 damage to each opponent."'
-  layout: adventure
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/285/lindblum-industrial-regency-mage-siege?utm_source=api
-  fetched: '2026-09-10'
-- nome: Magic Damper
-  palpite: Protecao + buff no Vivi
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Target creature you control gets +1/+1 and gains hexproof until end of turn. Untap it.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/61/magic-damper?utm_source=api
-  fetched: '2026-09-10'
-- nome: Mirror Room // Fractured Realm
-  palpite: Trigger doubler
-  nota: null
-  mv: 10.0
-  custo: '{2}{U} // {5}{U}{U}'
-  cores:
-  - U
-  tipo: Enchantment — Room // Enchantment — Room
-  oracle: 'When you unlock this door, create a token that''s a copy of target creature you control, except
-    it''s a Reflection in addition to its other creature types.
-
-    (You may cast either half. That door unlocks on the battlefield. As a sorcery, you may pay the mana
-    cost of a locked door to unlock it.)
-
-    //
-
-    If a triggered ability of a permanent you control triggers, that ability triggers an additional time.
-
-    (You may cast either half. That door unlocks on the battlefield. As a sorcery, you may pay the mana
-    cost of a locked door to unlock it.)'
-  layout: split
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/dsk/67/mirror-room-fractured-realm?utm_source=api
-  fetched: '2026-09-10'
-- nome: Mistrise Village
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - U
-  tipo: Land
-  oracle: 'This land enters tapped unless you control a Mountain or a Forest.
-
-    {T}: Add {U}.
-
-    {U}, {T}: The next spell you cast this turn can''t be countered.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tdm/261/mistrise-village?utm_source=api
-  fetched: '2026-09-10'
-- nome: Mizzix's Mastery
-  palpite: Castar o cemiterio inteiro, wincon
-  nota: null
-  mv: 4.0
-  custo: '{3}{R}'
-  cores:
-  - R
-  tipo: Sorcery
-  oracle: 'Exile target card that''s an instant or sorcery from your graveyard. For each card exiled this
-    way, copy it, and you may cast the copy without paying its mana cost. Exile Mizzix''s Mastery.
-
-    Overload {5}{R}{R}{R} (You may cast this spell for its overload cost. If you do, change "target" in
-    its text to "each.")'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/otc/175/mizzixs-mastery?utm_source=api
-  fetched: '2026-09-10'
-- nome: Mountain
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - R
-  tipo: Basic Land — Mountain
-  oracle: '({T}: Add {R}.)'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/trk/323/mountain?utm_source=api
-  fetched: '2026-09-10'
-- nome: Mystic Remora
-  palpite: CA
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Enchantment
-  oracle: 'Cumulative upkeep {1} (At the beginning of your upkeep, put an age counter on this permanent,
-    then sacrifice it unless you pay its upkeep cost for each age counter on it.)
-
-    Whenever an opponent casts a noncreature spell, you may draw a card unless that player pays {4}.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/dmr/59/mystic-remora?utm_source=api
-  fetched: '2026-09-10'
-- nome: Mystical Tutor
-  palpite: Tutor
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Search your library for an instant or sorcery card, reveal it, then shuffle and put that card
-    on top.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: true
-  scryfall_uri: https://scryfall.com/card/dmr/60/mystical-tutor?utm_source=api
-  fetched: '2026-09-10'
-- nome: Narset's Reversal
-  palpite: Copia de feitico
-  nota: null
-  mv: 2.0
-  custo: '{U}{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Copy target instant or sorcery spell, then return it to its owner's hand. You may choose new
-    targets for the copy.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tdc/92/narsets-reversal?utm_source=api
-  fetched: '2026-09-10'
-- nome: Niv-Mizzet, Parun
-  palpite: CA + wincon
-  nota: null
-  mv: 6.0
-  custo: '{U}{U}{U}{R}{R}{R}'
-  cores:
-  - R
-  - U
-  tipo: Legendary Creature — Dragon Wizard
-  oracle: 'This spell can''t be countered.
-
-    Flying
-
-    Whenever you draw a card, Niv-Mizzet deals 1 damage to any target.
-
-    Whenever a player casts an instant or sorcery spell, you draw a card.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/otc/235/niv-mizzet-parun?utm_source=api
-  fetched: '2026-09-10'
-- nome: Niv-Mizzet, Visionary
-  palpite: CA + wincon
-  nota: null
-  mv: 6.0
-  custo: '{4}{U}{R}'
-  cores:
-  - R
-  - U
-  tipo: Legendary Creature — Dragon Wizard
-  oracle: 'Flying
-
-    You have no maximum hand size.
-
-    Whenever a source you control deals noncombat damage to an opponent, you draw that many cards.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fdn/123/niv-mizzet-visionary?utm_source=api
-  fetched: '2026-09-10'
-- nome: Omniscience
-  palpite: Castar spells de graca
-  nota: null
-  mv: 10.0
-  custo: '{7}{U}{U}{U}'
-  cores:
-  - U
-  tipo: Enchantment
-  oracle: You may cast spells from your hand without paying their mana costs.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fdn/161/omniscience?utm_source=api
-  fetched: '2026-09-10'
-- nome: Ophidian Eye
-  palpite: CA
-  nota: null
-  mv: 3.0
-  custo: '{2}{U}'
-  cores:
-  - U
-  tipo: Enchantment — Aura
-  oracle: 'Flash (You may cast this spell any time you could cast an instant.)
-
-    Enchant creature
-
-    Whenever enchanted creature deals damage to an opponent, you may draw a card.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tsp/70/ophidian-eye?utm_source=api
-  fetched: '2026-09-10'
-- nome: Opt
-  palpite: TD
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: 'Scry 1. (Look at the top card of your library. You may put that card on the bottom.)
-
-    Draw a card.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tdc/158/opt?utm_source=api
-  fetched: '2026-09-10'
-- nome: Past in Flames
-  palpite: Flashback para o cemiterio
-  nota: null
-  mv: 4.0
-  custo: '{3}{R}'
-  cores:
-  - R
-  tipo: Sorcery
-  oracle: 'Each instant and sorcery card in your graveyard gains flashback until end of turn. The flashback
-    cost is equal to its mana cost.
-
-    Flashback {4}{R} (You may cast this card from your graveyard for its flashback cost. Then exile it.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mm3/105/past-in-flames?utm_source=api
-  fetched: '2026-09-10'
-- nome: Ponder
-  palpite: Velocity
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Sorcery
-  oracle: 'Look at the top three cards of your library, then put them back in any order. You may shuffle.
-
-    Draw a card.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tdc/159/ponder?utm_source=api
-  fetched: '2026-09-10'
-- nome: Pongify
-  palpite: TD
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Destroy target creature. It can't be regenerated. Its controller creates a 3/3 green Ape creature
-    token.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tdc/160/pongify?utm_source=api
-  fetched: '2026-09-10'
-- nome: Preordain
-  palpite: Velocity
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Sorcery
-  oracle: Scry 2, then draw a card. (To scry 2, look at the top two cards of your library, then put any
-    number of them on the bottom and the rest on top in any order.)
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tdc/161/preordain?utm_source=api
-  fetched: '2026-09-10'
-- nome: Prismari, the Inspiration
-  palpite: Storm
-  nota: null
-  mv: 7.0
-  custo: '{5}{U}{R}'
-  cores:
-  - R
-  - U
-  tipo: Legendary Creature — Elder Dragon
-  oracle: 'Flying
-
-    Ward—Pay 5 life.
-
-    Instant and sorcery spells you cast have storm. (Whenever you cast an instant or sorcery spell, copy
-    it for each spell cast before it this turn. You may choose new targets for the copies.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/sos/212/prismari-the-inspiration?utm_source=api
-  fetched: '2026-09-10'
-- nome: Proft's Eidetic Memory
-  palpite: CA + buff Vivi
-  nota: null
-  mv: 2.0
-  custo: '{1}{U}'
-  cores:
-  - U
-  tipo: Legendary Enchantment
-  oracle: 'When Proft''s Eidetic Memory enters, draw a card.
-
-    You have no maximum hand size.
-
-    At the beginning of combat on your turn, if you''ve drawn more than one card this turn, put X +1/+1
-    counters on target creature you control, where X is the number of cards you''ve drawn this turn minus
-    one.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mkm/67/profts-eidetic-memory?utm_source=api
-  fetched: '2026-09-10'
-- nome: Rapid Hybridization
-  palpite: TD
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Destroy target creature. It can't be regenerated. That creature's controller creates a 3/3 green
-    Frog Lizard creature token.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/198/rapid-hybridization?utm_source=api
-  fetched: '2026-09-10'
-- nome: Redirect Lightning
-  palpite: TD
-  nota: null
-  mv: 1.0
-  custo: '{R}'
-  cores:
-  - R
-  tipo: Instant — Lesson
-  oracle: 'As an additional cost to cast this spell, pay 5 life or pay {2}.
-
-    Change the target of target spell or ability with a single target.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/tla/151/redirect-lightning?utm_source=api
-  fetched: '2026-09-10'
-- nome: Reliquary Tower
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores: []
-  tipo: Land
-  oracle: 'You have no maximum hand size.
-
-    {T}: Add {C}.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/398/reliquary-tower?utm_source=api
-  fetched: '2026-09-10'
-- nome: Shivan Reef
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - R
-  - U
-  tipo: Land
-  oracle: '{T}: Add {C}.
-
-    {T}: Add {U} or {R}. This land deals 1 damage to you.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/404/shivan-reef?utm_source=api
-  fetched: '2026-09-10'
-- nome: Sigil of Sleep
-  palpite: TD bounce a cada spell
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Enchantment — Aura
-  oracle: 'Enchant creature
-
-    Whenever enchanted creature deals damage to a player, return target creature that player controls
-    to its owner''s hand.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/ddi/25/sigil-of-sleep?utm_source=api
-  fetched: '2026-09-10'
-- nome: Slip Out the Back
-  palpite: Protecao ao Vivi
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Put a +1/+1 counter on target creature. It phases out. (Treat it and anything attached to it
-    as though they don't exist until its controller's next turn.)
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/clu/99/slip-out-the-back?utm_source=api
-  fetched: '2026-09-10'
-- nome: Sol Ring
-  palpite: Ramp
-  nota: null
-  mv: 1.0
-  custo: '{1}'
-  cores: []
-  tipo: Artifact
-  oracle: '{T}: Add {C}{C}.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/msc/211/sol-ring?utm_source=api
-  fetched: '2026-09-10'
-- nome: Spider-Sense
-  palpite: TD counter
-  nota: null
-  mv: 2.0
-  custo: '{1}{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: 'Web-slinging {U} (You may cast this spell for {U} if you also return a tapped creature you
-    control to its owner''s hand.)
-
-    Counter target instant spell, sorcery spell, or triggered ability.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/spm/46/spider-sense?utm_source=api
-  fetched: '2026-09-10'
-- nome: Spirebluff Canal
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - R
-  - U
-  tipo: Land
-  oracle: 'This land enters tapped unless you control two or fewer other lands.
-
-    {T}: Add {U} or {R}.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/otj/270/spirebluff-canal?utm_source=api
-  fetched: '2026-09-10'
-- nome: Starting Town
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores: []
-  tipo: Land — Town
-  oracle: 'This land enters tapped unless it''s your first, second, or third turn of the game.
-
-    {T}: Add {C}.
-
-    {T}, Pay 1 life: Add one mana of any color.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/289/starting-town?utm_source=api
-  fetched: '2026-09-10'
-- nome: Storm-Kiln Artist
-  palpite: Ramp com treasures
-  nota: null
-  mv: 4.0
-  custo: '{3}{R}'
-  cores:
-  - R
-  tipo: Creature — Dwarf Shaman
-  oracle: 'This creature gets +1/+0 for each artifact you control.
-
-    Magecraft — Whenever you cast or copy an instant or sorcery spell, create a Treasure token. (It''s
-    an artifact with "{T}, Sacrifice this token: Add one mana of any color.")'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/255/storm-kiln-artist?utm_source=api
-  fetched: '2026-09-10'
-- nome: Stormcarved Coast
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - R
-  - U
-  tipo: Land
-  oracle: 'This land enters tapped unless you control two or more other lands.
-
-    {T}: Add {U} or {R}.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/sos/263/stormcarved-coast?utm_source=api
-  fetched: '2026-09-10'
-- nome: Sulfur Falls
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - R
-  - U
-  tipo: Land
-  oracle: 'This land enters tapped unless you control an Island or a Mountain.
-
-    {T}: Add {U} or {R}.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/msc/269/sulfur-falls?utm_source=api
-  fetched: '2026-09-10'
-- nome: Swan Song
-  palpite: TD counter
-  nota: null
-  mv: 1.0
-  custo: '{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird
-    creature token with flying.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/eoc/46/swan-song?utm_source=api
-  fetched: '2026-09-10'
-- nome: Swiftfoot Boots
-  palpite: Protecao
-  nota: null
-  mv: 2.0
-  custo: '{2}'
-  cores: []
-  tipo: Artifact — Equipment
-  oracle: 'Equipped creature has hexproof and haste. (It can''t be the target of spells or abilities your
-    opponents control. It can attack and {T} no matter when it came under your control.)
-
-    Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mbc/77/swiftfoot-boots?utm_source=api
-  fetched: '2026-09-10'
-- nome: Tandem Lookout
-  palpite: CA ligado ao Vivi
-  nota: null
-  mv: 3.0
-  custo: '{2}{U}'
-  cores:
-  - U
-  tipo: Creature — Human Scout
-  oracle: 'Soulbond (You may pair this creature with another unpaired creature when either enters. They
-    remain paired for as long as you control both of them.)
-
-    As long as Tandem Lookout is paired with another creature, each of those creatures has "Whenever this
-    creature deals damage to an opponent, draw a card."'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mm3/53/tandem-lookout?utm_source=api
-  fetched: '2026-09-10'
-- nome: Temple of Epiphany
-  palpite: Land
-  nota: null
-  mv: 0.0
-  custo: ''
-  cores:
-  - R
-  - U
-  tipo: Land
-  oracle: 'This land enters tapped.
-
-    When this land enters, scry 1. (Look at the top card of your library. You may put that card on the
-    bottom.)
-
-    {T}: Add {U} or {R}.'
-  layout: normal
-  terreno: true
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/412/temple-of-epiphany?utm_source=api
-  fetched: '2026-09-10'
-- nome: The Emperor of Palamecia // The Lord Master of Hell
-  palpite: Ramp + dano ao atacar transformado
-  nota: null
+  fetched: '2026-09-11'
+- nome: Expressive Iteration
+  palpite: COMBUSTIVEL
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Card Advantage; eixo v1 COMBUSTIVEL'
   mv: 2.0
   custo: '{U}{R}'
   cores:
   - R
   - U
-  tipo: Legendary Creature — Human Noble Wizard // Legendary Creature — Demon Noble Wizard
-  oracle: '{T}: Add {U} or {R}. Spend this mana only to cast a noncreature spell.
-
-    Whenever you cast a noncreature spell, if at least four mana was spent to cast it, put a +1/+1 counter
-    on The Emperor of Palamecia. Then if it has three or more +1/+1 counters on it, transform it.
-
-    //
-
-    Starfall — Whenever The Lord Master of Hell attacks, it deals X damage to each opponent, where X is
-    the number of noncreature, nonland cards in your graveyard.'
-  layout: transform
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/219/the-emperor-of-palamecia-the-lord-master-of-hell?utm_source=api
-  fetched: '2026-09-10'
-- nome: Thought Vessel
-  palpite: Ramp
-  nota: null
-  mv: 2.0
-  custo: '{2}'
-  cores: []
-  tipo: Artifact
-  oracle: 'You have no maximum hand size.
-
-    {T}: Add {C}.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/mbc/78/thought-vessel?utm_source=api
-  fetched: '2026-09-10'
-- nome: Thousand-Year Storm
-  palpite: Storm global
-  nota: null
-  mv: 6.0
-  custo: '{4}{U}{R}'
-  cores:
-  - R
-  - U
-  tipo: Enchantment
-  oracle: Whenever you cast an instant or sorcery spell, copy it for each other instant and sorcery spell
-    you've cast before it this turn. You may choose new targets for the copies.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fdn/248/thousand-year-storm?utm_source=api
-  fetched: '2026-09-10'
-- nome: Thunder Magic
-  palpite: TD
-  nota: null
-  mv: 1.0
-  custo: '{R}'
-  cores:
-  - R
-  tipo: Instant
-  oracle: 'Tiered (Choose one additional cost.)
-
-    • Thunder — {0} — Thunder Magic deals 2 damage to target creature.
-
-    • Thundara — {3} — Thunder Magic deals 4 damage to target creature.
-
-    • Thundaga — {5}{R} — Thunder Magic deals 8 damage to target creature.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fin/165/thunder-magic?utm_source=api
-  fetched: '2026-09-10'
-- nome: Uncover the Moon-Letters
-  palpite: CA
-  nota: null
-  mv: 4.0
-  custo: '{3}{U}'
-  cores:
-  - U
-  tipo: Enchantment
-  oracle: Whenever you cast a noncreature spell, you may draw X cards, where X is the amount of mana spent
-    to cast that spell. If you do, discard two cards.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/hob/57/uncover-the-moon-letters?utm_source=api
-  fetched: '2026-09-10'
-- nome: Veyran, Voice of Duality
-  palpite: Trigger doubler
-  nota: null
-  mv: 3.0
-  custo: '{1}{U}{R}'
-  cores:
-  - R
-  - U
-  tipo: Legendary Creature — Efreet Wizard
-  oracle: 'Magecraft — Whenever you cast or copy an instant or sorcery spell, Veyran gets +1/+1 until
-    end of turn.
-
-    If you casting or copying an instant or sorcery spell causes a triggered ability of a permanent you
-    control to trigger, that ability triggers an additional time.'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/soc/337/veyran-voice-of-duality?utm_source=api
-  fetched: '2026-09-10'
-- nome: Will of the Jeskai
-  palpite: CA + flashback do cemiterio
-  nota: null
-  mv: 4.0
-  custo: '{3}{R}'
-  cores:
-  - R
   tipo: Sorcery
-  oracle: 'Choose one. If you control a commander as you cast this spell, you may choose both instead.
-
-    • Each player may discard their hand and draw five cards.
-
-    • Each instant and sorcery card in your graveyard gains flashback until end of turn. The flashback
-    cost is equal to its mana cost.'
+  oracle: Look at the top three cards of your library. Put one of them into your hand, put one of them on the bottom
+    of your library, and exile one of them. You may play the exiled card this turn.
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/tdc/40/will-of-the-jeskai?utm_source=api
-  fetched: '2026-09-10'
-- nome: Wizard's Staff
-  palpite: Trigger doubler
-  nota: null
+  scryfall_uri: https://scryfall.com/card/msc/183/expressive-iteration?utm_source=api
+  fetched: '2026-09-11'
+- nome: Third Path Iconoclast
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 ENXAME (eixo morto na rev. 2)'
   mv: 2.0
-  custo: '{1}{U}'
-  cores:
-  - U
-  tipo: Artifact — Equipment
-  oracle: 'Equipped creature has prowess. (Whenever its controller casts a noncreature spell, that creature
-    gets +1/+1 until end of turn.)
-
-    If a triggered ability of equipped creature triggers, that ability triggers an additional time.
-
-    Equip Wizard {1}
-
-    Equip {3}'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/hob/59/wizards-staff?utm_source=api
-  fetched: '2026-09-10'
-- nome: Lightning Bolt
-  palpite: TD / dano
-  nota: print FCA com flavor name 'Thrum of the Vestige'; existe tambem SLD 'Vivi's Thunder Magic'
-  mv: 1.0
-  custo: '{R}'
+  custo: '{U}{R}'
   cores:
   - R
-  tipo: Instant
-  oracle: Lightning Bolt deals 3 damage to any target.
+  - U
+  tipo: Creature — Human Monk
+  oracle: Whenever you cast a noncreature spell, create a 1/1 colorless Soldier artifact creature token.
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/msc/806/lightning-bolt?utm_source=api
-  fetched: '2026-09-10'
-- nome: Cyclonic Rift
-  palpite: Mass Disruption
-  nota: print SLD com flavor name "Hope's Aero Magic"; GAME CHANGER
-  mv: 2.0
-  custo: '{1}{U}'
-  cores:
-  - U
-  tipo: Instant
-  oracle: 'Return target nonland permanent you don''t control to its owner''s hand.
-
-    Overload {6}{U} (You may cast this spell for its overload cost. If you do, change "target" in its
-    text to "each.")'
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: true
-  scryfall_uri: https://scryfall.com/card/rvr/40/cyclonic-rift?utm_source=api
-  fetched: '2026-09-10'
-- nome: Murmuring Mystic
-  palpite: ENXAME
-  nota: '02/10: boa, mas nao coube - mais redundante com o Talrand (mesmo gatilho, mesmo custo, ficha
-    pior). Primeira reserva do ENXAME.'
-  mv: 4.0
-  custo: '{3}{U}'
-  cores:
-  - U
-  tipo: Creature — Human Wizard
-  oracle: Whenever you cast an instant or sorcery spell, create a 1/1 blue Bird Illusion creature token
-    with flying.
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/otc/102/murmuring-mystic?utm_source=api
+  scryfall_uri: https://scryfall.com/card/tdc/307/third-path-iconoclast?utm_source=api
   fetched: '2026-10-02'
-- nome: Samut, Tyrant of Naktamun
-  palpite: protecao
-  nota: '02/10: recusada em favor do Hexing Squelcher. Split second nas suas instantaneas/feiticos trava
-    as respostas a sua PROPRIA magica: Narset''s Reversal e o modo copia do Return the Favor. Repeated
-    Reverberation NAO e afetada (gatilho atrasado, conjurada antes).'
-  mv: 2.0
-  custo: '{1}{U}'
-  cores:
-  - U
-  tipo: Legendary Creature — Human Wizard
-  oracle: Instant and sorcery spells you control have split second. (As long as a spell with split second
-    is on the stack, players can't cast spells or activate abilities that aren't mana abilities.)
-  layout: normal
-  terreno: false
-  mdfc: false
-  game_changer: false
-  scryfall_uri: https://scryfall.com/card/fra/220/samut-tyrant-of-naktamun?utm_source=api
-  fetched: '2026-10-02'
-- nome: Tomik, Izzet Sparkmage
-  palpite: MULTIPLICADOR
-  nota: '02/10: recusada pelo Felipe - so agrega ao ping do Vivi, e o plano de ping foi para o Kuja. Ping
-    aqui e amaciador, nao eixo.'
+- nome: Young Pyromancer
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 ENXAME (eixo morto na rev. 2)'
   mv: 2.0
   custo: '{1}{R}'
   cores:
   - R
-  tipo: Legendary Creature — Human Wizard
-  oracle: 'Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
-
-    If a source you control would deal noncombat damage to an opponent or a permanent an opponent controls,
-    it deals that much damage plus 1 instead.'
+  tipo: Creature — Human Shaman
+  oracle: Whenever you cast an instant or sorcery spell, create a 1/1 red Elemental creature token.
   layout: normal
   terreno: false
   mdfc: false
   game_changer: false
-  scryfall_uri: https://scryfall.com/card/fra/253/tomik-izzet-sparkmage?utm_source=api
+  scryfall_uri: https://scryfall.com/card/tdc/95/young-pyromancer?utm_source=api
   fetched: '2026-10-02'
+- nome: Saheeli, Jewel of Avishkar
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 ENXAME (eixo morto na rev. 2)'
+  mv: 4.0
+  custo: '{2}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Creature — Human Artificer
+  oracle: 'Thopters you control have haste.
+
+    Whenever you cast a noncreature spell, create a 1/1 colorless Thopter artifact creature token with flying.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fra/275/saheeli-jewel-of-avishkar?utm_source=api
+  fetched: '2026-10-02'
+- nome: Hermes, Overseer of Elpis
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 ENXAME (eixo morto na rev. 2)'
+  mv: 4.0
+  custo: '{3}{U}'
+  cores:
+  - U
+  tipo: Legendary Creature — Elder Wizard
+  oracle: 'Whenever you cast a noncreature spell, create a 1/1 blue Bird creature token with flying and vigilance.
+
+    Whenever you attack with one or more Birds, scry 2.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fic/36/hermes-overseer-of-elpis?utm_source=api
+  fetched: '2026-10-02'
+- nome: Talrand, Sky Summoner
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 ENXAME (eixo morto na rev. 2)'
+  mv: 4.0
+  custo: '{2}{U}{U}'
+  cores:
+  - U
+  tipo: Legendary Creature — Merfolk Wizard
+  oracle: Whenever you cast an instant or sorcery spell, create a 2/2 blue Drake creature token with flying.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/116/talrand-sky-summoner?utm_source=api
+  fetched: '2026-10-02'
+- nome: Ral, Crackling Wit
+  palpite: MULTIPLICADOR
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 ENXAME,MULTIPLICADOR (eixo morto na rev.
+    2)'
+  mv: 4.0
+  custo: '{2}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Planeswalker — Ral
+  oracle: 'Whenever you cast a noncreature spell, put a loyalty counter on Ral.
+
+    +1: Create a 1/1 blue and red Otter creature token with prowess.
+
+    −3: Draw three cards, then discard two cards.
+
+    −10: Draw three cards. You get an emblem with "Instant and sorcery spells you cast have storm." (Whenever you
+    cast an instant or sorcery spell, copy it for each spell cast before it this turn.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/blb/230/ral-crackling-wit?utm_source=api
+  fetched: '2026-10-02'
+- nome: Shark Typhoon
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 ENXAME (eixo morto na rev. 2)'
+  mv: 6.0
+  custo: '{5}{U}'
+  cores:
+  - U
+  tipo: Enchantment
+  oracle: 'Whenever you cast a noncreature spell, create an X/X blue Shark creature token with flying, where X is
+    that spell''s mana value.
+
+    Cycling {X}{1}{U} ({X}{1}{U}, Discard this card: Draw a card.)
+
+    When you cycle this card, create an X/X blue Shark creature token with flying.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/frc/44/shark-typhoon?utm_source=api
+  fetched: '2026-10-02'
+- nome: Rite of the Dragoncaller
+  nota: 'lista v1 (rev. 1, commit d20b599): categoria Plan Card; eixo v1 ENXAME (eixo morto na rev. 2)'
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: Whenever you cast an instant or sorcery spell, create a 5/5 red Dragon creature token with flying.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/92/rite-of-the-dragoncaller?utm_source=api
+  fetched: '2026-10-02'
+- nome: Dualcaster Mage
+  palpite: MULTIPLICADOR
+  nota: 'rev. 2: copiador redundante com flash'
+  mv: 3.0
+  custo: '{1}{R}{R}'
+  cores:
+  - R
+  tipo: Creature — Human Wizard
+  oracle: 'Flash
+
+    When this creature enters, copy target instant or sorcery spell. You may choose new targets for the copy.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/c21/165/dualcaster-mage?utm_source=api
+  fetched: '2026-10-15'
+- nome: Reiterate
+  palpite: MULTIPLICADOR
+  nota: 'rev. 2: copiador redundante com buyback'
+  mv: 3.0
+  custo: '{1}{R}{R}'
+  cores:
+  - R
+  tipo: Instant
+  oracle: 'Buyback {3} (You may pay an additional {3} as you cast this spell. If you do, put this card into your
+    hand as it resolves.)
+
+    Copy target instant or sorcery spell. You may choose new targets for the copy.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tsr/182/reiterate?utm_source=api
+  fetched: '2026-10-15'
+- nome: Ral, Storm Conduit
+  palpite: MULTIPLICADOR
+  nota: 'rev. 2: cast or copy -> 1 dano; copia a proxima magica'
+  mv: 4.0
+  custo: '{2}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Legendary Planeswalker — Ral
+  oracle: 'Whenever you cast or copy an instant or sorcery spell, Ral deals 1 damage to target opponent or planeswalker.
+
+    +2: Scry 1.
+
+    −2: When you next cast an instant or sorcery spell this turn, copy that spell. You may choose new targets for
+    the copy.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/war/211/ral-storm-conduit?utm_source=api
+  fetched: '2026-10-15'
+- nome: Cerulean Wisps
+  nota: 'PACOTE B4: loop Stella (desvira + compra). Fora no B3'
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Target creature becomes blue until end of turn. Untap that creature.
+
+    Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/shm/31/cerulean-wisps?utm_source=api
+  fetched: '2026-10-15'
+- nome: Refocus
+  nota: 'PACOTE B4: loop Stella (desvira + compra). Fora no B3'
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Untap target creature.
+
+    Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/frf/47/refocus?utm_source=api
+  fetched: '2026-10-15'
+- nome: Twitch
+  nota: 'PACOTE B4: loop Stella (desvira + compra). Fora no B3'
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'You may tap or untap target artifact, creature, or land.
+
+    Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tpr/76/twitch?utm_source=api
+  fetched: '2026-10-15'
+- nome: Twisted Fealty
+  nota: 'PACOTE B4: loop Stella -> perda de vida infinita via Wicked Role. Fora no B3'
+  mv: 3.0
+  custo: '{2}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Gain control of target creature until end of turn. Untap that creature. It gains haste until end of turn.
+
+    Create a Wicked Role token attached to up to one target creature. (If you control another Role on it, put that
+    one into the graveyard. Enchanted creature gets +1/+1. When this token is put into a graveyard, each opponent
+    loses 1 life.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/woe/154/twisted-fealty?utm_source=api
+  fetched: '2026-10-15'
+- nome: Rolling Thunder
+  palpite: DETONACAO
+  nota: 'bloco DETONACAO 15/10: nao coube. X dividido livremente - limpa criaturas e fecha vida exata.'
+  mv: 2.0
+  custo: '{X}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: Rolling Thunder deals X damage divided as you choose among any number of targets.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/gnt/40/rolling-thunder?utm_source=api
+  fetched: '2026-10-15'
+- nome: Culmination of Studies
+  palpite: DETONACAO
+  nota: 'bloco DETONACAO 15/10: nao coube. Treasure + compra + dano, mas dano aleatorio/pequeno.'
+  mv: 2.0
+  custo: '{X}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Sorcery
+  oracle: Exile the top X cards of your library. For each land card exiled this way, create a Treasure token. For
+    each blue card exiled this way, draw a card. For each red card exiled this way, Culmination of Studies deals
+    1 damage to each opponent.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/stx/173/culmination-of-studies?utm_source=api
+  fetched: '2026-10-15'
+- nome: Serum Visions
+  palpite: COMBUSTIVEL
+  nota: 'precon Quick Draw (15/10). '
+  mv: 1.0
+  custo: '{U}'
+  cores:
+  - U
+  tipo: Sorcery
+  oracle: Draw a card. Scry 2.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/112/serum-visions?utm_source=api
+  fetched: '2026-10-15'
+- nome: Crackling Spellslinger
+  palpite: MULTIPLICADOR
+  nota: precon Quick Draw (15/10). flash; proxima inst/feitico ganha storm
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Creature — Human Wizard
+  oracle: 'Flash
+
+    When this creature enters, if you cast it, the next instant or sorcery spell you cast this turn has storm. (When
+    you cast that spell, copy it for each spell cast before it this turn. You may choose new targets for the copies.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/25/crackling-spellslinger?utm_source=api
+  fetched: '2026-10-15'
+- nome: Thunderclap Drake
+  nota: precon Quick Draw (15/10). reduz custo; copia so escala com recasts do comandante
+  mv: 2.0
+  custo: '{1}{U}'
+  cores:
+  - U
+  tipo: Creature — Drake
+  oracle: 'Flying
+
+    Instant and sorcery spells you cast cost {1} less to cast.
+
+    {2}{U}, Sacrifice this creature: When you next cast an instant or sorcery spell this turn, copy it for each
+    time you''ve cast your commander from the command zone this game. You may choose new targets for the copies.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/204/thunderclap-drake?utm_source=api
+  fetched: '2026-10-15'
+- nome: Rousing Refrain
+  palpite: RITUAL
+  nota: precon Quick Draw (15/10). R por carta na mao do oponente; suspend | FALLBACK do slot do Jeska's Will se
+    faltar vaga de GC.
+  mv: 5.0
+  custo: '{3}{R}{R}'
+  cores:
+  - R
+  tipo: Sorcery
+  oracle: 'Add {R} for each card in target opponent''s hand. Until end of turn, you don''t lose this mana as steps
+    and phases end. Exile Rousing Refrain with three time counters on it.
+
+    Suspend 3—{1}{R} (Rather than cast this card from your hand, you may pay {1}{R} and exile it with three time
+    counters on it. At the beginning of your upkeep, remove a time counter. When the last is removed, you may cast
+    it without paying its mana cost.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/253/rousing-refrain?utm_source=api
+  fetched: '2026-10-15'
+- nome: Epic Experiment
+  nota: precon Quick Draw (15/10). conjura de graca = X=0 nos feiticos de X
+  mv: 2.0
+  custo: '{X}{U}{R}'
+  cores:
+  - R
+  - U
+  tipo: Sorcery
+  oracle: Exile the top X cards of your library. You may cast instant and sorcery spells with mana value X or less
+    from among them without paying their mana costs. Then put all cards exiled this way that weren't cast into your
+    graveyard.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/222/epic-experiment?utm_source=api
+  fetched: '2026-10-15'
+- nome: Arcane Bombardment
+  nota: precon Quick Draw (15/10). copias de graca; X=0 nos feiticos de X
+  mv: 6.0
+  custo: '{4}{R}{R}'
+  cores:
+  - R
+  tipo: Enchantment
+  oracle: Whenever you cast your first instant or sorcery spell each turn, exile an instant or sorcery card at random
+    from your graveyard. Then copy each card exiled with this enchantment. You may cast any number of the copies
+    without paying their mana costs.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/154/arcane-bombardment?utm_source=api
+  fetched: '2026-10-15'
+- nome: Propaganda
+  nota: precon Quick Draw (15/10). defesa sem corpo - pode responder o sintoma do ENXAME morto
+  mv: 3.0
+  custo: '{2}{U}'
+  cores:
+  - U
+  tipo: Enchantment
+  oracle: Creatures can't attack you unless their controller pays {2} for each creature they control that's attacking
+    you.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/151/propaganda?utm_source=api
+  fetched: '2026-10-15'
+- nome: Electrostatic Field
+  nota: precon Quick Draw (15/10). muro que pinga por inst/feitico
+  mv: 2.0
+  custo: '{1}{R}'
+  cores:
+  - R
+  tipo: Creature — Wall
+  oracle: 'Defender
+
+    Whenever you cast an instant or sorcery spell, this creature deals 1 damage to each opponent.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/164/electrostatic-field?utm_source=api
+  fetched: '2026-10-15'
+- nome: Dig Through Time
+  nota: precon Quick Draw (15/10). CA com delve
+  mv: 8.0
+  custo: '{6}{U}{U}'
+  cores:
+  - U
+  tipo: Instant
+  oracle: 'Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)
+
+    Look at the top seven cards of your library. Put two of them into your hand and the rest on the bottom of your
+    library in any order.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/195/dig-through-time?utm_source=api
+  fetched: '2026-10-15'

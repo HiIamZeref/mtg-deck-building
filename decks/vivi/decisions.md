@@ -283,3 +283,56 @@ Os dois eixos fecharam 1 abaixo dos alvos declarados em 11/09. O Felipe aceitou 
 diferença por enquanto, sem mudar os alvos: o validador continua sinalizando, de
 propósito. **Primeira coisa a revisar depois do playtest**, junto com Card
 Advantage (8 principais / 10 efetivas).
+
+## 2026-10-15 — Revisão 2: "copiar a mesma mágica" (Portões 1–3)
+
+Inspiração: deck de Stella Lee do BDD. Vivi segue no comando, Stella no 99.
+Construção do zero (Workflow A, Método A); a lista v1 virou `pool.yaml`
+(83 cartas não-básicas + 12 candidatas novas, incl. o pacote B4).
+
+- **Portão 1:** opção A — feitiço de X copiado (Stella + storm) como primária;
+  combos Stella + Intruder Alarm + Deekah, Frantic + Breach + TYS, Narset +
+  Storm-Kiln + TYS; dois Niv-Mizzet como plano B. **T6** (velocidade substitui o
+  ENXAME como defesa). B3, com pacote de troca B4 (Wisps/Refocus/Twitch/Fealty) no pool.
+- **Portão 2:** eixos COMBUSTIVEL (só inst/feitiço), RITUAL (novo), MULTIPLICADOR,
+  DETONACAO. RECAST e ENXAME mortos. BUSCA absorvido (pool real ~10–12).
+- **Portão 3:** Land 35, Ramp 7, CA 8, TD 12, MD 5, Plan 32; COMBUSTIVEL 12.
+  Game Changers: Breach já ocupa 1 de 3 (Mystical, Gamble, Rhystic, Rift em fila).
+- **Núcleo inserido** (decorre direto do Portão 1): Stella, Intruder Alarm, Deekah,
+  Thousand-Year Storm, Narset's Reversal, Storm-Kiln Artist, Underworld Breach,
+  Frantic Search, Niv-Mizzet Parun, Niv-Mizzet Visionary.
+
+## 2026-10-15 — Revisão 2: blocos do Portão 4 (deck fechado em 100)
+
+Todas as escolhas são do Felipe, a partir de candidatos verificados no Scryfall.
+
+- **DETONACAO (6):** Crackle, Comet Storm, Jaya's, Banefire, Electrodominance, Fall of
+  the Titans. Fora: Rolling Thunder e Culmination (pool), Fireball (descartada).
+- **COMBUSTIVEL (11 + Frantic):** Brainstorm, Ponder, Preordain, Sleight of Hand, Seize the
+  Spoils, Opt, Think Twice, Radical Idea, Gitaxian Probe, Lock and Load, Faithless Looting.
+  Manamorphose descartada (identidade verde).
+- **RITUAL (6 + Frantic, Seize):** Snap, Prismari Command, Big Score, Seething Song, Strike
+  It Rich, **Jeska's Will (provisória — GC; reserva: Rousing Refrain)**.
+- **MULTIPLICADOR (5 + Stella, TYS, Narset):** Bonus Round (hub alternativo dos dois
+  combos), Prismari, Galvanic Iteration, Repeated Reverberation, Veyran (no lugar do
+  Harmonic Prodigy).
+- **Tutores (3):** Long-Term Plans, Muddle the Mixture, Drift of Phantasms.
+- **Ramp (6 + Storm-Kiln):** Sol Ring, Arcane Signet, Izzet Signet, Talisman of
+  Creativity, Electro, Goblin Electromancer. **Redutor de custo passa a contar como Ramp**
+  (reverte a regra da v1).
+- **Card Advantage (6 + Nivs):** Curiosity, Ophidian Eye, Rhystic Study, Archmage Emeritus
+  (com alerta de compra obrigatória no loop), Windfall, **Treasure Cruise (provisória —
+  disputa o cemitério com a Breach)**.
+- **TD (5):** Pongify, Chaos Warp, Lightning Bolt, Swan Song, Bolt Bend.
+- **MD (5):** Volcanic Torrent, Mizzium Mortars, Vandalblast, Fiery Confluence, Starstorm
+  (3 wipes reais).
+- **Folga (1):** Deflecting Swat.
+- **Terrenos (35):** 11 duais, Izzet Boilerworks, Reliquary Tower, Exotic Orchard,
+  Mistrise Village, Valakut Awakening, Sea Gate Restoration (2 MDFCs → 33 físicos),
+  9 Island + 9 Mountain.
+- **Game Changers 3/3:** Underworld Breach, Jeska's Will, Rhystic Study. Cyclonic Rift fora.
+- **Repetições conscientes:** Chaos Warp, Vandalblast, Exotic Orchard, Mizzium Mortars,
+  Lightning Bolt.
+- **Calibração final:** Plan Card 35 e TD 12 (9 dedicadas + 6 secundárias) declarados
+  como `empirico`, decisão do Felipe. TD é o primeiro número a revisar após jogar.
+- **Teste das 3 Perguntas:** nenhuma mágica falhou nas três; sem cortes.

@@ -2,14 +2,99 @@
 
 > Contrato do deck. Escrito na Fase 0 de 2026-09-10, deck construído do zero.
 > Se a musa mudar, a mudança é **registrada no histórico**, nunca sobrescrita.
+> **Revisão 2 aberta em 2026-10-15** — ver a seção logo abaixo. Onde ela conflitar
+> com o texto da versão 1, vale a revisão 2.
 
 **Identidade de cor:** Izzet — UR
-**Bracket-alvo:** 3 (Upgraded)
-**Turno-alvo de vitória:** T7
+**Bracket-alvo:** 3 (Upgraded) — com pacote de troca para B4 (ver revisão 2)
+**Turno-alvo de vitória:** **T6** (revisão 2, decisão de 15/10 — velocidade é a defesa)
 **Modo usado:** a definir no passo 3 (Portão 3)
 **Papel do comandante:** **enabler**
 
-## A musa: o poder do Vivi É a sua contagem de storm
+## Revisão 2 — "copiar a mesma mágica" (2026-10-15)
+
+> Status: **aprovada** (Portões 1–4 fechados em 15/10; deck com 100 cartas).
+
+**Inspiração:** o deck de Stella Lee do BDD ("$100 ish Stella Lee, Wild Card Combo
+B4"), que vence copiando a mesma mágica sem parar. O Felipe desmonta a versão 1
+para focar neste: o Vivi segue no comando e a **Stella Lee entra no 99**.
+
+**A musa nova:** o Vivi continua sendo o motor (cada cast = contador + ping +
+storm + mana), mas o feitiço de X deixa de ser "um tiro grande" e passa a ser
+**a mágica que o deck copia** — uma vez pela Stella, N vezes pelo storm, e
+infinitas vezes pelo combo de três peças.
+
+### Estado de mesa vitorioso
+
+Dois caminhos para o mesmo gesto — copiar o feitiço de X:
+
+1. **Justo (T7).** Vivi engordado pelos cantrips; três mágicas no turno ativam a
+   Stella; feitiço de X conjurado com a mana do Vivi e copiado pela Stella (e
+   por Galvanic Iteration / Thousand-Year Storm / Prismari). Cópia mantém o X.
+2. **Combo (T6+, late game).** **Stella Lee + Intruder Alarm + Deekah, Fractal
+   Theorist**: a Stella copia a mágica → Deekah (magecraft, *cast or copy*) cria
+   uma ficha → a ficha entra → o Alarm desvira todas as criaturas → a Stella
+   copia de novo. Cópias infinitas de **qualquer** instantânea/feitiço na pilha;
+   Crackle with Power X=1 vira 5 de dano infinitas vezes. Verificado no Scryfall
+   e no Commander Spellbook em 15/10.
+   - O Alarm **não trava o Vivi**: a mana dele é `{0}`, sem tap.
+   - Efeito colateral: o Alarm impede o desvirar normal das criaturas de todos.
+3. **Combos do hub Thousand-Year Storm** (trazidos pelo Felipe em 15/10, verificados
+   no Commander Spellbook):
+   - **Frantic Search + Underworld Breach + Thousand-Year Storm** — cada cópia de
+     Frantic desvira 3 terrenos; a Breach reconjura do cemitério. Quase-infinito de
+     mana e loot. Com o Vivi em campo, **cada reconjuração é cast**: contador + ping.
+     Limitado pelo grimório (o loot compra obrigatoriamente). Breach é Game Changer.
+   - **Narset's Reversal + Storm-Kiln Artist + Thousand-Year Storm** — Narset copia a
+     si mesma via TYS e volta à mão; cada cópia vira Treasure. Mana infinita, storm
+     infinito, cópias infinitas — e com o Vivi, **casts infinitos = ping infinito**.
+4. **Plano B mantido:** Niv-Mizzet, Parun + Niv-Mizzet, Visionary (12 manas).
+   Bônus com o Vivi: Visionary + gatilho do Vivi = 3 cartas por mágica não-criatura.
+
+**Finishers candidatas** (`finisher: true`, a confirmar no Portão 4): Crackle
+with Power, Comet Storm, Jaya's Immolating Inferno, Banefire, a peça de combo
+Deekah/Alarm, e os dois Niv-Mizzet.
+
+### Bracket: B3 com botão para B4
+
+O deck é montado para **B3**: o único infinito barato de 2 peças (Stella +
+Cerulean Wisps / Refocus / Twitch / Twisted Fealty, o loop do BDD) **fica de
+fora**. Essas cartas vivem no `pool.yaml` como **pacote de troca B4**: entrando
+~3 delas, o deck sobe de Bracket sem mudar os eixos.
+
+### Método da revisão: do zero, com a v1 como pool
+
+Decisão do Felipe em 15/10: o deck é construído **do zero** (Workflow A). A
+lista da versão 1 e o precon Quick Draw viram **pool de candidatos**, não base
+a ser podada — cada carta reentra pelo eixo novo a que serve, ou não reentra.
+
+**ENXAME provavelmente sai** (a confirmar no Portão 2): o combo não precisa dele
+(a Deekah sozinha é a fonte de fichas), e o eixo existia para dar corpo ao
+Vivi num deck que perdia para ataques. Esse sintoma (registrado em 02/10) volta
+a ficar aberto e precisa de outra resposta — interação ou velocidade.
+
+### Velocidade como defesa (15/10)
+
+Sem ENXAME, o deck se defende **terminando antes**: T6. Ideia do Felipe: os
+cantrips de loot (Frantic Search, Faithless Looting) também são **alvo de cópia e
+de storm** — cópia de Frantic Search desvira mais 3 terrenos, ou seja, vira mana
+para o X. Verificado: Frantic Search = *draw two, discard two, untap up to three
+lands*.
+
+### Problema estrutural novo
+
+A Stella está no 99, não no comando: o combo e o caminho justo dependem de
+achá-la. A revisão precisa responder isso com redundância de copiadores
+(Dualcaster Mage, Reiterate, Galvanic Iteration — o X copiado não depende só
+dela) e/ou com tutores — decisão do Portão 2/3.
+
+### Orçamento de mana da win con (revisão 2)
+
+- Combo: Vivi (3) + Stella (3) + Intruder Alarm (3) + Deekah (5) + Crackle X=1 (5) = **19**
+- Justo: Vivi (3) + Stella (3) + Crackle X=3 (11) = **17**
+- Teto do Bracket 3: 35 → **cabe nos dois**, com folga para as 3 mágicas de ativação.
+
+## A musa (versão 1): o poder do Vivi É a sua contagem de storm
 
 Vivi Ornitier é 0/3 e tem duas habilidades que são a mesma habilidade lida de
 dois jeitos:
@@ -139,26 +224,42 @@ que este deck é de **velocity**, não de card advantage clássico
 
 ## Eixos
 
-*(5 eixos — depois da morte do IGNICAO em 11/09 e da troca BLINDAGEM → ENXAME em 02/10. A cadeia causal do deck, e cada elo é um eixo.)*
+*(Revisão 2, 15/10 — aprovados no Portão 2. Os eixos da versão 1 estão no
+histórico, convertidos em prosa para não entrarem na varredura.)*
 
 ```
-COMBUSTIVEL (enabler)     -> cada cast barato = contador + ping + storm count + mana
+COMBUSTIVEL (enabler)     -> instantanea/feitico barato que se paga: engorda o Vivi e conta para as 3 da Stella
+RITUAL (enabler)          -> mana de uso unico no turno da vitoria: paga o X e os loops (inclui desvirar terreno)
       v
-RECAST (enabler)          -> o cemiterio devolve magias para serem CONJURADAS de novo
+MULTIPLICADOR (enhancer)  -> copia a magica: Stella, storm, TYS, Narset, copiadores
       v
-DETONACAO (payoff)        -> o feitico de X converte a mana acumulada em dano letal
-      ^
-MULTIPLICADOR (enhancer)  -> copia o feitico de X e dobra o gatilho do Vivi
-ENXAME (enabler)          -> cada cast gera um bloqueador: voce chega vivo ao turno 7
+DETONACAO (payoff)        -> o feitico de X que e copiado e fecha o jogo
 ```
 
-- id: COMBUSTIVEL | papel: enabler | janela: early | query: id<=ur mv<=2 -t:creature -t:land (o:"draw a card" or o:"draw two cards" or o:"scry" or o:"look at the top")
-- id: RECAST | papel: enabler | janela: mid | query: id<=ur -t:land (keyword:flashback or o:"gains flashback" or o:"has flashback" or o:"cast target instant or sorcery card from your graveyard" or o:"you may cast it from your graveyard")
-- id: MULTIPLICADOR | papel: enhancer | janela: mid | query: id<=ur -t:land (o:"copy it" or o:"copy that spell" or o:"copy target instant" or o:"triggers an additional time" or keyword:storm)
-- id: DETONACAO | papel: payoff | janela: late | query: id<=ur -t:land (m:{X} o:"damage" or o:"damage to each opponent" or o:"damage equal to the number of instant")
-- id: ENXAME | papel: enabler | janela: mid | query: id<=ur -t:land o:"whenever you cast" (o:"noncreature" or o:"instant or sorcery") o:"create" o:"token"
+- id: COMBUSTIVEL | papel: enabler | janela: early | query: id<=ur mv<=3 (t:instant or t:sorcery) (o:"draw a card" or o:"draw two cards" or o:"scry" or o:"look at the top" or o:"then discard")
+- id: RITUAL | papel: enabler | janela: mid | query: id<=ur (t:instant or t:sorcery) (o:"add {" or o:"untap up to" or (o:"create" o:"treasure"))
+- id: MULTIPLICADOR | papel: enhancer | janela: mid | query: id<=ur -t:land (o:"copy target instant" or o:"copy that spell" or o:"copy it" or o:"copy the next" or o:"triggers an additional time" or keyword:storm or o:"have storm")
+- id: DETONACAO | papel: payoff | janela: late | query: id<=ur (t:instant or t:sorcery) (m:{X} o:"damage" or o:"damage to each opponent")
 
-### Fronteiras declaradas entre os eixos
+### Fronteiras entre os eixos (revisão 2)
+
+- **COMBUSTIVEL agora exige instantânea ou feitiço.** A Stella e o storm só
+  copiam instantânea/feitiço; um encantamento que compra engorda o Vivi mas não
+  vira alvo de cópia. Loot (Frantic Search, Faithless Looting) entra aqui.
+- **RITUAL é mana de uso único dentro do turno**, nunca permanente — permanente de
+  mana é categoria Ramp, não eixo (lição do IGNICAO, morto em 11/09 por ser "Ramp
+  com outro nome"). Frantic Search conta nos dois (desvira 3 terrenos).
+- **Tutores não são eixo** (BUSCA absorvido em 15/10, decisão do Felipe): pool real
+  de só ~10–12 tutores que alcançam peça de combo, a maioria lenta. As 4 linhas de
+  combo são a redundância; entram 3–4 tutores bons como Plan Card, sem eixo.
+- **Peças dedicadas de combo não têm eixo**: Intruder Alarm, Deekah, Underworld
+  Breach e os dois Niv-Mizzet entram como `finisher: true`, Plan Card sem eixo.
+  Thousand-Year Storm, Narset's Reversal e a Stella entram por MULTIPLICADOR;
+  Storm-Kiln Artist por Ramp.
+- **RECAST e ENXAME morreram** na revisão 2: o cemitério volta só pela Breach (peça
+  de combo), e a defesa passou a ser a velocidade (T6).
+
+### Fronteiras declaradas entre os eixos (versão 1)
 
 - **COMBUSTIVEL exige que a mágica se pague.** Uma mágica de mv 1 que não
   compra nem filtra é combustível de storm mas custa uma carta da mão; ela entra
@@ -210,6 +311,9 @@ ENXAME (enabler)          -> cada cast gera um bloqueador: voce chega vivo ao tu
 
 ## Histórico da musa
 
+- **Eixos da versão 1 (arquivados em 15/10):** COMBUSTIVEL, RECAST, DETONACAO,
+  MULTIPLICADOR, ENXAME — texto completo no git (commit d20b599).
+
 - **2026-09-10 — versão inicial.** O deck anterior deste comandante era de
   **ping** (Fated Firepower + dobradores de dano vermelho). O Felipe concluiu
   que Kuja, Genome Sorcerer serve melhor àquele plano e reaproveitou o Vivi para
@@ -241,6 +345,17 @@ ENXAME (enabler)          -> cada cast gera um bloqueador: voce chega vivo ao tu
   Hexing Squelcher) ficaram sem eixo e em disputa no bloco de cortes. A musa não
   mudou: wincon segue feitiço de X com storm, e as fichas são defesa, não plano C.
   Viabilidade do ENXAME: 43 no Scryfall contra régua 8.
+- **2026-10-15 — revisão 2 aberta: "copiar a mesma mágica".** Inspirada no deck
+  de Stella do BDD. Comandante mantido (Vivi), Stella no 99. Opções discutidas:
+  Stella no comando (descartada — Vivi é o xodó e a Stella cabe no 99), loop do
+  BDD como primária (B4, guardado como pacote de troca) e híbrido. Escolhida a
+  **opção A**: feitiço de X copiado (Stella + storm) como primária, combo
+  Stella + Intruder Alarm + Deekah como versão infinita do mesmo gesto, dois
+  Niv-Mizzet como plano B. Cast do cemitério deixa de ser obrigatório (ideia 4
+  do Felipe: "não é obrigatoriedade") — o destino do RECAST fica para o Portão 2.
+- **2026-10-15 — eixos da revisão 2 (Portão 2).** COMBUSTIVEL (só inst/feitiço),
+  RITUAL (novo, pelo T6), MULTIPLICADOR, DETONACAO. RECAST e ENXAME mortos. BUSCA
+  testado e absorvido: 122 na query bruta, ~10–12 tutores reais, maioria lenta.
 - **2026-09-10 — wincon primária decidida pelo Felipe: feitiço de X.** O ping
   fica como amaciador, não como fecho. Turno-alvo T7. Os dois Niv-Mizzet ficam
   como plano B.
