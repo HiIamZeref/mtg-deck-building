@@ -1,0 +1,1814 @@
+deck: sephiroth
+schema: 4
+commander: Sephiroth, Fabled SOLDIER
+bracket_alvo: 3
+turno_alvo: null
+musa: musa.md
+atualizado: '2026-12-14'
+eixos:
+- id: FORRAGEM
+  papel: enabler
+  janela: early
+  query: id<=b -t:land (o:"create" o:"creature token" or o:"return this card from your graveyard to the battlefield"
+    or o:"return target creature card from your graveyard")
+- id: SACRIFICIO
+  papel: enabler
+  janela: early
+  query: id<=b -t:land o:"sacrifice a creature" or o:"sacrifice another creature"
+- id: DRENO
+  papel: payoff
+  janela: mid
+  query: id<=b (o:"dies" or o:"devotion") (o:"loses" o:"life")
+- id: MORTE_VALOR
+  papel: payoff
+  janela: mid
+  query: id<=b o:"dies" (o:"draw a card" or o:"treasure" or o:"scion" or o:"spawn")
+cards:
+- nome: Sephiroth, Fabled SOLDIER // Sephiroth, One-Winged Angel
+  categoria:
+  - Commander
+  eixo: []
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Human Avatar Soldier // Legendary Creature — Angel Nightmare Avatar
+  oracle: 'Whenever Sephiroth enters or attacks, you may sacrifice another creature. If you do, draw a card.
+
+    Whenever another creature dies, target opponent loses 1 life and you gain 1 life. If this is the fourth time
+    this ability has resolved this turn, transform Sephiroth.
+
+    //
+
+    Flying
+
+    Super Nova — As this creature transforms into Sephiroth, One-Winged Angel, you get an emblem with "Whenever
+    a creature dies, target opponent loses 1 life and you gain 1 life."
+
+    Whenever Sephiroth attacks, you may sacrifice any number of other creatures. If you do, draw that many cards.'
+  layout: transform
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/115/sephiroth-fabled-soldier-sephiroth-one-winged-angel?utm_source=api
+  fetched: '2026-12-14'
+  papel: payoff
+- nome: Arcane Signet
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color in your commander''s color identity.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trc/485/arcane-signet?utm_source=api
+  fetched: '2026-12-14'
+- nome: Ashnod's Altar
+  categoria:
+  - Plan Card
+  eixo:
+  - SACRIFICIO
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: 'Sacrifice a creature: Add {C}{C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/368/ashnods-altar?utm_source=api
+  fetched: '2026-12-14'
+- nome: Bastion of Remembrance
+  categoria:
+  - Plan Card
+  eixo:
+  - DRENO
+  - FORRAGEM
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: 'When this enchantment enters, create a 1/1 white Human Soldier creature token.
+
+    Whenever a creature you control dies, each opponent loses 1 life and you gain 1 life.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/160/bastion-of-remembrance?utm_source=api
+  fetched: '2026-12-14'
+- nome: Bitterblossom
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Kindred Enchantment — Faerie
+  oracle: At the beginning of your upkeep, you lose 1 life and create a 1/1 black Faerie Rogue creature token with
+    flying.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/2x2/69/bitterblossom?utm_source=api
+  fetched: '2026-12-14'
+- nome: Black Sun's Zenith
+  categoria:
+  - Mass Disruption
+  eixo: []
+  mv: 2.0
+  custo: '{X}{B}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Put X -1/-1 counters on each creature. Shuffle Black Sun's Zenith into its owner's library.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ecc/71/black-suns-zenith?utm_source=api
+  fetched: '2026-12-14'
+  wipe: true
+- nome: Bloodchief's Thirst
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: 'Kicker {2}{B} (You may pay an additional {2}{B} as you cast this spell.)
+
+    Destroy target creature or planeswalker with mana value 2 or less. If this spell was kicked, instead destroy
+    target creature or planeswalker.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/znr/94/bloodchiefs-thirst?utm_source=api
+  fetched: '2026-12-14'
+- nome: Bloodsoaked Champion
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Creature — Human Warrior
+  oracle: 'This creature can''t block.
+
+    Raid — {1}{B}: Return this card from your graveyard to the battlefield. Activate only if you attacked this turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/clb/740/bloodsoaked-champion?utm_source=api
+  fetched: '2026-12-14'
+- nome: Bojuka Bog
+  categoria:
+  - Land
+  - Targeted Disruption
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  tipo: Land
+  oracle: 'This land enters tapped.
+
+    When this land enters, exile target player''s graveyard.
+
+    {T}: Add {B}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/363/bojuka-bog?utm_source=api
+  fetched: '2026-12-14'
+- nome: Bonders' Enclave
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {3}, {T}: Draw a card. Activate only if you control a creature with power 4 or greater.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otc/274/bonders-enclave?utm_source=api
+  fetched: '2026-12-14'
+- nome: Bontu the Glorified
+  categoria:
+  - Plan Card
+  eixo:
+  - SACRIFICIO
+  - DRENO
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — God
+  oracle: 'Menace, indestructible
+
+    Bontu can''t attack or block unless a creature died under your control this turn.
+
+    {1}{B}, Sacrifice another creature: Scry 1. Each opponent loses 1 life and you gain 1 life.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/akh/82/bontu-the-glorified?utm_source=api
+  fetched: '2026-12-14'
+- nome: Bontu's Last Reckoning
+  categoria:
+  - Mass Disruption
+  eixo: []
+  mv: 3.0
+  custo: '{1}{B}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Destroy all creatures. Lands you control don't untap during your next untap step.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hou/60/bontus-last-reckoning?utm_source=api
+  fetched: '2026-12-14'
+  wipe: true
+- nome: Bontu's Monument
+  categoria:
+  - Plan Card
+  - Ramp
+  eixo:
+  - DRENO
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Legendary Artifact
+  oracle: 'Black creature spells you cast cost {1} less to cast.
+
+    Whenever you cast a creature spell, each opponent loses 1 life and you gain 1 life.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dmc/179/bontus-monument?utm_source=api
+  fetched: '2026-12-14'
+- nome: Burnished Hart
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact Creature — Elk
+  oracle: '{3}, Sacrifice this creature: Search your library for up to two basic land cards, put them onto the battlefield
+    tapped, then shuffle.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/250/burnished-hart?utm_source=api
+  fetched: '2026-12-14'
+- nome: Cabal Coffers
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  tipo: Land
+  oracle: '{2}, {T}: Add {B} for each Swamp you control.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mh2/301/cabal-coffers?utm_source=api
+  fetched: '2026-12-14'
+- nome: Cabal Stronghold
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {3}, {T}: Add {B} for each basic Swamp you control.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dom/238/cabal-stronghold?utm_source=api
+  fetched: '2026-12-14'
+- nome: Carrion Feeder
+  categoria:
+  - Plan Card
+  eixo:
+  - SACRIFICIO
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Creature — Zombie
+  oracle: 'This creature can''t block.
+
+    Sacrifice a creature: Put a +1/+1 counter on this creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mh1/81/carrion-feeder?utm_source=api
+  fetched: '2026-12-14'
+- nome: Castle Locthwain
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  tipo: Land
+  oracle: 'This land enters tapped unless you control a Swamp.
+
+    {T}: Add {B}.
+
+    {1}{B}{B}, {T}: Draw a card, then you lose life equal to the number of cards in your hand.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/clb/884/castle-locthwain?utm_source=api
+  fetched: '2026-12-14'
+- nome: Charcoal Diamond
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 2.0
+  custo: '{2}'
+  cores:
+  - B
+  tipo: Artifact
+  oracle: 'This artifact enters tapped.
+
+    {T}: Add {B}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/clb/305/charcoal-diamond?utm_source=api
+  fetched: '2026-12-14'
+- nome: Crypt Ghast
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 4.0
+  custo: '{3}{B}'
+  cores:
+  - B
+  tipo: Creature — Spirit
+  oracle: 'Extort (Whenever you cast a spell, you may pay {W/B}. If you do, each opponent loses 1 life and you gain
+    that much life.)
+
+    Whenever you tap a Swamp for mana, add an additional {B}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/rvr/70/crypt-ghast?utm_source=api
+  fetched: '2026-12-14'
+- nome: Culling the Weak
+  categoria:
+  - Plan Card
+  eixo:
+  - SACRIFICIO
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: 'As an additional cost to cast this spell, sacrifice a creature.
+
+    Add {B}{B}{B}{B}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/exo/55/culling-the-weak?utm_source=api
+  fetched: '2026-12-14'
+- nome: Damnation
+  categoria:
+  - Mass Disruption
+  eixo: []
+  mv: 4.0
+  custo: '{2}{B}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Destroy all creatures. They can't be regenerated.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/2x2/73/damnation?utm_source=api
+  fetched: '2026-12-14'
+  wipe: true
+- nome: Dark Prophecy
+  categoria:
+  - Card Advantage
+  eixo:
+  - MORTE_VALOR
+  mv: 3.0
+  custo: '{B}{B}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: Whenever a creature you control dies, you draw a card and you lose 1 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/m14/93/dark-prophecy?utm_source=api
+  fetched: '2026-12-14'
+- nome: Deadly Rollick
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  mv: 4.0
+  custo: '{3}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: 'If you control a commander, you may cast this spell without paying its mana cost.
+
+    Exile target creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/147/deadly-rollick?utm_source=api
+  fetched: '2026-12-14'
+- nome: Diabolic Intent
+  categoria:
+  - Plan Card
+  eixo:
+  - SACRIFICIO
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: 'As an additional cost to cast this spell, sacrifice a creature.
+
+    Search your library for a card, put that card into your hand, then shuffle.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/bro/89/diabolic-intent?utm_source=api
+  fetched: '2026-12-14'
+- nome: Dictate of Erebos
+  categoria:
+  - Plan Card
+  - Mass Disruption
+  eixo:
+  - DRENO
+  mv: 5.0
+  custo: '{3}{B}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: 'Flash
+
+    Whenever a creature you control dies, each opponent sacrifices a creature of their choice.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/jou/65/dictate-of-erebos?utm_source=api
+  fetched: '2026-12-14'
+- nome: Dreadhorde Invasion
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: 'At the beginning of your upkeep, you lose 1 life and amass Zombies 1. (Put a +1/+1 counter on an Army
+    you control. It''s also a Zombie. If you don''t control an Army, create a 0/0 black Zombie Army creature token
+    first.)
+
+    Whenever a Zombie token you control with power 6 or greater attacks, it gains lifelink until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/frc/48/dreadhorde-invasion?utm_source=api
+  fetched: '2026-12-14'
+- nome: Endrek Sahr, Master Breeder
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 5.0
+  custo: '{4}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Human Wizard
+  oracle: 'Whenever you cast a creature spell, create X 1/1 black Thrull creature tokens, where X is that spell''s
+    mana value.
+
+    When you control seven or more Thrulls, sacrifice Endrek Sahr.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/155/endrek-sahr-master-breeder?utm_source=api
+  fetched: '2026-12-14'
+- nome: Erebos, Bleak-Hearted
+  categoria:
+  - Card Advantage
+  eixo:
+  - MORTE_VALOR
+  - SACRIFICIO
+  mv: 4.0
+  custo: '{3}{B}'
+  cores:
+  - B
+  tipo: Legendary Enchantment Creature — God
+  oracle: 'Indestructible
+
+    As long as your devotion to black is less than five, Erebos isn''t a creature.
+
+    Whenever another creature you control dies, you may pay 2 life. If you do, draw a card.
+
+    {1}{B}, Sacrifice another creature: Target creature gets -2/-1 until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/cmm/868/erebos-bleak-hearted?utm_source=api
+  fetched: '2026-12-14'
+- nome: Feed the Swarm
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Destroy target creature or enchantment an opponent controls. You lose life equal to that permanent's mana
+    value.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tle/257/feed-the-swarm?utm_source=api
+  fetched: '2026-12-14'
+- nome: Fellwar Stone
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add one mana of any color that a land an opponent controls could produce.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mbc/74/fellwar-stone?utm_source=api
+  fetched: '2026-12-14'
+- nome: Go for the Throat
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: Destroy target nonartifact creature.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/j25/447/go-for-the-throat?utm_source=api
+  fetched: '2026-12-14'
+- nome: Syr Konrad, the Grim
+  categoria:
+  - Plan Card
+  eixo:
+  - DRENO
+  nota: impressao FCA com nome-flavor 'Golbez, Clad In Darkness'
+  mv: 5.0
+  custo: '{3}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Human Knight
+  oracle: 'Whenever another creature dies, or a creature card is put into a graveyard from anywhere other than the
+    battlefield, or a creature card leaves your graveyard, Syr Konrad deals 1 damage to each opponent.
+
+    {1}{B}: Each player mills a card. (They each put the top card of their library into their graveyard.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/158/syr-konrad-the-grim?utm_source=api
+  fetched: '2026-12-14'
+- nome: Grave Titan
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 6.0
+  custo: '{4}{B}{B}'
+  cores:
+  - B
+  tipo: Creature — Giant
+  oracle: 'Deathtouch
+
+    Whenever this creature enters or attacks, create two 2/2 black Zombie creature tokens.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ecc/74/grave-titan?utm_source=api
+  fetched: '2026-12-14'
+- nome: Gray Merchant of Asphodel
+  categoria:
+  - Plan Card
+  eixo:
+  - DRENO
+  mv: 5.0
+  custo: '{3}{B}{B}'
+  cores:
+  - B
+  tipo: Creature — Zombie
+  oracle: When this creature enters, each opponent loses X life, where X is your devotion to black. You gain life
+    equal to the life lost this way. (Each {B} in the mana costs of permanents you control counts toward your devotion
+    to black.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/142/gray-merchant-of-asphodel?utm_source=api
+  fetched: '2026-12-14'
+- nome: Grim Haruspex
+  categoria:
+  - Card Advantage
+  eixo:
+  - MORTE_VALOR
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Creature — Human Wizard
+  oracle: 'Morph {B} (You may cast this card face down as a 2/2 creature for {3}. Turn it face up any time for its
+    morph cost.)
+
+    Whenever another nontoken creature you control dies, draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/clb/754/grim-haruspex?utm_source=api
+  fetched: '2026-12-14'
+- nome: Harvester of Souls
+  categoria:
+  - Card Advantage
+  eixo:
+  - MORTE_VALOR
+  mv: 6.0
+  custo: '{4}{B}{B}'
+  cores:
+  - B
+  tipo: Creature — Demon
+  oracle: 'Deathtouch (Any amount of damage this deals to a creature is enough to destroy it.)
+
+    Whenever another nontoken creature dies, you may draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/j25/453/harvester-of-souls?utm_source=api
+  fetched: '2026-12-14'
+- nome: Hero's Downfall
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  mv: 3.0
+  custo: '{1}{B}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: Destroy target creature or planeswalker.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/175/heros-downfall?utm_source=api
+  fetched: '2026-12-14'
+- nome: Jadar, Ghoulcaller of Nephalia
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Human Wizard
+  oracle: At the beginning of your end step, if you control no creatures with decayed, create a 2/2 black Zombie
+    creature token with decayed. (It can't block. When it attacks, sacrifice it at end of combat.)
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/217/jadar-ghoulcaller-of-nephalia?utm_source=api
+  fetched: '2026-12-14'
+- nome: Bolas's Citadel
+  categoria:
+  - Card Advantage
+  eixo:
+  - DRENO
+  nota: impressao FCA com nome-flavor 'Kefka's Tower'
+  mv: 6.0
+  custo: '{3}{B}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Artifact
+  oracle: 'You may look at the top card of your library any time.
+
+    You may play lands and cast spells from the top of your library. If you cast a spell this way, pay life equal
+    to its mana value rather than pay its mana cost.
+
+    {T}, Sacrifice ten nonland permanents: Each opponent loses 10 life.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/war/79/bolass-citadel?utm_source=api
+  fetched: '2026-12-14'
+- nome: Kokusho, the Evening Star
+  categoria:
+  - Plan Card
+  eixo:
+  - DRENO
+  mv: 6.0
+  custo: '{4}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Dragon Spirit
+  oracle: 'Flying
+
+    When Kokusho dies, each opponent loses 5 life. You gain life equal to the life lost this way.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ima/95/kokusho-the-evening-star?utm_source=api
+  fetched: '2026-12-14'
+- nome: Liliana, Dreadhorde General
+  categoria:
+  - Plan Card
+  - Card Advantage
+  - Mass Disruption
+  eixo:
+  - MORTE_VALOR
+  - FORRAGEM
+  mv: 6.0
+  custo: '{4}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Planeswalker — Liliana
+  oracle: 'Whenever a creature you control dies, draw a card.
+
+    +1: Create a 2/2 black Zombie creature token.
+
+    −4: Each player sacrifices two creatures of their choice.
+
+    −9: Each opponent chooses a permanent they control of each permanent type and sacrifices the rest.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/176/liliana-dreadhorde-general?utm_source=api
+  fetched: '2026-12-14'
+- nome: Magus of the Coffers
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 5.0
+  custo: '{4}{B}'
+  cores:
+  - B
+  tipo: Creature — Human Wizard
+  oracle: '{2}, {T}: Add {B} for each Swamp you control.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/c14/148/magus-of-the-coffers?utm_source=api
+  fetched: '2026-12-14'
+- nome: Massacre Wurm
+  categoria:
+  - Plan Card
+  - Mass Disruption
+  eixo:
+  - DRENO
+  mv: 6.0
+  custo: '{3}{B}{B}{B}'
+  cores:
+  - B
+  tipo: Creature — Phyrexian Wurm
+  oracle: 'When this creature enters, creatures your opponents control get -2/-2 until end of turn.
+
+    Whenever a creature an opponent controls dies, that player loses 2 life.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/754/massacre-wurm?utm_source=api
+  fetched: '2026-12-14'
+- nome: Midgar, City of Mako // Reactor Raid
+  categoria:
+  - Land
+  - Card Advantage
+  eixo:
+  - SACRIFICIO
+  - MORTE_VALOR
+  mv: 0.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Land — Town // Sorcery — Adventure
+  oracle: 'This land enters tapped.
+
+    {T}: Add {B}.
+
+    //
+
+    You may sacrifice an artifact or creature. If you do, draw two cards. (Then exile this card. You may play the
+    land later from exile.)'
+  layout: adventure
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/286/midgar-city-of-mako-reactor-raid?utm_source=api
+  fetched: '2026-12-14'
+- nome: Midnight Reaper
+  categoria:
+  - Card Advantage
+  eixo:
+  - MORTE_VALOR
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Creature — Zombie Knight
+  oracle: Whenever a nontoken creature you control dies, this creature deals 1 damage to you and you draw a card.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/609/midnight-reaper?utm_source=api
+  fetched: '2026-12-14'
+- nome: Mind Stone
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 2.0
+  custo: '{2}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add {C}.
+
+    {1}, {T}, Sacrifice this artifact: Draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trc/497/mind-stone?utm_source=api
+  fetched: '2026-12-14'
+- nome: Necropotence
+  categoria:
+  - Card Advantage
+  eixo: []
+  mv: 3.0
+  custo: '{B}{B}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: 'Skip your draw step.
+
+    Whenever you discard a card, exile that card from your graveyard.
+
+    Pay 1 life: Exile the top card of your library face down. Put that card into your hand at the beginning of your
+    next end step.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: true
+  scryfall_uri: https://scryfall.com/card/ima/98/necropotence?utm_source=api
+  fetched: '2026-12-14'
+- nome: Night's Whisper
+  categoria:
+  - Card Advantage
+  eixo: []
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: You draw two cards and lose 2 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trc/446/nights-whisper?utm_source=api
+  fetched: '2026-12-14'
+- nome: Nykthos, Shrine to Nyx
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Legendary Land
+  oracle: '{T}: Add {C}.
+
+    {2}, {T}: Choose a color. Add an amount of mana of that color equal to your devotion to that color. (Your devotion
+    to a color is the number of mana symbols of that color in the mana costs of permanents you control.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ths/223/nykthos-shrine-to-nyx?utm_source=api
+  fetched: '2026-12-14'
+- nome: Ophiomancer
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Creature — Human Shaman
+  oracle: At the beginning of each upkeep, if you control no Snakes, create a 1/1 black Snake creature token with
+    deathtouch.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/118/ophiomancer?utm_source=api
+  fetched: '2026-12-14'
+- nome: Pawn of Ulamog
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  - MORTE_VALOR
+  mv: 3.0
+  custo: '{1}{B}{B}'
+  cores:
+  - B
+  tipo: Creature — Vampire Shaman
+  oracle: 'Whenever this creature or another nontoken creature you control dies, you may create a 0/1 colorless
+    Eldrazi Spawn creature token. It has "Sacrifice this token: Add {C}."'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/223/pawn-of-ulamog?utm_source=api
+  fetched: '2026-12-14'
+- nome: Phyrexian Altar
+  categoria:
+  - Plan Card
+  eixo:
+  - SACRIFICIO
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Artifact
+  oracle: 'Sacrifice a creature: Add one mana of any color.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/2x2/311/phyrexian-altar?utm_source=api
+  fetched: '2026-12-14'
+- nome: Phyrexian Arena
+  categoria:
+  - Card Advantage
+  eixo: []
+  mv: 3.0
+  custo: '{1}{B}{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: At the beginning of your upkeep, you draw a card and lose 1 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/180/phyrexian-arena?utm_source=api
+  fetched: '2026-12-14'
+- nome: Phyrexian Reclamation
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Enchantment
+  oracle: '{1}{B}, Pay 2 life: Return target creature card from your graveyard to your hand.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/194/phyrexian-reclamation?utm_source=api
+  fetched: '2026-12-14'
+- nome: Phyrexian Tower
+  categoria:
+  - Land
+  eixo:
+  - SACRIFICIO
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  tipo: Legendary Land
+  oracle: '{T}: Add {C}.
+
+    {T}, Sacrifice a creature: Add {B}{B}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mh3/303/phyrexian-tower?utm_source=api
+  fetched: '2026-12-14'
+- nome: Pitiless Plunderer
+  categoria:
+  - Plan Card
+  - Ramp
+  eixo:
+  - MORTE_VALOR
+  mv: 4.0
+  custo: '{3}{B}'
+  cores:
+  - B
+  tipo: Creature — Human Pirate
+  oracle: 'Whenever another creature you control dies, create a Treasure token. (It''s an artifact with "{T}, Sacrifice
+    this token: Add one mana of any color.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/j25/476/pitiless-plunderer?utm_source=api
+  fetched: '2026-12-14'
+- nome: Reanimate
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Put target creature card from a graveyard onto the battlefield under your control. You lose life equal
+    to that card's mana value.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/dsc/155/reanimate?utm_source=api
+  fetched: '2026-12-14'
+- nome: Reassembling Skeleton
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Creature — Skeleton Warrior
+  oracle: '{1}{B}: Return this card from your graveyard to the battlefield tapped.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/195/reassembling-skeleton?utm_source=api
+  fetched: '2026-12-14'
+- nome: Reliquary Tower
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: 'You have no maximum hand size.
+
+    {T}: Add {C}.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trc/551/reliquary-tower?utm_source=api
+  fetched: '2026-12-14'
+- nome: Sephiroth's Intervention
+  categoria:
+  - Targeted Disruption
+  eixo: []
+  mv: 4.0
+  custo: '{3}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: Destroy target creature. You gain 2 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/116/sephiroths-intervention?utm_source=api
+  fetched: '2026-12-14'
+- nome: Sifter of Skulls
+  categoria:
+  - Plan Card
+  eixo:
+  - FORRAGEM
+  - MORTE_VALOR
+  mv: 4.0
+  custo: '{3}{B}'
+  cores:
+  - B
+  tipo: Creature — Eldrazi
+  oracle: 'Devoid (This card has no color.)
+
+    Whenever another nontoken creature you control dies, create a 1/1 colorless Eldrazi Scion creature token. It
+    has "Sacrifice this token: Add {C}." ({C} represents colorless mana.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/ogw/77/sifter-of-skulls?utm_source=api
+  fetched: '2026-12-14'
+- nome: Skullclamp
+  categoria:
+  - Card Advantage
+  eixo:
+  - MORTE_VALOR
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Artifact — Equipment
+  oracle: 'Equipped creature gets +1/-1.
+
+    Whenever equipped creature dies, draw two cards.
+
+    Equip {1}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trc/498/skullclamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Sol Ring
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 1.0
+  custo: '{1}'
+  cores: []
+  tipo: Artifact
+  oracle: '{T}: Add {C}{C}.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trc/499/sol-ring?utm_source=api
+  fetched: '2026-12-14'
+- nome: Solemn Simulacrum
+  categoria:
+  - Ramp
+  eixo: []
+  mv: 4.0
+  custo: '{4}'
+  cores: []
+  tipo: Artifact Creature — Golem
+  oracle: 'When this creature enters, you may search your library for a basic land card, put that card onto the
+    battlefield tapped, then shuffle.
+
+    When this creature dies, you may draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/215/solemn-simulacrum?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: &id001
+  - B
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Swamp
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: *id001
+  tipo: Basic Land — Swamp
+  oracle: '({T}: Add {B}.)'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mdd/296/swamp?utm_source=api
+  fetched: '2026-12-14'
+- nome: Takenuma, Abandoned Mire
+  categoria:
+  - Land
+  eixo:
+  - FORRAGEM
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  tipo: Legendary Land
+  oracle: '{T}: Add {B}.
+
+    Channel — {3}{B}, Discard this card: Mill three cards, then return a creature or planeswalker card from your
+    graveyard to your hand. This ability costs {1} less to activate for each legendary creature you control.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/neo/278/takenuma-abandoned-mire?utm_source=api
+  fetched: '2026-12-14'
+- nome: The Masamune
+  categoria:
+  - Plan Card
+  eixo: []
+  mv: 3.0
+  custo: '{3}'
+  cores: []
+  tipo: Legendary Artifact — Equipment
+  oracle: 'As long as equipped creature is attacking, it has first strike and must be blocked if able.
+
+    Equipped creature has "If a creature dying causes a triggered ability of this creature or an emblem you own
+    to trigger, that ability triggers an additional time."
+
+    Equip {2}'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/264/the-masamune?utm_source=api
+  fetched: '2026-12-14'
+  nota: 'enhancer avulso: dobra os gatilhos de morte do Sephiroth e dos emblemas. Candidata a musa.'
+- nome: Torment of Hailfire
+  categoria:
+  - Plan Card
+  eixo:
+  - DRENO
+  mv: 2.0
+  custo: '{X}{B}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: Repeat the following process X times. Each opponent loses 3 life unless that player sacrifices a nonland
+    permanent of their choice or discards a card.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hou/77/torment-of-hailfire?utm_source=api
+  fetched: '2026-12-14'
+- nome: Toxic Deluge
+  categoria:
+  - Mass Disruption
+  eixo: []
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: 'As an additional cost to cast this spell, pay X life.
+
+    All creatures get -X/-X until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/trc/448/toxic-deluge?utm_source=api
+  fetched: '2026-12-14'
+  wipe: true
+- nome: Urborg, Tomb of Yawgmoth
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Legendary Land
+  oracle: Each land is a Swamp in addition to its other land types.
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tsr/287/urborg-tomb-of-yawgmoth?utm_source=api
+  fetched: '2026-12-14'
+- nome: Viscera Seer
+  categoria:
+  - Plan Card
+  eixo:
+  - SACRIFICIO
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Creature — Vampire Wizard
+  oracle: 'Sacrifice a creature: Scry 1. (Look at the top card of your library. You may put that card on the bottom.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/229/viscera-seer?utm_source=api
+  fetched: '2026-12-14'
+- nome: Volrath's Stronghold
+  categoria:
+  - Land
+  eixo:
+  - FORRAGEM
+  mv: 0.0
+  custo: ''
+  cores:
+  - B
+  tipo: Legendary Land
+  oracle: '{T}: Add {C}.
+
+    {1}{B}, {T}: Put target creature card from your graveyard on top of your library.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tpr/248/volraths-stronghold?utm_source=api
+  fetched: '2026-12-14'
+- nome: War Room
+  categoria:
+  - Land
+  eixo: []
+  mv: 0.0
+  custo: ''
+  cores: []
+  tipo: Land
+  oracle: '{T}: Add {C}.
+
+    {3}, {T}, Pay life equal to the number of colors in your commanders'' color identity: Draw a card.'
+  layout: normal
+  terreno: true
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/422/war-room?utm_source=api
+  fetched: '2026-12-14'
+- nome: Warren Soultrader
+  categoria:
+  - Plan Card
+  eixo:
+  - SACRIFICIO
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Creature — Zombie Goblin Wizard
+  oracle: 'Pay 1 life, Sacrifice another creature: Create a Treasure token. (It''s an artifact with "{T}, Sacrifice
+    this token: Add one mana of any color.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/mh3/110/warren-soultrader?utm_source=api
+  fetched: '2026-12-14'
+- nome: Yahenni, Undying Partisan
+  categoria:
+  - Plan Card
+  eixo:
+  - SACRIFICIO
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Aetherborn Vampire
+  oracle: 'Haste
+
+    Whenever a creature an opponent controls dies, put a +1/+1 counter on Yahenni.
+
+    Sacrifice another creature: Yahenni gains indestructible until end of turn.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/232/yahenni-undying-partisan?utm_source=api
+  fetched: '2026-12-14'
+- nome: Zodiark, Umbral God
+  categoria:
+  - Plan Card
+  - Mass Disruption
+  eixo:
+  - SACRIFICIO
+  mv: 5.0
+  custo: '{B}{B}{B}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — God
+  oracle: 'Indestructible
+
+    When Zodiark enters, each player sacrifices half the non-God creatures they control of their choice, rounded
+    down.
+
+    Whenever a player sacrifices another creature, put a +1/+1 counter on Zodiark.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/128/zodiark-umbral-god?utm_source=api
+  fetched: '2026-12-14'
+- nome: Zulaport Cutthroat
+  categoria:
+  - Plan Card
+  eixo:
+  - DRENO
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Creature — Human Rogue Ally
+  oracle: Whenever this creature or another creature you control dies, each opponent loses 1 life and you gain 1
+    life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/233/zulaport-cutthroat?utm_source=api
+  fetched: '2026-12-14'
+descartadas: []

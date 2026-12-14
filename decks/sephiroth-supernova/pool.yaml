@@ -1,0 +1,292 @@
+pool: sephiroth-supernova
+atualizado: '2026-12-14'
+cards:
+- nome: Blood Artist
+  palpite: DRENO
+  nota: 'triagem 14/12: forte candidata. Drena tambem na propria morte; mv 2. -> ENTROU no deck em 14/12.'
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Creature — Vampire
+  oracle: Whenever this creature or another creature dies, target player loses 1 life and you gain 1 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/soc/209/blood-artist?utm_source=api
+  fetched: '2026-12-14'
+- nome: Stir Up Trouble
+  palpite: Targeted Disruption + SACRIFICIO
+  nota: 'triagem 14/12: forte candidata. Remocao de 1 mana com sacrificio como custo; ataca a maior lacuna (TD 7/12).
+    -> ENTROU no deck em 14/12.'
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: 'As an additional cost to cast this spell, sacrifice an artifact or creature or pay {4}.
+
+    Destroy target creature.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/hob/84/stir-up-trouble?utm_source=api
+  fetched: '2026-12-14'
+- nome: Deadly Dispute
+  palpite: Card Advantage + SACRIFICIO
+  nota: 'triagem 14/12: forte candidata. Instant: sacrifica, compra 2 e gera Treasure. -> ENTROU no deck em 14/12.'
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: 'As an additional cost to cast this spell, sacrifice an artifact or creature.
+
+    Draw two cards and create a Treasure token. (It''s an artifact with "{T}, Sacrifice this token: Add one mana
+    of any color.")'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/msc/794/deadly-dispute?utm_source=api
+  fetched: '2026-12-14'
+- nome: Gaius van Baelsar
+  palpite: Mass Disruption + eixo SACRIFICIO
+  nota: 'triagem 14/12: segue para a construcao (Felipe, 14/12). Edito simetrico; voce paga com ficha, oponente
+    perde criatura. Nao e RETORNO (ser alvo de reanimacao nao torna enabler do eixo). E SACRIFICIO pelo mesmo criterio
+    ja aplicado a Zodiark, Diabolic Intent e Culling the Weak (sacrificio de efeito unico) - correcao do Felipe,
+    14/12. -> ENTROU no deck em 14/12.'
+  mv: 4.0
+  custo: '{2}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Human Soldier
+  oracle: 'When Gaius van Baelsar enters, choose one —
+
+    • Each player sacrifices a creature token of their choice.
+
+    • Each player sacrifices a nontoken creature of their choice.
+
+    • Each player sacrifices an enchantment of their choice.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/102/gaius-van-baelsar?utm_source=api
+  fetched: '2026-12-14'
+- nome: Vincent Valentine // Galian Beast
+  palpite: FORRAGEM (Galian Beast volta quando morre)
+  nota: 'triagem 14/12: segue para a construcao (Felipe, 14/12). So recorre depois de atacar e transformar. -> ENTROU
+    no deck em 14/12.'
+  mv: 4.0
+  custo: '{2}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Assassin // Legendary Creature — Werewolf Beast
+  oracle: 'Whenever a creature an opponent controls dies, put a number of +1/+1 counters on Vincent Valentine equal
+    to that creature''s power.
+
+    Whenever Vincent Valentine attacks, you may transform it.
+
+    //
+
+    Trample, lifelink
+
+    When Galian Beast dies, return it to the battlefield tapped (front face up).'
+  layout: transform
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/125/vincent-valentine-galian-beast?utm_source=api
+  fetched: '2026-12-14'
+- nome: Dark Confidant
+  palpite: Card Advantage + FORRAGEM
+  nota: 'triagem 14/12: talvez. CA ja esta em 12; perde vida com a curva alta e a Citadel. Nao seguiu (Felipe escolheu
+    Gaius e Vincent, 14/12).'
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Creature — Human Wizard
+  oracle: At the beginning of your upkeep, reveal the top card of your library and put that card into your hand.
+    You lose life equal to its mana value.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/94/dark-confidant?utm_source=api
+  fetched: '2026-12-14'
+- nome: 'Summon: Primal Odin'
+  palpite: Targeted Disruption + FORRAGEM (saga que morre)
+  nota: 'triagem 14/12: nao de cara. mv 6 num deck que ja tem 6 cartas de 6+; capitulo II depende de conectar.'
+  mv: 6.0
+  custo: '{4}{B}{B}'
+  cores:
+  - B
+  tipo: Enchantment Creature — Saga Knight
+  oracle: '(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)
+
+    I — Gungnir — Destroy target creature an opponent controls.
+
+    II — Zantetsuken — This creature gains "Whenever this creature deals combat damage to a player, that player
+    loses the game."
+
+    III — Hall of Sorrow — Draw two cards. Each player loses 2 life.'
+  layout: saga
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/121/summon:-primal-odin?utm_source=api
+  fetched: '2026-12-14'
+- nome: The Darkness Crystal
+  palpite: Ramp
+  nota: 'triagem 14/12: anti-sinergia. Criatura do oponente que morreria e exilada; apaga o gatilho do Sephiroth,
+    Blood Artist, Syr Konrad, Massacre Wurm, Vincent, Yahenni.'
+  mv: 4.0
+  custo: '{2}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Artifact
+  oracle: 'Black spells you cast cost {1} less to cast.
+
+    If a nontoken creature an opponent controls would die, instead exile it and you gain 2 life.
+
+    {4}{B}{B}, {T}: Put target creature card exiled with The Darkness Crystal onto the battlefield tapped under
+    your control with two additional +1/+1 counters on it.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/96/the-darkness-crystal?utm_source=api
+  fetched: '2026-12-14'
+- nome: Venom, Eddie Brock
+  palpite: nenhum (beater)
+  nota: 'triagem 14/12: nao. mv 6, so engorda e menace; compra apenas se a criatura morta for Villain (quase nenhuma
+    no deck). Nao drena nem retorna.'
+  mv: 6.0
+  custo: '{4}{B}{B}'
+  cores:
+  - B
+  tipo: Legendary Creature — Symbiote Villain
+  oracle: 'Menace (This creature can''t be blocked except by two or more creatures.)
+
+    Whenever another creature dies, put a +1/+1 counter on Venom. If that creature was a Villain, draw a card.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spe/12/venom-eddie-brock?utm_source=api
+  fetched: '2026-12-14'
+- nome: Al Bhed Salvagers
+  palpite: DRENO
+  nota: 'triagem 14/12: forte candidata. Zulaport que tambem dispara com artefato morrendo: cada Treasure gasto
+    (Plunderer, Deadly Dispute, Soultrader) drena. -> ENTROU no deck em 14/12.'
+  mv: 3.0
+  custo: '{2}{B}'
+  cores:
+  - B
+  tipo: Creature — Human Artificer Warrior
+  oracle: Whenever this creature or another creature or artifact you control dies, target opponent loses 1 life
+    and you gain 1 life.
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fin/88/al-bhed-salvagers?utm_source=api
+  fetched: '2026-12-14'
+- nome: Gravecrawler
+  palpite: FORRAGEM (recorrente, nao-ficha)
+  nota: 'triagem 14/12 (Felipe): conjuravel do cemiterio com um Zombie em campo. Combo: + Phyrexian Altar (sacrifica
+    -> B -> reconjura) = mortes infinitas. Zombies no deck: Carrion Feeder, Warren Soultrader, Midnight Reaper,
+    Gray Merchant, fichas de Jadar/Grave Titan/Liliana, exercito do Dreadhorde. -> ENTROU no deck em 14/12.'
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Creature — Zombie
+  oracle: 'This creature can''t block.
+
+    You may cast this card from your graveyard as long as you control a Zombie.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/tdc/93/gravecrawler?utm_source=api
+  fetched: '2026-12-14'
+- nome: Forsaken Miner
+  palpite: FORRAGEM (recorrente, nao-ficha)
+  nota: 'triagem 14/12 (Felipe): volta por {B} ao cometer crime. O gatilho do Sephiroth mira "target opponent" =
+    crime (pelo lembrete da carta). Combo: Sephiroth + Miner + Phyrexian Altar = loop infinito de dreno; ou + Pitiless
+    Plunderer + outlet gratis (Viscera Seer / Altar of Dementia). -> ENTROU no deck em 14/12.'
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Creature — Skeleton Rogue
+  oracle: 'This creature can''t block.
+
+    Whenever you commit a crime, you may pay {B}. If you do, return this card from your graveyard to the battlefield.
+    (Targeting opponents, anything they control, and/or cards in their graveyards is a crime.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/otj/88/forsaken-miner?utm_source=api
+  fetched: '2026-12-14'
+- nome: Undying Malice
+  palpite: RETORNO
+  nota: 'bloco RETORNO 14/12: aprovada (familia morre-e-volta). ENTROU no deck em 14/12.'
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Instant
+  oracle: Until end of turn, target creature gains "When this creature dies, return it to the battlefield tapped
+    under its owner's control with a +1/+1 counter on it."
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/fdn/528/undying-malice?utm_source=api
+  fetched: '2026-12-14'
+- nome: Unearth
+  palpite: RETORNO
+  nota: 'bloco RETORNO 14/12: aprovada (familia reanimar; Sephiroth tem mv 3). ENTROU no deck em 14/12.'
+  mv: 1.0
+  custo: '{B}'
+  cores:
+  - B
+  tipo: Sorcery
+  oracle: 'Return target creature card with mana value 3 or less from your graveyard to the battlefield.
+
+    Cycling {2} ({2}, Discard this card: Draw a card.)'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/2x2/96/unearth?utm_source=api
+  fetched: '2026-12-14'
+- nome: The Soul Stone
+  palpite: Ramp + RETORNO
+  nota: 'bloco RETORNO 14/12: aprovada (familia motor; rock de B indestrutivel, reanima todo upkeep apos harness).
+    ENTROU no deck em 14/12.'
+  mv: 2.0
+  custo: '{1}{B}'
+  cores:
+  - B
+  tipo: Legendary Artifact — Infinity Stone
+  oracle: 'Indestructible
+
+    {T}: Add {B}.
+
+    {6}{B}, {T}, Exile a creature you control: Harness The Soul Stone. (Once harnessed, its ∞ ability is active.)
+
+    ∞ — At the beginning of your upkeep, return target creature card from your graveyard to the battlefield.'
+  layout: normal
+  terreno: false
+  mdfc: false
+  game_changer: false
+  scryfall_uri: https://scryfall.com/card/spm/66/the-soul-stone?utm_source=api
+  fetched: '2026-12-14'
