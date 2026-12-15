@@ -178,6 +178,9 @@ python3 .claude/skills/mtg-consultant/scripts/scan.py --todos --set THE
 
 # índice invertido de repetições (Princípio 7)
 python3 .claude/skills/mtg-consultant/scripts/staples.py -o decks/staples.md
+
+# em quais decks uma carta candidata já está (pega até as que estão em um só)
+python3 .claude/skills/mtg-consultant/scripts/staples.py --onde "Carta A" "Carta B"
 ```
 
 ## O que o `validate_deck.py` NÃO faz
@@ -196,4 +199,5 @@ em vez de um acidente. Ao ler a saída, a pergunta certa nunca é "passou?", e s
    `calibracao` (desvios já decididos) e o `schema`
 4. `decks/<slug>/pool.yaml` — se existir, antes de sugerir carta nova
 5. `decks/<slug>/decisions.md` — só se a pergunta for "por que isso está assim?"
-6. `decks/staples.md` — antes de sugerir qualquer carta nova
+6. `staples.py --onde` — ao sugerir carta nova, para **avisar** em quais decks ela
+   já está (nunca para deixar de sugerir)

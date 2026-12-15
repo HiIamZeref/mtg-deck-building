@@ -116,11 +116,14 @@ suporte natural a ela.
 **6 — Decks focados.** 1–2 win conditions claras; **máximo 5–6 eixos**. Mais que
 isso é "Clown Car".
 
-**7 — Evite repetir staples entre decks.** *Evite*, não proíba. Consulte
-`decks/staples.md` e proponha alternativa funcionalmente equivalente **quando
-houver substituto razoável**. Sol Ring, Command Tower e os duais da identidade
-não têm — repita sem culpa e registre em `decks/repeticoes-ok.md`. Trocar por
-uma carta pior só para ter identidade é o Princípio 7 sabotando o 6.
+**7 — Repetição entre decks é decisão do usuário.** Recomende a melhor carta
+para *este* deck, esteja ela em outro deck ou não. Repetição **nunca** é motivo
+para omitir, rebaixar ou trocar uma carta por conta própria — é informação que
+acompanha a recomendação. Antes de apresentar candidatos, rode
+`scripts/staples.py --onde "Carta A" "Carta B"` e marque as que repetem:
+*"⚠️ já está em: sauron, vivi"*. Se houver alternativa equivalente, cite-a **ao
+lado**, com o tradeoff, nunca no lugar. Repetição que o usuário aceitar vai para
+`decks/repeticoes-ok.md`; as que já estão lá não precisam ser rediscutidas.
 
 **8 — Aventura na construção.** Cartas obscuras via busca por keyword no
 Scryfall e high-synergy de baixa adoção no EDHREC.
@@ -428,7 +431,8 @@ fortes, **não pertencem a este deck**. Ancore as três perguntas no `musa.md`.
    onde está.
 3. **Na sua mão agora** — **uma** decisão, com as opções e o tradeoff de cada uma.
    Quando forem cartas, mais candidatos do que vagas, cada um com uma linha do
-   que ganha e do que custa.
+   que ganha e do que custa, e com o aviso *"⚠️ já está em: …"* se a carta
+   existir em outro deck (Princípio 7).
 
 E então **pare**. Não emende o passo seguinte.
 
@@ -436,11 +440,12 @@ E então **pare**. Não emende o passo seguinte.
 (sinalize se >6) → relatório do `validate_deck.py` (principal · efetiva · alvo ·
 referência) → desvios **declarados** vs. desvios **sem gatilho** → diagnóstico da
 régua e da sobreposição de eixos → pontos fortes e lacunas → checklist dos 10
-Princípios (✅/⚠️/❌) → tabela **Tirar | Colocar | Categoria | Motivo** → Bracket.
+Princípios (✅/⚠️/❌) → tabela **Tirar | Colocar | Categoria | Motivo | Já está em** → Bracket.
 
 **Montagem completa (só no modo autônomo):** resumo da Fase 0 (musa + turno-alvo
 + Bracket + método + papel do comandante) → eixos com 1 linha cada → lista por
-categoria com finishers destacadas → validação da régua → `calibracao` proposta →
+categoria com finishers destacadas e repetições com outros decks sinalizadas →
+validação da régua → `calibracao` proposta →
 justificativas → checklist → Bracket e upgrades futuros.
 
 **Dúvidas de regras:** resposta direta → o porquê da mecânica → interações

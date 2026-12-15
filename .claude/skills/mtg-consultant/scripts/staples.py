@@ -2,17 +2,19 @@
 """
 staples.py — indice invertido de cartas repetidas entre decks (Principio 7).
 
-O principio e EVITAR repetir, nao proibir. Algumas cartas nao tem substituto
-funcional razoavel (Sol Ring, Command Tower, os duais da identidade) e repetir
-e correto. Trocar por uma carta pior so para ter identidade e o Principio 7
-sabotando o Principio 6.
+Repetir ou nao e decisao do usuario. A repeticao nunca e motivo para deixar de
+recomendar uma carta: ela e um aviso que acompanha a recomendacao.
 
 Por isso este script RELATA, nao julga. Cartas listadas em decks/repeticoes-ok.md
-saem do relatorio de vez.
+saem do relatorio geral, mas continuam aparecendo em --onde.
+
+O relatorio geral so lista cartas que ja estao em 2+ decks. Para saber se uma
+carta candidata existe em algum deck (mesmo em um so), use --onde.
 
 Uso:
     python3 staples.py                    # imprime
     python3 staples.py -o decks/staples.md
+    python3 staples.py --onde "Blasphemous Act" "Mystic Remora"
 """
 import argparse
 import sys
@@ -82,9 +84,9 @@ def render(indice, total_decks, aceitas):
         return "\n".join(linhas)
 
     linhas += [
-        "Ao sugerir qualquer carta abaixo para um deck novo, proponha primeiro",
-        "uma alternativa funcionalmente equivalente. Se nao houver substituto",
-        "razoavel, repita sem culpa e registre em `repeticoes-ok.md`.",
+        "Estar nesta lista nao impede a recomendacao: sugira a carta e avise em",
+        "quais decks ela ja esta. Quem decide repetir e o usuario; repeticao",
+        "aceita vai para `repeticoes-ok.md`.",
         "",
         "| Carta | Decks | Onde |",
         "|---|---|---|",
@@ -99,15 +101,39 @@ def render(indice, total_decks, aceitas):
     return "\n".join(linhas)
 
 
+def faces(nome):
+    """Nome completo + cada face, para 'A' casar com 'A // B' e vice-versa."""
+    nome = nome.lower().strip()
+    return {nome} | {f.strip() for f in nome.split("//")}
+
+
+def onde(nomes, indice, aceitas):
+    linhas = []
+    for nome in nomes:
+        alvo = faces(nome)
+        decks = sorted({d for n, ds in indice.items() if faces(n) & alvo
+                        for d in ds})
+        texto = f"ja esta em: {', '.join(decks)}" if decks else "em nenhum deck"
+        if decks and alvo & aceitas:
+            texto += " (repeticao ja aceita)"
+        linhas.append(f"{nome} — {texto}")
+    return "\n".join(linhas)
+
+
 def main():
     p = argparse.ArgumentParser(description="Indice invertido de staples.")
     p.add_argument("-o", "--output")
+    p.add_argument("--onde", nargs="+", metavar="CARTA",
+                   help="mostra em quais decks cada carta ja esta")
     args = p.parse_args()
 
     if not Path("decks").is_dir():
         raise SystemExit("Rode a partir da raiz do repo (precisa de decks/).")
 
     indice, total = coletar()
+    if args.onde:
+        print(onde(args.onde, indice, ler_aceitas()))
+        return 0
     texto = render(indice, total, ler_aceitas())
     if args.output:
         Path(args.output).write_text(texto + "\n")
